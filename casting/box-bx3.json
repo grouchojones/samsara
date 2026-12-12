@@ -1,0 +1,48 @@
+{
+  "role": "Ophelia Box",
+  "status": "rejected by the director, 2026-12-12",
+  "design": {
+    "run": "2026-12-12-box-design-a",
+    "candidate": "BX3-grain",
+    "seed": 3303,
+    "audio_sha256": "fd9cb23309dbed09c49a7ccba3db191ab4a33c83531eb69a22b591dff0224024"
+  },
+  "voice": {
+    "id": "<fish-voice:box-bx3>",
+    "title": "box-bx3",
+    "state": "trained",
+    "visibility": "private",
+    "request": [
+      [
+        "type",
+        "tts"
+      ],
+      [
+        "title",
+        "box-bx3"
+      ],
+      [
+        "train_mode",
+        "fast"
+      ],
+      [
+        "visibility",
+        "private"
+      ],
+      [
+        "enhance_audio_quality",
+        "false"
+      ],
+      [
+        "texts",
+        "Do I trust these people? It seems I already do. I'm behaving like an embedded reporter. Where's my vaunted objectivity? We shall see."
+      ],
+      [
+        "voice_design_signatures",
+        "see design manifest"
+      ]
+    ],
+    "created_at": "2026-12-12T08:41:20.709786+00:00"
+  },
+  "director_note": "Round 1 failed: all three were bright, American, forceful call-centre voices. Not Scottish, not soft, not clever. Drop voice design for now."
+}

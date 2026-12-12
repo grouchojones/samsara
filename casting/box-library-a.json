@@ -1,0 +1,49 @@
+{
+  "role": "Ophelia Box",
+  "status": "Ashleigh chosen for development, 2026-12-12; see casting/box.json",
+  "searched": "Fish public library, 2026-12-12",
+  "voices": [
+    {
+      "voice": "<fish-voice:lib-rhona>",
+      "library_title": "Rhona",
+      "synthetic": true,
+      "by_fish_official": true,
+      "fish_licensed_flag": false
+    },
+    {
+      "voice": "<fish-voice:lib-mairi>",
+      "library_title": "Mairi",
+      "synthetic": true,
+      "by_fish_official": true,
+      "fish_licensed_flag": false
+    },
+    {
+      "voice": "<fish-voice:lib-vesper>",
+      "library_title": "Vesper",
+      "synthetic": true,
+      "by_fish_official": false,
+      "fish_licensed_flag": false
+    },
+    {
+      "voice": "<fish-voice:lib-esme>",
+      "library_title": "Esme",
+      "synthetic": false,
+      "by_fish_official": false,
+      "fish_licensed_flag": false
+    },
+    {
+      "voice": "<fish-voice:lib-ashleigh>",
+      "library_title": "Ashleigh - Calm Scottish Female Narrator",
+      "synthetic": false,
+      "by_fish_official": false,
+      "fish_licensed_flag": false
+    },
+    {
+      "voice": "<fish-voice:lib-highland>",
+      "library_title": "Warm Highland Storyteller",
+      "synthetic": false,
+      "by_fish_official": false,
+      "fish_licensed_flag": false
+    }
+  ]
+}
