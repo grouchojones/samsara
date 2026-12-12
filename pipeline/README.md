@@ -1,3 +1,28 @@
 # pipeline/
 
-Empty until the first tools are ported from `grouchojones/amphetamine` (`pipeline/`). See the porting order in the root `README.md` and HANDOVER section 8. Test each tool before relying on it.
+Ported from `grouchojones/amphetamine` (`pipeline/`) as the work needs them. The porting order is in the root `README.md`; HANDOVER section 8 has the state of each original. Run everything from the repo root.
+
+| Tool | What it does | Changed in the port |
+|---|---|---|
+| `design.py` | Candidate voices from a briefs file, one seeded request each | Creates `takes/` if missing. Saves the manifest after every candidate, with the briefs file's hash. |
+| `save_design.py` | Saves the chosen candidate as a private Fish voice | The id goes only to `casting/voices.local.json`. No id or wallet balance in the tracked record. `--role` is required. |
+| `voices.py` | Voice names to ids, at send time | Added `remember()`, which refuses to replace a name. |
+| `generate.py` | Takes of one or more units in one voice | Reads a units file only; the Ghost's script and its options are gone. Added `--respell`. Direction is optional. Token limit raised to 4096: the default cut slow takes off at about 47.5 s. |
+| `transcribe.py` | Word check with Fish ASR | Nothing |
+| `measure.py` | Level, timing, gaps and pitch | Pitch fixed: it locked on to sub-multiples of the true pitch. Range now 55 to 500 Hz. |
+| `rise.py` | Does the line end up or down | Nothing |
+| `join_cut.py` | Keeps spans of a take and crossfades the joins, for trimming a pause | Added `--lead`: silence at the start of listening copies |
+| `level_match.py` | Copies of takes at one loudness, for comparing by ear. Gain only. | New here, not a port |
+
+## A voice, from brief to audition
+
+```
+python pipeline/design.py casting/<name>-briefs.json --label <name>-design-a
+python pipeline/save_design.py takes/<design run> <candidate> --title <name> --role "<Role>" --record casting/<name>.json
+python pipeline/generate.py B1 B2 --units direction/<name>-beats.json --respell direction/respell.json --voice <name> --label <name>-audition-a --takes 3
+python pipeline/transcribe.py takes/<audition run>
+python pipeline/measure.py takes/<audition run>
+python pipeline/rise.py "takes/<audition run>/*.wav"
+```
+
+The file formats are in the docstrings of `design.py` and `generate.py`. `design.py`, `generate.py` and `transcribe.py` are billed.

@@ -4,6 +4,9 @@ Dated log, newest first. The series bible holds the full running log for collabo
 
 | Date | Decision | Source |
 |---|---|---|
+| 2026-12-12 | Box is voiced by the Fish library voice "Ashleigh" for development. Licence unresolved: it must be cleared before release. Round 1 of voice design was rejected. | Groucho |
+| 2026-12-12 | Box has no steel in her voice. She is soft, calm, highly intelligent. This supersedes the steel baseline in the narrator spec v0.3.4, which the producer has still to update. | Groucho |
+| 2026-12-12 | Box's two reference takes are chosen: the Prelude opening and the final-chapter drama (`casting/box-locked.json`). Her pace varies with the thought. Dreamy scenes sit low, with headroom kept for drama. Drama is held in and, in the end scene, fast. | Groucho |
 | 2026-12-12 | The repo is public. The specs, the excerpts quoted in them and the project docs may be published. The novel text and the recording scripts stay local until ready, then go public. | Groucho |
 | 2026-12-12 | Repo set up from the Amphetamine engineer's HANDOVER.md. Folder layout per its section 7. No pipeline code copied yet. | Groucho |
 | 2026-12-12 | Order of play: 1) repo and docs, 2) Box voice design in Fish against spec v0.3.4, 3) the Prelude script in the Amphetamine format, then to production. | Groucho |

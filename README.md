@@ -26,15 +26,15 @@ Secrets: the Fish Audio key goes in `.env`. Neither it nor voice ids are ever co
 
 ## Setup
 
-Python 3.13 and ffmpeg. `pip install -r requirements.txt`.
+Python 3.13 and ffmpeg. In a virtual environment (`python -m venv .venv`, then `.venv\Scripts\activate`): `pip install -r requirements.txt`.
 
 ## Porting the pipeline
 
 The tools are in `grouchojones/amphetamine`, `pipeline/`. Port them in the order the work needs them, and test each one here before relying on it (HANDOVER section 8).
 
-1. **Box's voice design.** `design.py`, `save_design.py`, `voices.py`, `transcribe.py`, `measure.py`. No play-specific paths were found in these.
-2. **Recording narration.** `generate.py`. Change `SCRIPT` first: it points at the Ghost's script and is read on every run.
-3. **Recording the cast.** `dialogue.py` (always pass `--script`), `who.py`, `rise.py`. `who_voice.py` must be retrained on solo audio of the new cast.
+1. **Box's voice design.** `design.py`, `save_design.py`, `voices.py`, `transcribe.py`, `measure.py`. **Ported 2026-12-12**, with `rise.py`; changes are listed in `pipeline/README.md`.
+2. **Recording narration.** `generate.py`. **Ported 2026-12-12** for auditions. It reads a units file, not a script.
+3. **Recording the cast.** `dialogue.py` (always pass `--script`), `who.py`. `who_voice.py` must be retrained on solo audio of the new cast.
 4. **The trailer clone.** `clone.py`. Change the hard-coded speaker credit before use.
 5. **Mixing.** Write one general scene mixer with cast, positions and room in a config file. Use `scene2a.py` for ideas only. Then `join_cut.py`, `splice_exchange.py`, `append.py`, and the synthesised sounds (`sfx.py`, `wind.py` and the rest) as a library.
 6. **Episodes.** `episode.py` (title, artist, filename and source are hard-coded) and `ep_transcript.py`. Reset the project folder name in `archive_sessions.py` and reinstall its pre-push hook.
