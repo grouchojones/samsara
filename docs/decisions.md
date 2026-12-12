@@ -4,9 +4,11 @@ Dated log, newest first. The series bible holds the full running log for collabo
 
 | Date | Decision | Source |
 |---|---|---|
-| 2026-12-12 | Box is voiced by the Fish library voice "Ashleigh" for development. Licence unresolved: it must be cleared before release. Round 1 of voice design was rejected. | Groucho |
-| 2026-12-12 | Box has no steel in her voice. She is soft, calm, highly intelligent. This supersedes the steel baseline in the narrator spec v0.3.4, which the producer has still to update. | Groucho |
-| 2026-12-12 | Box's two reference takes are chosen: the Prelude opening and the final-chapter drama (`casting/box-locked.json`). Her pace varies with the thought. Dreamy scenes sit low, with headroom kept for drama. Drama is held in and, in the end scene, fast. | Groucho |
+| 2026-12-12 | Box locked on Ashleigh for development, with two reference takes: the Prelude opening and the end scene. The takes win over the spec where they differ. Pace follows the thought; dreamy scenes sit low; drama is held in. Strandbeests = "strand-baysts". Spec v0.6 replaces v0.5. | Groucho |
+| 2026-12-12 | Casting: Ashleigh, a Fish library voice ("middle-aged Scottish narrator, calm"), is Box's development voice, chosen from six Scottish library voices after round 2. Licence unresolved: nothing recorded in her voice is final until it is cleared (spec v0.5, section 17). | Groucho |
+| 2026-12-12 | Box may be dreamy and airy: inward, as if remembering. Not vague, sleepy or mystical. Approach it in steps in the direction (spec v0.5, section 10). | Groucho |
+| 2026-12-12 | Pronunciation: "d Atwusk'niges" is one word, "dat-whoosk-neesh". The d joins the name; it is not "Dee". Spec v0.5. | Groucho |
+| 2026-12-12 | No steel in Box's voice. Soft, calm, highly intelligent. Touchstone: early Karen Gillan (ear only). Round 1 designed voices rejected. Spec v0.5 replaces v0.3.4. | Groucho |
 | 2026-12-12 | The repo is public. The specs, the excerpts quoted in them and the project docs may be published. The novel text and the recording scripts stay local until ready, then go public. | Groucho |
 | 2026-12-12 | Repo set up from the Amphetamine engineer's HANDOVER.md. Folder layout per its section 7. No pipeline code copied yet. | Groucho |
 | 2026-12-12 | Order of play: 1) repo and docs, 2) Box voice design in Fish against spec v0.3.4, 3) the Prelude script in the Amphetamine format, then to production. | Groucho |
@@ -17,7 +19,7 @@ Dated log, newest first. The series bible holds the full running log for collabo
 | 2026-12-12 | Trailer v1 locked as text (`docs/scripts/trailer-v1.md`). Voiced by a fresh Fish clone of the author's own voice, made with permission. Not the Amphetamine clone. | Groucho |
 | 2026-12-12 | Pronunciations: Zz = "Zee". Ke2 = "Kay-two". Jura = JOO-ra. Pronouns ze/hir = "zee"/"here". Full list in the narrator spec. | Groucho |
 | 2026-12-12 | Box narrates from the future and knows everything, with no in-world mechanism. Her sources are Ke2, Slim and Hope. A few frame-breaking lines, written by the author, may name her sources; two or three in the season. | Groucho |
-| 2026-12-12 | Box: age 41, soft Highland burr, timbre in her forties with younger energy. Steel by default, tenderness only in moments. | Groucho |
+| 2026-12-12 | Box: age 41, soft Highland burr, timbre in her forties with younger energy. Steel by default, tenderness only in moments. Steel superseded the same day: see the soft, calm entry above. | Groucho |
 | 2026-12-12 | Form: enhanced narration. Ophelia Box narrates close and dry; the cast voices the dialogue. | Groucho |
 | 2026-12-12 | Novel: Escape From Samsara. The Water Bear deferred. | Groucho |
 

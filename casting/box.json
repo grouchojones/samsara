@@ -1,6 +1,7 @@
 {
   "role": "Ophelia Box",
-  "voice": "<fish-voice:lib-ashleigh>",
+  "voice": "<fish-voice:box>",
+  "voice_name_note": "Box is mapped to Ashleigh in casting/voices.local.json only. Take manifests from 2026-12-12 call the same voice lib-ashleigh.",
   "library_title": "Ashleigh - Calm Scottish Female Narrator",
   "status": "chosen for development by the director, 2026-12-12; not locked",
   "director_note": "Ashleigh is chosen as Box for development. Note her licence status as unresolved.",

@@ -20,7 +20,7 @@ Read HANDOVER.md before starting. It is how we work.
 - `direction/`: briefs, cue lists, tag-map.md.
 
 ## The piece
-- Narrator: Ophelia Box. Close and dry on every line, never in the room. She voices no dialogue. Spec: `docs/specs/voice-spec-ophelia-box-narrator-v0.3.4.md`.
+- Narrator: Ophelia Box. Close and dry on every line, never in the room. She voices no dialogue. Spec: `docs/specs/voice-spec-ophelia-box-narrator-v0.6.md`.
 - Cast: one voice per recurring character across all episodes, at room distance with the room's acoustic. Hold each position.
 - Pronunciations are in the voice spec. Respell in the request, never in the script.
 - Episode format and the music and wind rules are in the sound bible, sections 1A, 7 and 9. Music is Adrian North's; the mix is Tom McCreery's.

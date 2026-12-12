@@ -7,14 +7,14 @@ The standing company of synthetic voices, shared across the author's projects. O
 | | |
 |---|---|
 | Role | Narrator, Escape From Samsara (and later The Water Bear) |
-| Service | Fish Audio, public library voice "Ashleigh", in development. **Licence unresolved.** |
-| Spec | `docs/specs/voice-spec-ophelia-box-narrator-v0.3.4.md` |
+| Service | Fish Audio. Development voice: Ashleigh, a library voice. Licence unresolved. |
+| Spec | `docs/specs/voice-spec-ophelia-box-narrator-v0.6.md` |
 | Position | Close and dry, every line |
-| Voice name | `<fish-voice:lib-ashleigh>` |
-| References | None yet. Test beats are in the spec. |
-| Locked takes | None yet |
+| Voice name | `<fish-voice:box>` (Ashleigh, for development) |
+| References | Two locked reference takes (spec v0.6, section 0). Audio kept off the repo. |
+| Locked takes | Prelude opening; end scene (development only) |
 | Works played | None yet. First: the Prelude, Ep 1. |
-| Status | Chosen for development 2026-12-12; licence open. Two reference takes locked in `casting/box-locked.json`. |
+| Status | Spec v0.6. Round 1 designed voices rejected. Ashleigh chosen for development after round 2. Nothing is final until her licence is cleared. |
 
 ## Trailer voice (the author)
 
