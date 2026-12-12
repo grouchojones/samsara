@@ -1,0 +1,43 @@
+{
+  "role": "Ophelia Box",
+  "voice": "<fish-voice:lib-ashleigh>",
+  "library_title": "Ashleigh - Calm Scottish Female Narrator",
+  "status": "chosen for development by the director, 2026-12-12; not locked",
+  "director_note": "Ashleigh is chosen as Box for development. Note her licence status as unresolved.",
+  "licence": {
+    "status": "UNRESOLVED",
+    "fish_licensed_flag": false,
+    "origin": "uploaded by a library user; nothing shows that the speaker consented",
+    "before_release": "written consent or clearance for the voice, and Fish's answer on commercial use of library voices",
+    "director_note": [
+      "i am happy to pay for a voice (2026-12-12)",
+      "we can't do hiring yet. we are early in pre-production (2026-12-12)",
+      "we are far from release (2026-12-12)"
+    ]
+  },
+  "chosen_from": "casting/box-library-a.json",
+  "chosen_on": "takes/2026-12-12-box-passage-matched/5-ashleigh.wav",
+  "reference_read": {
+    "take": "takes/2026-12-12-box-softer-range-slower/box-softer-range-slower.wav",
+    "director_note": "i love it! (2026-12-12)",
+    "recipe": {
+      "direction": "extremely soft, barely voiced, more breath than voice, airy, dreamy, very close and private, a quick clever mind running ahead of her, words light and fast, short rests, expressive and full of changing feeling, the melody rising and falling, never louder",
+      "wrap": "<soft>",
+      "mood_cues": "short bracketed cues at the turns of thought",
+      "speed": 1.22
+    },
+    "edit": "rests about 30% longer; 1 s of silence at the start of listening copies"
+  },
+  "drama_read": {
+    "take": "takes/2026-12-12-box-dream-and-drama/2-drama-held-in.wav",
+    "source": "takes/2026-12-12-box-drama-a/D1-t06.wav",
+    "director_note": "2 is good. 3 is too much. i can keep 2. (2026-12-12)",
+    "recipe": {
+      "direction": "soft, close and private, a dreamer who has walked into a nightmare, deep feeling held just under the surface, breath catching, the pace changing with the shock, intimate, never shouting",
+      "wrap": "<soft>",
+      "mood_cues": "short bracketed cues at the turns of thought",
+      "speed": 1.1
+    }
+  },
+  "locked_takes": "casting/box-locked.json"
+}

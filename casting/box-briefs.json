@@ -1,0 +1,9 @@
+{
+  "note": "Ophelia Box, narrator. Spec: docs/specs/voice-spec-ophelia-box-narrator-v0.3.4.md. Original voices; no real person is imitated. The line is her TWB diary, quoted in spec section 10.",
+  "line": "Do I trust these people? It seems I already do. I'm behaving like an embedded reporter. Where's my vaunted objectivity? We shall see.",
+  "briefs": [
+    {"name": "BX1-steel", "seed": 1101, "instruction": "A Scottish woman of forty-one from the Highlands, an academic historian. Soft, educated Highland accent, clear vowels and a light tapped r. Mid-range voice, mature timbre, crisp attack. Plain, direct statement at a quick conversational pace. Cool, exact, unsentimental, with dry wit underneath. Close microphone, dry studio."},
+    {"name": "BX2-quick", "seed": 2202, "instruction": "A Scottish woman in her early forties from Inverness, brilliant, restless and curious. Light Highland lilt, educated, lightly tapped r. Mid-range voice with a mature timbre and youthful energy. Fast, alert, candid speech with small quick inflections, as if thinking aloud. Wry and unfiltered, firm underneath. Close microphone, dry studio."},
+    {"name": "BX3-grain", "seed": 3303, "instruction": "A well-travelled Scottish woman of forty-one, raised in the northern Highlands. Soft Highland burr, educated and unforced. Mid-range voice with a slight natural grain. Frank, tough and level, speaking plainly at a brisk pace, landing each point early and moving on. Fierce, guarded, dryly amused. Close microphone, dry studio."}
+  ]
+}

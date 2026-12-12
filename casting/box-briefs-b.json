@@ -1,0 +1,11 @@
+{
+  "note": "Ophelia Box, narrator. Spec: docs/specs/voice-spec-ophelia-box-narrator-v0.3.4.md. Original voices; no real person is imitated. The line is her TWB diary, quoted in spec section 10. Second try at BX1: run a was interpreted by the service as 'thick Scottish Highland'; only the accent wording changed.",
+  "line": "Do I trust these people? It seems I already do. I'm behaving like an embedded reporter. Where's my vaunted objectivity? We shall see.",
+  "briefs": [
+    {
+      "name": "BX1-steel-b",
+      "seed": 1101,
+      "instruction": "A Scottish woman of forty-one from the Highlands, an academic historian. Very light, soft, educated Highland accent, easily understood, clear vowels and a light tapped r. Mid-range voice, mature timbre, crisp attack. Plain, direct statement at a quick conversational pace. Cool, exact, unsentimental, with dry wit underneath. Close microphone, dry studio."
+    }
+  ]
+}
