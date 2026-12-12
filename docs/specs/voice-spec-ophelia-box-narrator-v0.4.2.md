@@ -1,6 +1,6 @@
 # Voice spec: Ophelia Box, narrator
 
-Escape From Samsara, Season One. Version 0.4.1, 12 December 2026.
+Escape From Samsara, Season One. Version 0.4.2, 12 December 2026.
 
 Key: **[DECIDED]** settled with Groucho. **[OPEN]** waiting on Groucho. **[GUESS]** editor's inference, not supported by the supplied text.
 
@@ -159,8 +159,9 @@ Pronunciation lexicon. **[DECIDED by Groucho]** Respellings go into the request 
 | Ke2 | "K2", like the mountain: "Kay-two". | Kay-two | Correct in all takes. |
 | Kitou | "Key-two", no gap. | Keetoo | Not tested. |
 | Gorgonza | The Italian way, as in Gorgonzola. | Gor-gon-dza **[GUESS on the z]** | No fault reported. |
-| d | "Dee". | Dee | No fault reported. |
-| Atwusk'niges | "at-whoosh-neesh". | At-whoosh-neesh | Failed: heard as "at Hushnish". Use phoneme tags. |
+| d Atwusk'niges | One word: "dat-whoosk-neesh". The d joins the name; it is not "Dee". **[DECIDED, supersedes v0.3 to v0.4.1]** | Dat-whoosk-neesh | Round 1 used the old ruling. Use phoneme tags. |
+| Atwusk'niges (alone) | "at-whoosk-neesh": "whoosk", not "whoosh". | At-whoosk-neesh | Failed: heard as "at Hushnish". Use phoneme tags. |
+| d + other names | The d joins the following word, as in "d Strategos". **[GUESS: extended from Groucho's ruling on d Atwusk'niges; confirm]** | Join in the respelling, e.g. "Dstrategos" | Not tested. |
 | Algoma'aa | "al-go-ma". | Al-go-ma | Not tested. |
 | Skåligo | "skal-ee-go". | Skal-ee-go | Not tested. |
 | Fluxor | "flux-or". | Flux-or | No fault reported. |
@@ -259,7 +260,7 @@ Reserve: "This was like cycling on trainer wheels. / Like flying. / This was fly
 
 ## 17. Open
 
-1. Phoneme spellings for Lhotse and Atwusk'niges, to confirm by ear.
+1. Phoneme spellings for Lhotse and "d Atwusk'niges", to confirm by ear. Check that the d joins the name in every take.
 2. The z in Gorgonza.
 3. Pilot question: how Box narrates Macro and Kitou (section 14).
 4. Forties timbre or the younger sound of the touchstone (sections 3 and 5).
