@@ -1,0 +1,9 @@
+# Python 3.13. ffmpeg must be on PATH.
+numpy
+scipy
+soundfile
+requests
+librosa
+scikit-learn
+pyloudnorm
+msgpack
