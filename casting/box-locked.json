@@ -1,6 +1,6 @@
 {
   "role": "Ophelia Box",
-  "voice": "<fish-voice:lib-ashleigh>",
+  "voice": "<fish-voice:box>",
   "locked": "the two takes below, as Box's reference reads; the voice itself is still 'for development' because its licence is UNRESOLVED (casting/box.json)",
   "takes": {
     "prelude_opening": {
