@@ -4,7 +4,7 @@ Dated log, newest first. The series bible holds the full running log for collabo
 
 | Date | Decision | Source |
 |---|---|---|
-| 2026-12-12 | The repo is public. The specs, the excerpts quoted in them and the project docs may be published. The novel text and the recording scripts stay out. | Groucho |
+| 2026-12-12 | The repo is public. The specs, the excerpts quoted in them and the project docs may be published. The novel text and the recording scripts stay local until ready, then go public. | Groucho |
 | 2026-12-12 | Repo set up from the Amphetamine engineer's HANDOVER.md. Folder layout per its section 7. No pipeline code copied yet. | Groucho |
 | 2026-12-12 | Order of play: 1) repo and docs, 2) Box voice design in Fish against spec v0.3.4, 3) the Prelude script in the Amphetamine format, then to production. | Groucho |
 | 2026-12-12 | Episode format. Ep 1 opens cold on the Prelude, then title and trailer. Later episodes: title, chapter, trailer at the end. Full trailer in Eps 1 and 2. From Ep 3 a ten-second ident, then the theme's closing fragment. Ch 13 has no trailer: the full theme plays once, over a wind that cannot exist in space. | Groucho, producer |

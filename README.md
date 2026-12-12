@@ -43,4 +43,4 @@ Read but don't copy: `stitch.py`, `stitch_doof.py`, `bed.py`, `intro_bed.py`, `b
 
 ## Rights
 
-The author has chosen to publish the project documents, including the short passages of the novel quoted in the specs as test beats. The novel itself and the recording scripts are not published here. Settle rights for music, voices and source recordings before release (HANDOVER section 7).
+The author has chosen to publish the project documents, including the short passages of the novel quoted in the specs as test beats. The novel itself and the recording scripts stay local until they are ready. They will be published here later. Settle rights for music, voices and source recordings before release (HANDOVER section 7).
