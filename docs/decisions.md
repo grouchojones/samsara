@@ -4,8 +4,10 @@ Dated log, newest first. The series bible holds the full running log for collabo
 
 | Date | Decision | Source |
 |---|---|---|
-| 2026-12-12 | Pronunciation: "d Atwusk'niges" is one word, "dat-whoosk-neesh". The d joins the name; it is not "Dee". Spec v0.4.2. | Groucho |
-| 2026-12-12 | No steel in Box's voice. Soft, calm, highly intelligent. Touchstone: early Karen Gillan (ear only). Round 1 designed voices rejected. Spec v0.4.2 replaces v0.3.4. | Groucho |
+| 2026-12-12 | Casting: Ashleigh, a Fish library voice ("middle-aged Scottish narrator, calm"), is Box's development voice, chosen from six Scottish library voices after round 2. Licence unresolved: nothing recorded in her voice is final until it is cleared (spec v0.5, section 17). | Groucho |
+| 2026-12-12 | Box may be dreamy and airy: inward, as if remembering. Not vague, sleepy or mystical. Approach it in steps in the direction (spec v0.5, section 10). | Groucho |
+| 2026-12-12 | Pronunciation: "d Atwusk'niges" is one word, "dat-whoosk-neesh". The d joins the name; it is not "Dee". Spec v0.5. | Groucho |
+| 2026-12-12 | No steel in Box's voice. Soft, calm, highly intelligent. Touchstone: early Karen Gillan (ear only). Round 1 designed voices rejected. Spec v0.5 replaces v0.3.4. | Groucho |
 | 2026-12-12 | The repo is public. The specs, the excerpts quoted in them and the project docs may be published. The novel text and the recording scripts stay local until ready, then go public. | Groucho |
 | 2026-12-12 | Repo set up from the Amphetamine engineer's HANDOVER.md. Folder layout per its section 7. No pipeline code copied yet. | Groucho |
 | 2026-12-12 | Order of play: 1) repo and docs, 2) Box voice design in Fish against spec v0.3.4, 3) the Prelude script in the Amphetamine format, then to production. | Groucho |

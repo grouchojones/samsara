@@ -1,10 +1,10 @@
 # Voice spec: Ophelia Box, narrator
 
-Escape From Samsara, Season One. Version 0.4.2, 12 December 2026.
+Escape From Samsara, Season One. Version 0.5, 12 December 2026.
 
 Key: **[DECIDED]** settled with Groucho. **[OPEN]** waiting on Groucho. **[GUESS]** editor's inference, not supported by the supplied text.
 
-Sources: TWB v2.1 full text (Ch1, Ch2, Ch10 and the Coda read closely), EFS v2.11, EFS Prelude, round 1 auditions (12 December).
+Sources: TWB v2.1 full text (Ch1, Ch2, Ch10 and the Coda read closely), EFS v2.11, EFS Prelude, round 1 and round 2 auditions (12 December).
 
 ---
 
@@ -38,18 +38,20 @@ Sources: TWB v2.1 full text (Ch1, Ch2, Ch10 and the Coda read closely), EFS v2.1
 - Calm: unhurried and settled. Nothing in the voice is anxious to be heard.
 - Intelligent: heard in where the weight falls in a sentence and in the timing of the turn. Never in speed, never in diction, never in a lecturing tone.
 - Wry: an amused undertone, very light. Never sarcastic.
+- Dreamy and airy: inward, as if remembering. **[DECIDED, Groucho's words after round 2]** Airy is welcome. She narrates from the future, so the whole story is memory to her. Dreamy means she is half inside the memory as she tells it. It does not mean vague, sleepy or mystical. The mind stays sharp under it.
 - Tenderness and wonder are registers inside the softness (section 9). They do not leave it.
 
 **Touchstone: early Karen Gillan.** **[DECIDED, Groucho's reference]** A register reference for the listener's ear only: soft Highland speech, light touch, a quick mind under a calm surface. Gillan is from Inverness, so the accent reference fits the Highland ruling.
 - Never imitate, clone or approximate her voice. Never name her, or any real person, in a design brief, a direction or a search. Reject any library voice that presents itself as her or as a soundalike.
-- Her early work sounds younger than 41. The forties timbre (section 5) stands unless Groucho rules otherwise. **[OPEN]**
+- Her early work sounds younger than 41. The forties timbre stands. **[DECIDED]**
 
 ## 4. Failures, in the order to check them
 
 1. **Forceful or presenter-bright.** Round 1 produced three of these: bright, American, forceful, "call centre", "almost anti-Boxes". Any voice that projects, sells, or sounds like a presenter, an announcer or customer service fails at once.
 2. **Not Scottish.** A neutral or American accent fails, however good the voice.
 3. **The gentle, maternal storyteller.** A soft voice is close to this failure. The difference: the maternal voice soothes and reassures the listener. Box does not manage the listener. She is soft because she is calm, not because she is comforting.
-4. **Performed character.** A narrator who acts out Box's mess, drama or fierceness. If the voice editorialises on a line the text undermines, it is the wrong voice (kit rule).
+4. **Dreamy gone too far.** Whispered, sleepy, vague or mystical, or so airy that words lose their edges. Dreamy is inward attention, not lost attention. If she sounds as if she doesn't know what comes next, it fails.
+5. **Performed character.** A narrator who acts out Box's mess, drama or fierceness. If the voice editorialises on a line the text undermines, it is the wrong voice (kit rule).
 
 ## 5. Register and age
 
@@ -57,7 +59,6 @@ Sources: TWB v2.1 full text (Ch1, Ch2, Ch10 and the Coda read closely), EFS v2.1
 - Timbre in her forties. **[DECIDED]**
 - The earlier ruling "younger energy" now means a young mind, not young energy. Her youth is in curiosity, not in pace, attack or brightness. **[GUESS: editor's reading of the two rulings together]**
 - Small pitch movements inside a narrow band. No announcer polish.
-- If the touchstone wins over the forties timbre, this section changes to: young-sounding, with age heard only in the calm. **[OPEN]**
 
 ## 6. Accent
 
@@ -72,6 +73,7 @@ Sources: TWB v2.1 full text (Ch1, Ch2, Ch10 and the Coda read closely), EFS v2.1
 ## 7. Tempo
 
 - Unhurried. Conversational, never rushed. **[DECIDED]**
+- Space between thoughts, not inside them. A pause belongs at a paragraph break or a turn of thought. A pause the text does not mark is a fault (round 2: Ashleigh added one after "Nothing moved"). Pauses inserted everywhere flatten pace as information.
 - Quick of mind is not quick speech. She lands the point of a sentence a fraction early and does not underline it. That is the intelligence.
 - She slows further for two things only: wonder and grief. Pace is information.
 - A one-line paragraph is a held beat.
@@ -90,7 +92,7 @@ Sources: TWB v2.1 full text (Ch1, Ch2, Ch10 and the Coda read closely), EFS v2.1
 - **Tenderness: moments only.** For people. In the Prelude, at most twice (section 13, paragraphs 8 and 10).
 - **Wonder: her curiosity breaking through.** **[DECIDED]** For things and places.
   - Shows as dwell time. She slows and lets an image land, then moves on.
-  - The voice never swells. No hush, no breathiness, no rising awe.
+  - The voice never swells. No hush, no rising awe.
   - Wonder without reverence. Delighted, not humbled.
   - TWB model: "This was like cycling on trainer wheels. / Like flying. / This was flying." (Ch1)
 - The Coda is her rest, not her register. **[DECIDED]**
@@ -105,7 +107,7 @@ Round 1 showed that Fish reads brief adjectives literally. "Steel: crisp, cool, 
 
 **Never use** in a voice-design brief, a direction or a tag:
 
-steel, steely, crisp, cool, exact, precise, forceful, confident, assertive, authoritative, commanding, strong, bright, energetic, dynamic, punchy, lively, quick, fast, restless, tough, gritty, grain, grainy, frank, fierce, feisty, intense, dramatic, clear, professional, polished, broadcast, narrator, storyteller, young, youthful, energy, broad, thick, strong accent.
+whispered, whisper, sleepy, ethereal, mystical, steel, steely, crisp, cool, exact, precise, forceful, confident, assertive, authoritative, commanding, strong, bright, energetic, dynamic, punchy, lively, quick, fast, restless, tough, gritty, grain, grainy, frank, fierce, feisty, intense, dramatic, clear, professional, polished, broadcast, narrator, storyteller, young, youthful, energy, broad, thick, strong accent.
 
 **Use with care:**
 
@@ -114,6 +116,12 @@ steel, steely, crisp, cool, exact, precise, forceful, confident, assertive, auth
 - intelligent, clever: pull toward lecturer or presenter. Let the text show it.
 
 The list applies to the voice, not the mind. "Bright mind" is a fair description of Box but must not appear in a brief: Fish will hear "bright".
+
+**Dreamy and airy are allowed.** **[DECIDED]** Approach them in steps, not in one jump. Fish reads adjectives literally, so one strong word can overshoot into whispered or sleepy. **[GUESS, based on rounds 1 and 2]**
+- Step 1: softer, more inward, unhurried between thoughts, as if remembering.
+- Step 2: add "a little airy".
+- Step 3: add "dreamy".
+- Stop at the step Groucho likes. Go back one step if a take fails section 4, item 4.
 
 **Safe:** soft, calm, quiet, low, unhurried, close, intimate, thoughtful, settled, lightly amused, Scottish, Highland, softly spoken.
 
@@ -244,7 +252,7 @@ Source: EFS Prelude.
 Source: EFS Prelude.
 
 - Pass: the pace slows and each image lands. "ran" lifts softly with delight. Curiosity, not awe.
-- Fail: bright or excited. Hushed or breathy. Swelling volume. "ethereal" painted. Documentary reverence.
+- Fail: bright or excited. Hushed or whispered. Swelling volume. "ethereal" painted. Documentary reverence.
 
 Reserve: "This was like cycling on trainer wheels. / Like flying. / This was flying." (TWB Ch1). Pass: amused, then the wonder breaks through, with no swell.
 
@@ -258,10 +266,36 @@ Reserve: "This was like cycling on trainer wheels. / Like flying. / This was fly
 - Fish models read inline square-bracket tags as instructions. The project's `[TAKE]` and `[SFX]` markup must never reach the model.
 - No emotion tags on Box by default. A tag fixes a specific failed line and is logged.
 
-## 17. Open
+## 17. Casting
+
+### Development voice: Ashleigh
+
+- Chosen by Groucho for development after round 2, from six Scottish library voices. **[DECIDED]** Fish library label: "middle-aged Scottish narrator, calm".
+- Groucho: "closest by far". The other five were "too bright, too assertive. call center voices."
+- Direction for development: softer and more inward (section 10, "Dreamy and airy are allowed": in steps).
+- Watch: she is the slowest of the six and adds pauses the text does not mark. Unhurried is right. Extra pauses are a fault (section 7).
+
+### Licence risk
+
+- Licence status: unresolved. A public library listing does not prove the uploader had the right to share the voice. (Production thread's reading of Fish's terms, not legal advice.)
+- Nothing recorded in Ashleigh's voice is final until the licence is cleared.
+- Path to clearance, in order:
+  1. Check whether Fish marks the voice as licensed. If so, clearance is done.
+  2. If not, contact the uploader through Fish and ask for written consent for commercial use, with the identity of the person whose voice it is.
+  3. If consent is not available, Ashleigh becomes the reference for the sound only. Cast a licensed voice or a consenting Scottish speaker to match it, and rerun the four beats.
+- Credits disclose that the narration is AI-generated, whichever path is taken.
+
+### What rounds 1 and 2 taught
+
+- Fish reads brief adjectives literally. Character words ("steel") produced the wrong sound. Briefs describe sound only, in quiet words.
+- Designed voices from text drifted bright and American. Library voices filtered on accent did better. Accent first.
+- Respellings fixed Ke2 but not Lhotse or Atwusk'niges. Hard names need phoneme tags, set up on the chosen voice only.
+- Level-match before comparing. Loudness differences change how a voice is judged.
+
+## 18. Open
 
 1. Phoneme spellings for Lhotse and "d Atwusk'niges", to confirm by ear. Check that the d joins the name in every take.
 2. The z in Gorgonza.
 3. Pilot question: how Box narrates Macro and Kitou (section 14).
-4. Forties timbre or the younger sound of the touchstone (sections 3 and 5).
+4. Ashleigh's licence (section 17).
 5. Realign with the Amphetamine voice-spec template once it is uploaded.

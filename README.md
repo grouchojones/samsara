@@ -12,7 +12,7 @@ Series bible (shared, always current): https://claude.ai/artifact/C2vfDCBAAzhisN
 | `HANDOVER.md` | How we make audio drama, from the Amphetamine production. Unchanged. | Yes |
 | `docs/decisions.md` | Dated decision log | Yes |
 | `docs/voice-registry.md` | The standing company of voices | Yes |
-| `docs/specs/` | Narrator voice spec v0.4.2, episode map v0.2, sound bible v0.3 | Yes |
+| `docs/specs/` | Narrator voice spec v0.5, episode map v0.2, sound bible v0.3 | Yes |
 | `docs/scripts/` | Short texts cleared for publication: trailer v1 | Yes |
 | `docs/founding-kit.md` | The project's founding kit and standing editorial rules | Yes |
 | `docs/reference/` | Amphetamine v5 audio script, the format reference | Yes |
