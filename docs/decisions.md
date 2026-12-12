@@ -4,6 +4,7 @@ Dated log, newest first. The series bible holds the full running log for collabo
 
 | Date | Decision | Source |
 |---|---|---|
+| 2026-12-12 | Box locked on Ashleigh for development, with two reference takes: the Prelude opening and the end scene. The takes win over the spec where they differ. Pace follows the thought; dreamy scenes sit low; drama is held in. Strandbeests = "strand-baysts". Spec v0.6 replaces v0.5. | Groucho |
 | 2026-12-12 | Casting: Ashleigh, a Fish library voice ("middle-aged Scottish narrator, calm"), is Box's development voice, chosen from six Scottish library voices after round 2. Licence unresolved: nothing recorded in her voice is final until it is cleared (spec v0.5, section 17). | Groucho |
 | 2026-12-12 | Box may be dreamy and airy: inward, as if remembering. Not vague, sleepy or mystical. Approach it in steps in the direction (spec v0.5, section 10). | Groucho |
 | 2026-12-12 | Pronunciation: "d Atwusk'niges" is one word, "dat-whoosk-neesh". The d joins the name; it is not "Dee". Spec v0.5. | Groucho |

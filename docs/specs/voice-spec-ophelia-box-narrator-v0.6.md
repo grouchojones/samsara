@@ -1,6 +1,6 @@
 # Voice spec: Ophelia Box, narrator
 
-Escape From Samsara, Season One. Version 0.5, 12 December 2026.
+Escape From Samsara, Season One. Version 0.6, 12 December 2026.
 
 Key: **[DECIDED]** settled with Groucho. **[OPEN]** waiting on Groucho. **[GUESS]** editor's inference, not supported by the supplied text.
 
@@ -8,12 +8,28 @@ Sources: TWB v2.1 full text (Ch1, Ch2, Ch10 and the Coda read closely), EFS v2.1
 
 ---
 
+## 0. Reference takes
+
+Box is locked on Ashleigh for development, with two reference takes approved by Groucho. **[DECIDED]**
+
+- The Prelude opening: `takes/2026-12-12-box-sentence-beats/opening.wav`
+- The end scene: `takes/2026-12-12-box-drama-fast/box-drama-fast.wav`
+
+The takes are the primary guide to her voice. Where this spec and the takes disagree, the takes win, and the spec is corrected. The recipe for each take and Groucho's notes are in `casting/box-locked.json`. The audio stays on the production machine and out of the public repo.
+
+What the takes taught:
+- Pace follows the thought (section 7).
+- Dreamy scenes sit low (section 5).
+- Drama is held in (section 9).
+
+The voice is still for development only. The licence is unresolved (section 17).
+
 ## 1. Role and position
 
 - Box narrates. She voices no dialogue. The cast voices every spoken line. **[DECIDED]**
 - She is a plain external narrator. She tells the story from the future, after the events of EFS, and knows everything. **[DECIDED]**
 - Her knowledge comes from people, not from a mechanism. She witnessed none of EFS. By the end of the book she has met Ke2, Slim and Hope, and the rest is a story they told her. Between them they know everything. Slim knows every atom of it. **[DECIDED]**
-- The voice never marks a source. She does not sound second-hand. She tells it as known.
+- The voice never marks a source. She does not sound second-hand. She tells it as known. The exception: a few frame-breaking lines, written by the author, may name her sources, two or three in the season. **[DECIDED, decision log]**
 - Mic position: close and dry, every episode, every line. The cast sits at room distance with the room's acoustic. The gap tells the listener who is in the story and who is not. Never move her into the room. **[DECIDED]**
 - Dialogue tags mostly become redundant once the cast carries the line. Cut them in the recording script unless the tag carries manner or timing the actor cannot. This is a script decision, logged per episode.
 
@@ -59,6 +75,7 @@ Sources: TWB v2.1 full text (Ch1, Ch2, Ch10 and the Coda read closely), EFS v2.1
 - Timbre in her forties. **[DECIDED]**
 - The earlier ruling "younger energy" now means a young mind, not young energy. Her youth is in curiosity, not in pace, attack or brightness. **[GUESS: editor's reading of the two rulings together]**
 - Small pitch movements inside a narrow band. No announcer polish.
+- Dreamy scenes sit low: in inward, remembering passages the pitch settles lower, not higher or lighter. **[DECIDED, from the reference takes]**
 
 ## 6. Accent
 
@@ -73,6 +90,7 @@ Sources: TWB v2.1 full text (Ch1, Ch2, Ch10 and the Coda read closely), EFS v2.1
 ## 7. Tempo
 
 - Unhurried. Conversational, never rushed. **[DECIDED]**
+- Pace follows the thought. **[DECIDED, from the reference takes]** When the thought moves quickly, she moves with it. When it turns or opens, she slows. There is no fixed narrating speed.
 - Space between thoughts, not inside them. A pause belongs at a paragraph break or a turn of thought. A pause the text does not mark is a fault (round 2: Ashleigh added one after "Nothing moved"). Pauses inserted everywhere flatten pace as information.
 - Quick of mind is not quick speech. She lands the point of a sentence a fraction early and does not underline it. That is the intelligence.
 - She slows further for two things only: wonder and grief. Pace is information.
@@ -88,6 +106,7 @@ Sources: TWB v2.1 full text (Ch1, Ch2, Ch10 and the Coda read closely), EFS v2.1
 ## 9. Affect
 
 - **Baseline: soft, calm, wry.** **[DECIDED]**
+- Drama is held in. **[DECIDED, from the reference takes]** In dramatic scenes the voice stays contained. The intensity is in the words and the pace, never in volume or force.
 - Hard lines (violence, loss, cost) are said quietly and plainly. The softness of the voice does not soften the meaning. No cushioning, no apology, no consoling fall.
 - **Tenderness: moments only.** For people. In the Prelude, at most twice (section 13, paragraphs 8 and 10).
 - **Wonder: her curiosity breaking through.** **[DECIDED]** For things and places.
@@ -164,6 +183,7 @@ Pronunciation lexicon. **[DECIDED by Groucho]** Respellings go into the request 
 
 | Name | Ruling | Respelling | Round 1 |
 |---|---|---|---|
+| strandbeests | "strand-baysts". Used in the locked opening take. **[DECIDED]** | Strand-baysts | Correct in the locked take. |
 | Ke2 | "K2", like the mountain: "Kay-two". | Kay-two | Correct in all takes. |
 | Kitou | "Key-two", no gap. | Keetoo | Not tested. |
 | Gorgonza | The Italian way, as in Gorgonzola. | Gor-gon-dza **[GUESS on the z]** | No fault reported. |
@@ -175,6 +195,8 @@ Pronunciation lexicon. **[DECIDED by Groucho]** Respellings go into the request 
 | Fluxor | "flux-or". | Flux-or | No fault reported. |
 | Pursang | "purr-sang". English. | Purr-sang | Not tested. |
 | Lhotse | As the Nepalese say it. | Lhot-seh | Failed: "Lote" in two voices, "Lotse" in one. Use phoneme tags. |
+| Zz | "Zee". | Zee | Not tested. |
+| ze / hir (Wu pronouns) | "zee" / "here". | zee / here | Not tested. |
 | Jura | The Scottish way: "JOO-ra". | Joora | Not tested. |
 
 Ke2 and Kitou are said differently, so the listener can tell the sisters apart. **[DECIDED]**
@@ -270,7 +292,7 @@ Reserve: "This was like cycling on trainer wheels. / Like flying. / This was fly
 
 ### Development voice: Ashleigh
 
-- Chosen by Groucho for development after round 2, from six Scottish library voices. **[DECIDED]** Fish library label: "middle-aged Scottish narrator, calm".
+- Chosen by Groucho for development after round 2, from six Scottish library voices, and locked for development with two reference takes (section 0). **[DECIDED]** Fish library label: "middle-aged Scottish narrator, calm".
 - Groucho: "closest by far". The other five were "too bright, too assertive. call center voices."
 - Direction for development: softer and more inward (section 10, "Dreamy and airy are allowed": in steps).
 - Watch: she is the slowest of the six and adds pauses the text does not mark. Unhurried is right. Extra pauses are a fault (section 7).
@@ -294,7 +316,7 @@ Reserve: "This was like cycling on trainer wheels. / Like flying. / This was fly
 
 ## 18. Open
 
-1. Phoneme spellings for Lhotse and "d Atwusk'niges", to confirm by ear. Check that the d joins the name in every take.
+1. The harder names in the locked delivery: Ke2's full name, "d Atwusk'niges", Lhotse and the rest. They come right after the opening, so the phoneme session is next. Phoneme spellings to confirm by ear. Check that the d joins the name in every take.
 2. The z in Gorgonza.
 3. Pilot question: how Box narrates Macro and Kitou (section 14).
 4. Ashleigh's licence (section 17).
