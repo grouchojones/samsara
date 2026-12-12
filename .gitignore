@@ -1,0 +1,32 @@
+# Secrets: never commit
+.env
+.env.*
+casting/voices.local.json
+
+# Generated audio lives outside git (back it up separately)
+takes/
+
+# The novel text never goes in this repo.
+# script/ holds the source text and the recording scripts, which carry the full prose.
+script/*
+!script/README.md
+*.docx
+
+# Archives and audio of any kind
+*.zip
+*.wav
+*.mp3
+*.flac
+*.ogg
+*.opus
+*.m4a
+*.aac
+*.aif
+*.aiff
+
+# Python and OS clutter
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+Thumbs.db
