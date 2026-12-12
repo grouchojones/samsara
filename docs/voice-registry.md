@@ -8,13 +8,13 @@ The standing company of synthetic voices, shared across the author's projects. O
 |---|---|
 | Role | Narrator, Escape From Samsara (and later The Water Bear) |
 | Service | Fish Audio, designed voice |
-| Spec | `docs/specs/voice-spec-ophelia-box-narrator-v0.3.4.md` |
+| Spec | `docs/specs/voice-spec-ophelia-box-narrator-v0.4.1.md` |
 | Position | Close and dry, every line |
 | Voice name | `<fish-voice:box>` (not yet designed) |
 | References | None yet. Test beats are in the spec. |
 | Locked takes | None yet |
 | Works played | None yet. First: the Prelude, Ep 1. |
-| Status | Spec v0.3.4. Voice design next. |
+| Status | Spec v0.4.1. Round 1 designed voices rejected. Voice design round 2 next. |
 
 ## Trailer voice (the author)
 
