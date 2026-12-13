@@ -4,32 +4,32 @@
   "locked": "the two takes below, as Box's reference reads; the voice itself is still 'for development' because its licence is UNRESOLVED (casting/box.json)",
   "takes": {
     "prelude_opening": {
-      "take": "takes/2026-12-12-box-opening-mythic-clean-beats/1-clean.wav",
-      "sha256": "8131789499b74b6e9382cbf9b3259b8117598441e6865012ef97b5151e278eed",
-      "with_wind": "takes/2026-12-12-box-opening-mythic-clean-beats/1-clean-with-wind.wav",
-      "performance": "takes/2026-12-12-box-opening-mythic-clean/K2-t01.wav",
-      "director_note": "beautiful. a cut. (2026-12-12)",
-      "which_file": "confirmed: \"i meant 1. 2 still has some 'sh'\" (2026-12-12)",
+      "take": "takes/2026-12-13-box-opening-softer-beats/2-softer.wav",
+      "sha256": "5864bfbf73309bae4ea6975a72cddd613168cf8653af0c041a1dba69e1efd7e4",
+      "with_wind": "takes/2026-12-13-box-opening-softer-beats/2-softer-with-wind.wav",
+      "performance": "takes/2026-12-13-box-opening-softer/N2-t03.wav",
+      "director_note": "i will take ...2-softer-with-wind.wav. i believe we have found her voice. (2026-12-13)",
+      "why": "listeners: \"the accent is perfect but everyone envisages box as softer still, dreamy, a quieter presentation\"",
       "recipe": {
         "model": "drama-3",
-        "direction": "very soft, close and private, airy, a mythic storyteller with a sparkling mind, spellbinding, playful and knowing, alive to every image, the pace always changing, deep feeling held just under the surface, intimate, never loud, clear diction, every s clean",
+        "direction": "softer still, hushed and dreamy, a quiet voice close to the ear, as if remembering, close and private, airy, a mythic storyteller with a sparkling mind, spellbinding, playful and knowing, alive to every image, the pace always changing, deep feeling held just under the surface, intimate, never loud, clear diction, every s clean",
         "wrap": "<soft>",
         "mood_cues": [
           "soft, as if opening a legend, a secret in it",
-          "quick, light, a spark in it",
+          "light, a quiet spark in it",
           "slower, a chill in it",
-          "quick, playful, sharing a private joke",
+          "softly playful, sharing a private joke",
           "light, rhythmic, relishing it",
           "quiet wonder, moved",
-          "gathering pace, excited",
-          "quick, mischievous delight",
+          "gathering pace, quietly thrilled",
+          "quick, soft delight",
           "sudden hush, still",
           "awed, deep feeling held in"
         ],
         "speed": 1.18
       },
-      "edit": "1 s lead; -3.6 dB; rests filled to: sentences 0.66-1.39 s, semicolon 0.84 s, paragraphs 1.75 s; no time-stretch, no s repair",
-      "wind": "sound/prelude-wind/prelude_wind_moan.py, pitch 1.0, cues moved to this take's lines; listening mix, not the master"
+      "edit": "1 s lead; -4.7 dB (matched to the previous lock); rests filled to: sentences 0.66-1.39 s, semicolon 0.84 s, paragraphs 1.75 s; no processing of the voice",
+      "watch": "ASR once heard Jura as Judah in this take; Walkers, strandbeests and skirts are its dullest s sounds"
     },
     "final_chapter_drama": {
       "take": "takes/2026-12-12-box-drama-fast/box-drama-fast.wav",
@@ -79,6 +79,35 @@
       },
       "edit": "1 s lead; -3.4 dB; semicolon rest 0.85 s; paragraph beats 1.8 s; 0.4 s added after each sentence",
       "status": "superseded 2026-12-12 by prelude_opening; kept as the reference for clean s sounds"
+    },
+    "prelude_opening_mythic": {
+      "take": "takes/2026-12-12-box-opening-mythic-clean-beats/1-clean.wav",
+      "sha256": "8131789499b74b6e9382cbf9b3259b8117598441e6865012ef97b5151e278eed",
+      "with_wind": "takes/2026-12-12-box-opening-mythic-clean-beats/1-clean-with-wind.wav",
+      "performance": "takes/2026-12-12-box-opening-mythic-clean/K2-t01.wav",
+      "director_note": "beautiful. a cut. (2026-12-12)",
+      "which_file": "confirmed: \"i meant 1. 2 still has some 'sh'\" (2026-12-12)",
+      "recipe": {
+        "model": "drama-3",
+        "direction": "very soft, close and private, airy, a mythic storyteller with a sparkling mind, spellbinding, playful and knowing, alive to every image, the pace always changing, deep feeling held just under the surface, intimate, never loud, clear diction, every s clean",
+        "wrap": "<soft>",
+        "mood_cues": [
+          "soft, as if opening a legend, a secret in it",
+          "quick, light, a spark in it",
+          "slower, a chill in it",
+          "quick, playful, sharing a private joke",
+          "light, rhythmic, relishing it",
+          "quiet wonder, moved",
+          "gathering pace, excited",
+          "quick, mischievous delight",
+          "sudden hush, still",
+          "awed, deep feeling held in"
+        ],
+        "speed": 1.18
+      },
+      "edit": "1 s lead; -3.6 dB; rests filled to: sentences 0.66-1.39 s, semicolon 0.84 s, paragraphs 1.75 s; no time-stretch, no s repair",
+      "wind": "sound/prelude-wind/prelude_wind_moan.py, pitch 1.0, cues moved to this take's lines; listening mix, not the master",
+      "status": "superseded 2026-12-13 by prelude_opening (softer)"
     }
   },
   "respelled_in_request": {
@@ -92,6 +121,7 @@
     "drama is held in, not breaking through",
     "a beat between sentences and paragraphs in the dreamy opening; the end scene is fast",
     "the Prelude is told in a mythic register: a storyteller with a sparkling mind",
-    "ask for clean s sounds in the direction and check them on every take; never repair or time-stretch her"
+    "ask for clean s sounds in the direction and check them on every take; never repair or time-stretch her",
+    "softer still, dreamy, a quieter presentation; the accent as it is (listeners, 2026-12-13)"
   ]
 }
