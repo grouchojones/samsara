@@ -1,15 +1,16 @@
 {
   "d Atwusk'niges": "Dat-whoosk-neesh",
-  "Ke2": "Kee too",
-  "Kitou": "Kee too",
+  "Ke2": "Keetu",
+  "Kitou": "Keetu",
   "Gorgonza": "Gor-gon-dza",
-  "Atwusk'niges": "At-whoosk-neesh",
-  "Algoma'aa": "Al-go-mah",
+  "Atwusk'niges": "<|phoneme_start|>AE1 T W AH0 S K N IY0 SH<|phoneme_end|>",
+  "Algoma'aa": "Algomah",
   "Skåligo": "Skaw-lee-go",
   "Fluxor": "Flux-or",
-  "Pursang": "Purr-sang",
+  "Pursang": "Purrsang",
   "Lhotse": "Lhot-seh",
   "Jura": "Joora",
   "strandbeests": "strand-baysts",
-  "Zz": "Zee"
+  "Zz": "Zee",
+  "Vic20": "Vic Twenty"
 }

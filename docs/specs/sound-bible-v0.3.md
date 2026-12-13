@@ -130,19 +130,23 @@ The book alternates the two. Each cut between strands is a change of acoustic te
 
 | Ep | Chapters | Temperature | Loudness | Shape in sound |
 |---|---|---|---|---|
-| 1 | Prelude, trailer, 1, 2 | Cold wonder, then a night ship, then heat | Low, low, maximum | Wind, then near-silence aboard, then the rave hits. The biggest contrast in the season, placed on purpose in the pilot. |
-| 2 | 3 Spiders | Social noise, then wonder | Medium, then quiet with a huge space | Mess-hall clatter. The squeeze into the spine. The cave cathedral. The ship's workshop. |
-| 3 | 4 Ratfvcker | Heat, menace, then dusk | Medium-high, then hushed | Market, then a cool bar, a shot outside, then lanterns and ice cream. The cleanest arc in the book. |
-| 4 | 5 Rosea | Close, then cosmic, then extraction | Quiet, then vast, then empty | Drone POV, delta-wave drowsiness, forest-dream, Rosea. Wakes to fans and bread. |
-| 5 | 6 Spell on You | Rain, guilt, conspiracy | Medium plateau with spikes | Bus station rain, hotel under the overpass, restaurant, Inkt, Span17. Ends in fog with gulls. |
-| 6 | 7, 8 | Violence aboard, then the river | Sharp spike, then fog and chalk | Machine-room fight. Ferry, Creepr's warehouse, the arrest at dawn. |
-| 7 | 9 Slowly, Together | Warmest in the book | Lowest sustained level | Bread, mess hall, Walkers ticking, the port view of Zz. The season's rest. |
-| 8 | 10 Voss | Darkest in the book | Quiet, made unbearable | A steel door, the cell, the cold, then the interrogation room. Sound becomes the weapon. |
-| 9 | 11 Zebulon | Fear, then a storm, then the river | Medium, then the storm, then tenderness | Dawn rail line, the child's arrest, the warm storm, Oya's hut, Piotr's oar, the World. |
-| 10 | 12, 13 | Fugue, rescue, rupture | Low, then war, then vacuum silence | Operating theatre, the cell, the rescue in thunder. Psych's body, klaxons, decompression, vacuum, the Ring's voice. |
-| 11 | Coda | Uncanny | Medium, artificial | Ironwood ship, the drop, then a dead fairground. |
+| Prelude | Prelude, trailer, credits | Cold wonder | Low | Wind and sea, then the theme under the trailer. |
+| 1 | 1 Kat Zam | A night ship | Low | Near-silence aboard. |
+| 2 | 2 Zz | Heat | Maximum | The rave hits. Ep 1 into Ep 2 is the biggest contrast in the season, placed on purpose at the start. |
+| 3 | 3 Spiders | Social noise, then wonder | Medium, then quiet with a huge space | Mess-hall clatter. The squeeze into the spine. The cave cathedral. The ship's workshop. |
+| 4 | 4 Ratfvcker | Heat, menace, then dusk | Medium-high, then hushed | Market, then a cool bar, a shot outside, then lanterns and ice cream. The cleanest arc in the book. |
+| 5 | 5 Rosea | Close, then cosmic, then extraction | Quiet, then vast, then empty | Drone POV, delta-wave drowsiness, forest-dream, Rosea. Wakes to fans and bread. |
+| 6 | 6 Spell on You | Rain, guilt, conspiracy | Medium plateau with spikes | Bus station rain, hotel under the overpass, restaurant, Inkt, Span17. Ends in fog with gulls. |
+| 7 | 7 Ke2 | Violence aboard | Sharp spike | Machine-room fight. |
+| 8 | 8 The River of Souls | The river | Fog and chalk | Ferry, Creepr's warehouse, the arrest at dawn. |
+| 9 | 9 Slowly, Together | Warmest in the book | Lowest sustained level | Bread, mess hall, Walkers ticking, the port view of Zz. The season's rest. |
+| 10 | 10 Voss | Darkest in the book | Quiet, made unbearable | A steel door, the cell, the cold, then the interrogation room. Sound becomes the weapon. |
+| 11 | 11 Zebulon | Fear, then a storm, then the river | Medium, then the storm, then tenderness | Dawn rail line, the child's arrest, the warm storm, Oya's hut, Piotr's oar, the World. |
+| 12 | 12 Body Memory | Fugue, rescue | Low, then war | Operating theatre, the cell, the rescue in thunder. |
+| 13 | 13 Rupture | Rupture | War, then vacuum silence | Psych's body, klaxons, decompression, vacuum, the Ring's voice. |
+| Coda | Coda | Uncanny | Medium, artificial | Ironwood ship, the drop, then a dead fairground. |
 
-**Season shape.** Ep 7 is the quietest and warmest episode. Ep 8 is the darkest. They sit back to back, and the episode gap falls between them. That hinge is the most important structural fact for sound. Ep 7 must be allowed to be slow. Its slowness is what makes Ep 8 hurt.
+**Season shape.** Ep 9 is the quietest and warmest episode. Ep 10 is the darkest. They sit back to back, and the episode gap falls between them. That hinge is the most important structural fact for sound. Ep 9 must be allowed to be slow. Its slowness is what makes Ep 10 hurt.
 
 ---
 
@@ -238,14 +242,14 @@ The Zz strand needs one recurring element across its places: weather. Rain, fog,
 
 ## 5. Set pieces
 
-### 5.1 The Prelude (Ep 1)
+### 5.1 The Prelude (its own episode)
 
 - Wind, sea and Walkers. The wind leads. Any music before the last line is Tom's call (7.2).
 - The voice spec asks for the longest held silence in the Prelude after "Splendour." **[DECIDED]** "Silence" here means the wind continues and nothing else happens.
 - "She had no idea how much it would cost her to go there." No sound change under it. No sting, no music. The cost is paid in Box's voice only.
 - After that line, hold the wind for a breath. Then the book title, in the Frame, on silence (section 9).
 
-### 5.2 The rave (Ep 1, Ch 2)
+### 5.2 The rave (Ep 2, Ch 2)
 
 - Open on sub-bass alone. Then the full rave.
 - The music must be made to the text's specification: four notes, then five, ascending, never arriving. Adrian's single "Burn and Rave" is a title match. **[UNVERIFIED: not heard.]** It must play as source, not score.
@@ -253,7 +257,7 @@ The Zz strand needs one recurring element across its places: weather. Rain, fog,
 - The privacy field drops the rave for the negotiation. That teaches the device.
 - Hope's squeak in the dance is the pilot's warmth beat. It is a sound, it is small, and only Macro hears it. Isolate it.
 
-### 5.3 The cave cathedral (Ep 2, Ch 3)
+### 5.3 The cave cathedral (Ep 3, Ch 3)
 
 - The squeeze is close and airless. Then "the squeeze opened, and she was in space." The reverb opens in one cut, not a fade. The text says "The transition was instant."
 - Drips first. Long gaps.
@@ -261,7 +265,7 @@ The Zz strand needs one recurring element across its places: weather. Rain, fog,
 - The monkeys come as a squall for about three seconds. Then the enormous silence. The drips return slowly. Do not fill it.
 - No music in the silence after the monkeys (7.3). The wonder is the space.
 
-### 5.4 Rosea (Ep 4, Ch 5)
+### 5.4 Rosea (Ep 5, Ch 5)
 
 The numinous spider. The hardest piece in the series.
 
@@ -278,7 +282,7 @@ The numinous spider. The hardest piece in the series.
 - Two unrelated treatments.
 **[GROUCHO]** It is a canon question. Is Rosea part of the World or separate from it?
 
-### 5.5 The execution offstage (Ep 3, Ch 4)
+### 5.5 The execution offstage (Ep 4, Ch 4)
 
 - The Span is brought in, drugged and snapping. "A cloying, metallic sweetness filled the room." That smell has no sound. Leave it to Box.
 - The Span is taken away. Hope struggles. Sybil: "Little mouse."
@@ -286,20 +290,20 @@ The numinous spider. The hardest piece in the series.
 - No score, no tail on the shot, no reaction sting.
 - Consequence-time is in the text: the quieter bar, Hope's anger, the lanterns, the ice cream. The ice cream gets one small wrapper sound and silence. Do not score it.
 
-### 5.6 Creepr at the blackboard (Ep 6, Ch 8)
+### 5.6 Creepr at the blackboard (Ep 8, Ch 8)
 
 - Chalk carries the equations. Box does not read them aloud. **[PROPOSED]** The acknowledgements already give the meaning. The ear gets chalk, taps and Creepr's fragments.
 - Pigeons overhead, aperiodic.
 - "The gems went dark. The stuttering lights steadied, as if the room had been holding its breath." The electrical buzz stops. The steadied lights are a real event, so the sound can follow.
 - Creepr's counting runs under the end of the scene. A number motif links the Zz strand: the rave's "four notes, then five", Creepr's "forty-one, thirteen, eighty-nine", Piotr's "three strokes, then five, then three", Hope counting raindrops. Don't spell the link out. Keep the rhythms exact as written.
 
-### 5.7 The arrest at dawn (Ep 6, Ch 8)
+### 5.7 The arrest at dawn (Ep 8, Ch 8)
 
 - Fog. The coracle creaks, "regular, slow". "Somewhere, far upriver, a bell."
 - This is the season's first bell. It is on the River of Souls. **[PROPOSED]** Keep its pitch on file. See 6.3.
 - The drone's "Identity: Invalid" lines are display text in Macro's wetware. They sit at Inner, flat and synthetic.
 
-### 5.8 Slowly, Together (Ep 7, Ch 9)
+### 5.8 Slowly, Together (Ep 9, Ch 9)
 
 The book dedicates this chapter to Miyazaki: "ordinary domesticity rendered with the knowledge that it will be taken away."
 
@@ -308,9 +312,9 @@ The book dedicates this chapter to Miyazaki: "ordinary domesticity rendered with
 - The Walker in the workshop: ticking like a clock, nano pouring like silk. Wonder, played light.
 - The port view of Zz at night: the ship moaning as it fits into the gravity well. Ke2 asleep. "He'd like to be like this, forever."
 - The closing port scene ("He'd like to be like this, forever") is the most natural place in the season for the bed to come forward. Tom's call.
-- Ep 8 opens with the steel door. The war arrives across the episode gap.
+- Ep 10 opens with the steel door. The war arrives across the episode gap.
 
-### 5.9 Voss (Ep 8, Ch 10)
+### 5.9 Voss (Ep 10, Ch 10)
 
 The darkest piece. The torture is done with sound, so the sound design is the scene.
 
@@ -325,7 +329,7 @@ The darkest piece. The torture is done with sound, so the sound design is the sc
 - **"The following day he told Voss everything."** Box, after a gap.
 - **No score anywhere in Ch 10. [PROPOSED]** Music would comfort or comment. Both are wrong.
 
-### 5.10 Hope's storm and the River of Souls (Ep 9, Ch 11)
+### 5.10 Hope's storm and the River of Souls (Ep 11, Ch 11)
 
 - The child's arrest: plainclothes men, tickets scattering in dust. "She made no sound as they carried her away." The street keeps going. The trader's finger to his lips is silent.
 - The storm is the consequence-time for that arrest. "She let the rain find her." Thunder felt in the chest. "Somewhere a door banged, banged, banged." "Even Zebulon went quiet when the sky opened." The traffic drops out and leaves rain. Let it run long.
@@ -335,7 +339,7 @@ The darkest piece. The torture is done with sound, so the sound design is the sc
 - The crossing: rain, Piotr's oar in its count, his laugh "like the splash of his oar in the water".
 - The World: the forest tears "like wet paper" (Hope's liminal forest has its own sound: leaves trembling with water), then cold geometry, then stillness in space. "{Who are you? I am the World.}" "Like a vast ringing." First sounding of the World's voice.
 
-### 5.11 Body Memory and the rescue (Ep 10, Ch 12)
+### 5.11 Body Memory and the rescue (Ep 12, Ch 12)
 
 - The operating theatre: cold steel, the hatchet-faced woman's light, musical voice against the gravel consonants.
 - The cell: the prison continues around him without him. The Inner channel is empty.
@@ -346,7 +350,7 @@ The darkest piece. The torture is done with sound, so the sound design is the sc
 - The rescue: thunder, rain through the cell's open top, distant thud, "the fizz of unsuppressed beam weapons", the prison shaking, "the clap of battlefield kinetics, then silence." Then dust settling, "A quick shout of pain somewhere." Then soldiers in "roiling black armor like tornadoes". Treat the armour as a real low roar, since it is visual description of a real thing in motion.
 - Totoro's banter is a comedown. Keep it dry. "And then he was gone, into the storm."
 
-### 5.12 Rupture (Ep 10, Ch 13)
+### 5.12 Rupture (Ep 13, Ch 13)
 
 Section 6.2 covers the deaths. The sound sequence follows the text in order:
 
@@ -368,7 +372,7 @@ Order within the ending **[PROPOSED]**:
 - The theme enters under the wind and plays in full.
 - The wind outlasts the music, then thins and stops. Nothing ends at its peak: the wind's tail is the comedown.
 - No closing ident and no "next time". This episode's closing fragment is replaced by the whole piece.
-- The Coda does not follow in the same episode. It becomes Ep 11. The episode gap is part of the mourning.
+- The Coda does not follow in the same episode. It is its own episode, the Coda. The episode gap is part of the mourning.
 
 ---
 
@@ -410,7 +414,7 @@ The Psych rule is the project's own rule, and the book's last Kat chapter does n
 - **It gives the listener consequence-time.** The full piece is several minutes of dwell, heard whole for the first and only time. Pace is information: the listener will know this loss is the largest in the book.
 - **It mourns the ship and the cost to Ke2.** The wind is Ke2's (1B). Its keening answers the Prelude's "how much it would cost her". That is coherent and strong.
 - **It does not mourn Psych as a person.** The Psych rule asks for a scene in the story where a survivor feels the loss: a place not set at the table. Music is the author grieving, not a character. Psych still has almost no presence to grieve, and nothing in the ending is Psych's.
-- **It is not a scene.** The rule asks for consequence-time inside the story before the next hard cut. Ep 11 cuts hard to Brin and Kleinbottle. The Kat strand's survivors do not appear again in Book One.
+- **It is not a scene.** The rule asks for consequence-time inside the story before the next hard cut. The Coda cuts hard to Brin and Kleinbottle. The Kat strand's survivors do not appear again in Book One.
 
 Verdict: enough for the ship and for the episode's shape. Not enough for Psych. The remaining debt is small and specific: one survivor's moment for Psych. It can be paid in Book Two's opening, or by Groucho drafting one short beat for the audio edition before the wind. **[GROUCHO]**
 
@@ -438,11 +442,11 @@ The book has a bell family. A real bell upriver on the River of Souls (Ch 8). So
 
 | Point | What happens |
 |---|---|
-| Episode end, every episode except Ep 10 | After the trailer or ident, a fixed fragment of the theme closes the episode. **[DECIDED]** Recommend it is the theme's final phrase, so the full playing in Ep 10 lands on an ending the listener already knows. **[PROPOSED]** |
-| Ep 1, after the Prelude's last line | Hold the wind for a breath. Then the book title on silence. The trailer closes the episode (section 9). |
-| Ep 8, end | Long silence after "The following day he told Voss everything", then the closing fragment. |
-| Ep 10, after the World's last line in Ch 13 | Short hold on vacuum (breath, heartbeat). Wind alone, keening. Then the **entire theme**, once, with no trailer. The wind outlasts the music, thins and stops. No ident. **[DECIDED]** Order within it **[PROPOSED]**: see 5.12. |
-| Ep 11 (Coda) | Its own episode. The Ch 13 ending is not followed by the Coda in the same episode. |
+| Episode end, every episode except Ep 13 | After the trailer or ident, a fixed fragment of the theme closes the episode. **[DECIDED]** Recommend it is the theme's final phrase, so the full playing in Ep 13 lands on an ending the listener already knows. **[PROPOSED]** |
+| The Prelude, after its last line | The wind swells and holds for a real beat, not a breath: at least 3 s. **[DECIDED, Groucho 2026-12-13]** Nothing goes under the line (7.3). Only after the hold does the theme come up full, and the wind goes as it arrives (9). Box then reads the trailer and the credits over the theme, and the theme plays to its composed end, with no added fade (`docs/specs/end-music-v0.1.md`, option A). |
+| Ep 10, end | Long silence after "The following day he told Voss everything", then the closing fragment. |
+| Ep 13, after the World's last line | Short hold on vacuum (breath, heartbeat). Wind alone, keening. Then the **entire theme**, once, with no trailer. The wind outlasts the music, thins and stops. No ident. **[DECIDED]** Order within it **[PROPOSED]**: see 5.12. |
+| Coda | Its own episode. The Ch 13 ending is not followed by the Coda in the same episode. |
 
 ### 7.3 No-go zones for music
 
@@ -462,7 +466,7 @@ Silence or dryness is the point here. No bed, no swell.
 
 - Swell on a line to underline it. If the music rises with a line, it is editorialising (kit rule for voices, applied to music).
 - Fill a silence the text has built. Silence must be taught; a constant bed erodes it.
-- Pre-empt the Ep 10 full playing. **[PROPOSED]** The full piece only lands if the listener has never heard it whole. Keep the bed to the theme's textures and sections, and reserve the final phrase for episode endings only.
+- Pre-empt the Ep 13 full playing. **[PROPOSED]** The full piece only lands if the listener has never heard it whole. Keep the bed to the theme's textures and sections, and reserve the final phrase for episode endings only.
 
 **Editor's caution.** A bed beneath the main audio pulls against two binding kit rules: silence must be taught, and cool surface, warm core. Music under narration warms the surface. The bed should be thin, low and absent often. The no-go list is the minimum, not the maximum.
 
@@ -506,7 +510,7 @@ Enhanced narration. One narrator (Ophelia Box, synthetic voice from Fish Audio) 
 
 ### 8.2 The one rule
 
-Mic distance is ontology. Close and dry means outside the story. Room and wet means inside it. Nothing may blur that line except the single planned breach in Ep 8 (Voss moves to the narrator's position).
+Mic distance is ontology. Close and dry means outside the story. Room and wet means inside it. Nothing may blur that line except the single planned breach in Ep 10 (Voss moves to the narrator's position).
 
 ### 8.3 Positions
 
@@ -515,7 +519,7 @@ Mic distance is ontology. Close and dry means outside the story. Room and wet me
 | NARR | Box only | Close, dry, centre, full-band. Most consistent level in the series. |
 | FRAME | Trailer voice (Groucho) | Close, with music. Distinct from Box by voice and by the music bed. |
 | ROOM | Cast | Convolution reverb per location (section 4 list). Pan by staging. Keep behind NARR in depth. |
-| INNER | Wetware, inner speech, the suit | Centre, mono, narrowed band, very short skull reflection, a little under NARR. Must not be confusable with Box. Sybil a few degrees off centre in Ep 5. |
+| INNER | Wetware, inner speech, the suit | Centre, mono, narrowed band, very short skull reflection, a little under NARR. Must not be confusable with Box. Sybil a few degrees off centre in Ep 6. |
 | BEYOND | Rosea, the World | Unlocalised and wide. Built from resonant material, not reverb on a voice. |
 | SOURCE | Diegetic music: rave, Span17, hotel wall, steam organ | Placed in the scene's acoustic. Never mixed like score. |
 | SCORE | Adrian's one theme | Outside the story. A thin bed beneath the main audio, swelling at Tom's discretion, inside the fixed points and no-go zones of section 7. Never overlapping SOURCE. |
@@ -524,7 +528,7 @@ Mic distance is ontology. Close and dry means outside the story. Room and wet me
 ### 8.4 Silence
 
 - Silence is taught. Each strand has a bed (the ship's water and forest; Zz's weather and crowds). Beds must be continuous and recognisable so their stopping is heard.
-- Never drop to digital zero except where marked. Use room tone or body sound. The marked near-silences are the end of Ep 8 ("and then not even that") and the vacuum in Ep 10.
+- Never drop to digital zero except where marked. Use room tone or body sound. The marked near-silences are the end of Ep 10 ("and then not even that") and the vacuum in Ep 13.
 - Vacuum scenes carry body-conducted sound only: breath, heartbeat, suit voice, boots through bone. No external effects.
 
 ### 8.5 Dynamics
@@ -557,23 +561,27 @@ Deliver a stereo master per episode plus stems (NARR, FRAME, ROOM, INNER, BEYOND
 
 ## 9. Episode format
 
+**Numbering [DECIDED, Groucho 2026-12-13]:** one chapter per episode, no merges, each episode numbered as the chapter it holds: Ep 1 to Ep 13. The Prelude and the Coda are their own episodes and are not numbered. ("chapter 1 is episode 1 - decided"; "ch 2 etc will be numbered by the chapter they hold"; "there will be no chapter merges".)
+
 **[DECIDED, Groucho 2026-12-12, trailer length settled by the producer]**
 
 | Episode | Opens | Body | Closes |
 |---|---|---|---|
-| Ep 1 (pilot) | Cold, on the Prelude. Wind first. No title before it. | Prelude, then the book title, then Ch 1 and Ch 2. | Full trailer (Groucho, Frame position), then the closing fragment. |
-| Ep 2 | Book title. | Chapter. | Full trailer, then the closing fragment. |
-| Ep 3 to Ep 9 | Book title. | Chapter or chapters. | Short ident, about 10 seconds: "Escape From Samsara." then "Small creatures, insisting they matter… Even at the end of time." Then the closing fragment. |
-| Ep 10 (Ch 12, 13) | Book title. | Ch 12, Ch 13. | No trailer, no ident. After the World's line: wind alone, then the full theme (7.2). The missing voice is a noticed absence. |
-| Ep 11 (Coda) | Book title. | Coda. | Short ident, then the closing fragment. **[PROPOSED]** The season ends on the same ritual it taught, after Ep 10 broke it. |
+| Prelude (its own episode, unnumbered; the trailer episode in the podcast feed) **[DECIDED, Groucho 2026-12-13]** | Cold, on the Prelude. Wind first. No title before it. | The Prelude, with the book title inside it, after the opening, on the wind and sea. | Box reads the trailer, plainer and out of the tale, and the credits, over the theme. The theme plays to its composed end. |
+| Ep 1 | Book title. | Ch 1. **[DECIDED, Groucho 2026-12-13: "chapter 1 is episode 1"]** | Full trailer, then the closing fragment. |
+| Ep 2 | Book title. | Ch 2. | Full trailer, then the closing fragment. **[OPEN]** Which episodes carry the full trailer now that the Prelude carries one: "full trailer in Eps 1 and 2" was set when Ep 1 held the Prelude, Ch 1 and Ch 2, and Ep 2 held Ch 3. |
+| Ep 3 to Ep 12 | Book title. | One chapter, numbered as its chapter. | Short ident, about 10 seconds: "Escape From Samsara." then "Small creatures, insisting they matter… Even at the end of time." Then the closing fragment. |
+| Ep 13 | Book title. | Ch 13. | No trailer, no ident. After the World's line: wind alone, then the full theme (7.2). The missing voice is a noticed absence. |
+| Coda (its own episode, unnumbered) | Book title. | Coda. | Short ident, then the closing fragment. **[PROPOSED]** The season ends on the same ritual it taught, after Ep 13 broke it. |
 
 Notes:
 
-- **Reading taken:** in Ep 1 the book title sits straight after the Prelude, in the classic cold-open position, and the trailer closes the episode. That keeps the trailer at the end of every episode. It replaces the earlier plan of a trailer straight after the Prelude. **[PROPOSED, Groucho to confirm]**
-- **Who says the title.** Groucho, in the Frame position. Not Box: her position means "inside the telling", and the title is outside it. **[PROPOSED]**
-- **No wind in the frame.** The title and the trailer sit on silence or the theme, never on wind. Wind is in the story. Every frame wind would spend the Ch 13 breach. **[PROPOSED]**
+- **The Prelude is its own episode** **[DECIDED, Groucho 2026-12-13]**: "the Prelude is now its own episode". It is called simply "Prelude" and is not numbered; in the podcast series it is the trailer episode. It ends with Box's last line, then the trailer, the credits and the theme to its end.
+- **Who says the title:** Box. **[DECIDED, Groucho 2026-12-13]** In the Prelude it sits inside the telling, on the wind and sea, 7 s after "They were wild machines." (`docs/specs/intro-slug-v0.2.md`). This replaces "Groucho, in the Frame position".
+- **Who reads the trailer and the credits:** Box. **[DECIDED, Groucho 2026-12-13]** This replaces Groucho's cloned voice.
+- **No wind in the frame.** **[DECIDED, Groucho 2026-12-13]** The trailer and the credits sit on silence or the theme, never on wind. Wind is in the story. Every frame wind would spend the Ch 13 breach. With Box reading the trailer, her plainer delivery, the theme coming in and the wind going are what take us out of the tale. The title inside the Prelude is in the tale, not the frame.
 - **Chapter headings.** Box reads the chapter number and title ("Four. Ratfvcker.") after the strand's bed has arrived (10.4). The page's arrow does not need a spoken form.
-- **The closing fragment** plays after the trailer or ident, bare. **[DECIDED]** Alternative for Tom to try in the pilot: let the fragment start under the last line of the ident, so the final phrase is heard bare for the first time only in Ep 10. Optional.
+- **The closing fragment** plays after the trailer or ident, bare. **[DECIDED]** Alternative for Tom to try in the pilot: let the fragment start under the last line of the ident, so the final phrase is heard bare for the first time only in Ep 13. Optional.
 - **AI disclosure** must be audible in every episode if the series goes to Apple Podcasts (10.7). The natural place is the Frame, after the ident. Groucho writes the line.
 
 ---
@@ -669,7 +677,7 @@ Three gaps beyond the seven above.
 
 1. **Nobody owns performance.** A radio drama has a director who decides how each line is played and which take is used. Claude Code assembles. Tom mixes. Nobody is listed as directing the cast. Recommend: Groucho directs, with a take-selection pass per episode before mixing. The [TAKE] markup already allows it.
 2. **Voice drift.** Fish updates its models. A voice generated in January may not match one generated in June. "One actor per character across all episodes" needs the model version, reference audio and settings for each voice locked and stored with the repo.
-3. **Content notes.** Ep 8 contains torture, mutilation and a strip search. Ep 3 contains an execution. Podcast listeners expect a short warning in the episode description and sometimes in audio. Recommend: written notes in the episode metadata. An audible note is Groucho's call. If audible, it sits in the Frame before the title.
+3. **Content notes.** Ep 10 contains torture, mutilation and a strip search. Ep 4 contains an execution. Podcast listeners expect a short warning in the episode description and sometimes in audio. Recommend: written notes in the episode metadata. An audible note is Groucho's call. If audible, it sits in the Frame before the title.
 
 ---
 
@@ -677,7 +685,7 @@ Three gaps beyond the seven above.
 
 1. **Does the Seed King die in Book One?** The text does not show or confirm it. If it dies, the bed does not return after Ch 13 and the listener reads that as death. If its fate is for Book Two, the bed's absence must stay ambiguous. Recommend: decide the canon first, then sound follows it.
 2. **The remaining debt to Psych.** The full theme and the impossible wind settle the ship and the episode's ending (6.2). They do not give Psych a survivor's moment. Options: Groucho drafts one short beat for the audio edition before the wind (function: an absence of Psych noticed by someone who survived), or the debt passes to Book Two. Recommend the drafted beat.
-3. **Voss takes the narrator's position.** A one-time breach of the position rule in Ep 8. Recommend yes.
+3. **Voss takes the narrator's position.** A one-time breach of the position rule in Ep 10. Recommend yes.
 4. **Rosea and the World.** One voice family or two. Recommend one family, two textures, if the canon allows.
 5. **Music.** Settled: one theme from Adrian's catalogue, a bed placed by Tom, a fixed closing fragment, the full piece after Ch 13. Still open: confirm Liminal Distance is Adrian's project; confirm the closing fragment is the theme's final phrase (recommended).
 6. **The bell motif** (6.3). Approve or drop.
@@ -685,7 +693,7 @@ Three gaps beyond the seven above.
 8. **The AI disclosure line** and any audible content note. Groucho writes them.
 9. **Who directs the cast** (10.8). Recommended: Groucho.
 
-Settled in v0.3: episode format and trailer (9). Settled in v0.2: the wind is a character (1A, 1B); the opening wind is the Prelude's; the full theme and the impossible wind end Ep 10; Tom places music bed and wind between fixed points.
+Settled in v0.3: episode format and trailer (9). Settled in v0.2: the wind is a character (1A, 1B); the opening wind is the Prelude's; the full theme and the impossible wind end Ep 13; Tom places music bed and wind between fixed points.
 
 ---
 

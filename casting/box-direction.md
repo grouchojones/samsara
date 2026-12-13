@@ -4,6 +4,18 @@ Newest first. Where these and the voice spec disagree, the director's later word
 
 | Date | Director |
 |---|---|
+| 2026-12-13 | Trailer and credits: "i will take your preferred rendering on all those": T1-t04, T2-t02, T3-t01, T4-t03, T5-t04, T6-t02, T7-t01, C1-t01 (all `takes/2026-12-13-prelude-end-a/`). |
+| 2026-12-13 | Prelude takes 7 to 9 chosen: "P7-t04", "P8-t01", "P9-t03" (`takes/2026-12-13-prelude-s3-a/`). Pursang sent as "Purrsang". |
+| 2026-12-13 | Paragraph 3 with the spliced ending: "i'll take it" (`takes/2026-12-13-prelude-s2-p3-splice/S2P3-t01-atw.wav`). Section 2: all four paragraphs chosen. |
+| 2026-12-13 | Bare Atwusk'niges: "AC-t03". Spliced into S2P3-t01 (`takes/2026-12-13-prelude-s2-p3-splice`), replacing "home to Atwusk'niges" only. |
+| 2026-12-13 | Prelude section 2 takes (`takes/2026-12-13-prelude-s2-a`): P1 "S2P1-t04" ("d Atwusk'niges is fine in S2P1-t04. the d changes the pronunciation in a way i like"); P2 "S2P2-t01"; P3 "S2P3-t01", but "it is the bare Atwusk'niges in S2P3-t01 where we need the 'At' stress" ("too much whoosh"); P4 "S2P4-t04". |
+| 2026-12-13 | Atwusk'niges alone ("At-whoosk-neesh"), with the weighted second "a thousand kilometers" and the pause before "home": "NF-t03" (`takes/2026-12-13-prelude-s2-names-a/NF-t03.wav`). All of section 2's names now pass. |
+| 2026-12-13 | Algoma'aa: "in each of those there seems to be a slight pause between the and Algoma'aa. the pronunciation is good". Respelled as one word, "Algomah" (the hyphens set it apart, as with Ke2). Chosen: "NE-t01" (`takes/2026-12-13-prelude-s2-algomah/NE-t01.wav`). |
+| 2026-12-13 | Jura in the geography paragraph: "ND-t02" (`takes/2026-12-13-prelude-s2-names-a/ND-t02.wav`). |
+| 2026-12-13 | Skåligo ("Skaw-lee-go"): "NC-t03" (`takes/2026-12-13-prelude-s2-names-a/NC-t03.wav`), the take the speech checker heard as "Skellig O". The checker is no guide to this name. |
+| 2026-12-13 | Lhotse, with the map's "Lhot-seh" (not "Lot-seh"), and Fluxor: "this is perfect" (`takes/2026-12-13-prelude-s2-names-a/NB-t02.wav`). The rest of the name paragraph passes. |
+| 2026-12-13 | Gorgonza ("Gor-gon-dza") and d Atwusk'niges ("Dat-whoosk-neesh"): "they are both good in KF-t01". The whole name line passes in that take. |
+| 2026-12-13 | Prelude section 2, names one at a time. Ke2: "i prefer NA-t03 but the kee and the too are too slow and slightly separated. it is faster, like keetoo." Then: "kee is slightly longer, too is short, like kee-2." Chosen: "you already got it right" KF-t01 (respelled "Keetu"). |
 | 2026-12-13 | Title slug: "they could be a touch faster. there is a jump in tempo from the text to the title"; "we also need an extra beat in there before the title"; "it needs a longer beat before the title. i want the ear to linger on the wind and the sea"; "pause-7s is good. ... can we have some wind in the gap? ... can she speak just a touch faster - subtly faster". Chosen: "i'll keep opening-then-d-S1-t02" (speed 1.24). |
 | 2026-12-13 | Listeners: "the accent is perfect but everyone envisages box as softer still, dreamy, a quieter presentation." Chosen: "i will take ...2-softer-with-wind.wav. i believe we have found her voice." Then: "can we add the sounds of the sea? perhaps a lonesome gull cawing?" |
 | 2026-12-12 | On the clean re-recordings (`takes/2026-12-12-box-opening-mythic-clean-beats`): "beautiful. a cut." (locked in `box-locked.json` as take 1). Confirmed: "i meant 1. 2 still has some 'sh'". Take 2's average s measured clean (7757 Hz, take 1 7841), so the average is not enough: judge the dullest words too. Strandbeests 5060 Hz and Walkers 4902 in take 2, 6769 and 5832 in take 1. |
