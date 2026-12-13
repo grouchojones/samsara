@@ -4,6 +4,7 @@ Dated log, newest first. The series bible holds the full running log for collabo
 
 | Date | Decision | Source |
 |---|---|---|
+| 2026-12-13 | Pronunciation: Ke2 = "Kee-too", equal stress on both syllables, the same as Kitou (Japanese for "devil's head"). Reverses "Kay-two". The shared name is left as a mystery for new listeners, paid off in Ch 7 ("Sisters"). The Prelude line stays as written. Request respelling "Kee too" for both, so Fish never reads a digit. Any take that says "Kay-two" must be regenerated. Spec v0.6.1 replaces v0.6. | Groucho |
 | 2026-12-12 | Prelude opening re-locked in a mythic register: Box as a mythic storyteller with a sparkling mind, soft Scottish burr. "beautiful. a cut." Replaces the first opening take. Her s sounds are fixed in the direction, never by processing. | Groucho |
 | 2026-12-12 | Prelude wind: Amphetamine's moaning wind at its own low pitch, the sea kept far back. "1 is good wind." Replaces the v2 wind. | Groucho |
 | 2026-12-12 | Box locked on Ashleigh for development, with two reference takes: the Prelude opening and the end scene. The takes win over the spec where they differ. Pace follows the thought; dreamy scenes sit low; drama is held in. Strandbeests = "strand-baysts". Spec v0.6 replaces v0.5. | Groucho |
@@ -19,7 +20,7 @@ Dated log, newest first. The series bible holds the full running log for collabo
 | 2026-12-12 | The wind is a season-long motif, almost a character. Present in the Prelude and the desert sections; keens in space once, at the end of Ch 13. | Groucho |
 | 2026-12-12 | Tom McCreery places the music bed and the wind moment to moment. The script fixes only the dramaturgical points. | Groucho |
 | 2026-12-12 | Trailer v1 locked as text (`docs/scripts/trailer-v1.md`). Voiced by a fresh Fish clone of the author's own voice, made with permission. Not the Amphetamine clone. | Groucho |
-| 2026-12-12 | Pronunciations: Zz = "Zee". Ke2 = "Kay-two". Jura = JOO-ra. Pronouns ze/hir = "zee"/"here". Full list in the narrator spec. | Groucho |
+| 2026-12-12 | Pronunciations: Zz = "Zee". Ke2 = "Kay-two" (reversed 2026-12-13). Jura = JOO-ra. Pronouns ze/hir = "zee"/"here". Full list in the narrator spec. | Groucho |
 | 2026-12-12 | Box narrates from the future and knows everything, with no in-world mechanism. Her sources are Ke2, Slim and Hope. A few frame-breaking lines, written by the author, may name her sources; two or three in the season. | Groucho |
 | 2026-12-12 | Box: age 41, soft Highland burr, timbre in her forties with younger energy. Steel by default, tenderness only in moments. Steel superseded the same day: see the soft, calm entry above. | Groucho |
 | 2026-12-12 | Form: enhanced narration. Ophelia Box narrates close and dry; the cast voices the dialogue. | Groucho |

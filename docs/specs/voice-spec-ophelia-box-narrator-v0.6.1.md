@@ -1,6 +1,6 @@
 # Voice spec: Ophelia Box, narrator
 
-Escape From Samsara, Season One. Version 0.6, 12 December 2026.
+Escape From Samsara, Season One. Version 0.6.1, 13 December 2026.
 
 Key: **[DECIDED]** settled with Groucho. **[OPEN]** waiting on Groucho. **[GUESS]** editor's inference, not supported by the supplied text.
 
@@ -184,8 +184,8 @@ Pronunciation lexicon. **[DECIDED by Groucho]** Respellings go into the request 
 | Name | Ruling | Respelling | Round 1 |
 |---|---|---|---|
 | strandbeests | "strand-baysts". Used in the locked opening take. **[DECIDED]** | Strand-baysts | Correct in the locked take. |
-| Ke2 | "K2", like the mountain: "Kay-two". | Kay-two | Correct in all takes. |
-| Kitou | "Key-two", no gap. | Keetoo | Not tested. |
+| Ke2 | "Kee-too", equal stress on both syllables. The same name as Kitou: Japanese for "devil's head". **[DECIDED, Groucho 2026-12-13, supersedes "Kay-two"]** | Kee too (two words, so Fish never reads a digit) | Not tested. Earlier takes used "Kay-two" and must be redone. |
+| Kitou | "Kee-too", equal stress on both syllables. **[DECIDED, Groucho 2026-12-13]** | Kee too | Not tested. |
 | Gorgonza | The Italian way, as in Gorgonzola. | Gor-gon-dza **[GUESS on the z]** | No fault reported. |
 | d Atwusk'niges | One word: "dat-whoosk-neesh". The d joins the name; it is not "Dee". **[DECIDED, supersedes v0.3 to v0.4.1]** | Dat-whoosk-neesh | Round 1 used the old ruling. Use phoneme tags. |
 | Atwusk'niges (alone) | "at-whoosk-neesh": "whoosk", not "whoosh". | At-whoosk-neesh | Failed: heard as "at Hushnish". Use phoneme tags. |
@@ -199,7 +199,7 @@ Pronunciation lexicon. **[DECIDED by Groucho]** Respellings go into the request 
 | ze / hir (Wu pronouns) | "zee" / "here". | zee / here | Not tested. |
 | Jura | The Scottish way: "JOO-ra". | Joora | Not tested. |
 
-Ke2 and Kitou are said differently, so the listener can tell the sisters apart. **[DECIDED]**
+Ke2 and Kitou are said the same. **[DECIDED, Groucho 2026-12-13, supersedes the ruling that they differ]** The shared name stays an unexplained mystery for new listeners. Ch 7's "Sisters" scene pays it off, and returning TWB listeners get it at once. Box never explains it or marks it. The Prelude line stays as written.
 
 ## 14. Delivery map
 
