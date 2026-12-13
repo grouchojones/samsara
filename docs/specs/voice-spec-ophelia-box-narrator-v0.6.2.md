@@ -1,6 +1,6 @@
 # Voice spec: Ophelia Box, narrator
 
-Escape From Samsara, Season One. Version 0.6, 12 December 2026.
+Escape From Samsara, Season One. Version 0.6.2, 13 December 2026.
 
 Key: **[DECIDED]** settled with Groucho. **[OPEN]** waiting on Groucho. **[GUESS]** editor's inference, not supported by the supplied text.
 
@@ -184,14 +184,14 @@ Pronunciation lexicon. **[DECIDED by Groucho]** Respellings go into the request 
 | Name | Ruling | Respelling | Round 1 |
 |---|---|---|---|
 | strandbeests | "strand-baysts". Used in the locked opening take. **[DECIDED]** | Strand-baysts | Correct in the locked take. |
-| Ke2 | "K2", like the mountain: "Kay-two". | Kay-two | Correct in all takes. |
-| Kitou | "Key-two", no gap. | Keetoo | Not tested. |
+| Ke2 | "Kee-too", equal stress on both syllables. The same name as Kitou: Japanese for "devil's head". **[DECIDED, Groucho 2026-12-13, supersedes "Kay-two"]** | Kee too (two words, so Fish never reads a digit) | Not tested. Earlier takes used "Kay-two" and must be redone. |
+| Kitou | "Kee-too", equal stress on both syllables. **[DECIDED, Groucho 2026-12-13]** | Kee too | Not tested. |
 | Gorgonza | The Italian way, as in Gorgonzola. | Gor-gon-dza **[GUESS on the z]** | No fault reported. |
 | d Atwusk'niges | One word: "dat-whoosk-neesh". The d joins the name; it is not "Dee". **[DECIDED, supersedes v0.3 to v0.4.1]** | Dat-whoosk-neesh | Round 1 used the old ruling. Use phoneme tags. |
 | Atwusk'niges (alone) | "at-whoosk-neesh": "whoosk", not "whoosh". | At-whoosk-neesh | Failed: heard as "at Hushnish". Use phoneme tags. |
 | d + other names | The d joins the following word, as in "d Strategos". **[GUESS: extended from Groucho's ruling on d Atwusk'niges; confirm]** | Join in the respelling, e.g. "Dstrategos" | Not tested. |
-| Algoma'aa | "al-go-ma". | Al-go-ma | Not tested. |
-| Skåligo | "skal-ee-go". | Skal-ee-go | Not tested. |
+| Algoma'aa | Simply "al-go-mah". **[DECIDED, Groucho 2026-12-13]** | Al-go-mah | Not tested. |
+| Skåligo | The å is the Scandinavian "aw": "SKAW-lee-go". **[DECIDED, Groucho 2026-12-13]** | Skaw-lee-go | Not tested. |
 | Fluxor | "flux-or". | Flux-or | No fault reported. |
 | Pursang | "purr-sang". English. | Purr-sang | Not tested. |
 | Lhotse | As the Nepalese say it. | Lhot-seh | Failed: "Lote" in two voices, "Lotse" in one. Use phoneme tags. |
@@ -199,7 +199,7 @@ Pronunciation lexicon. **[DECIDED by Groucho]** Respellings go into the request 
 | ze / hir (Wu pronouns) | "zee" / "here". | zee / here | Not tested. |
 | Jura | The Scottish way: "JOO-ra". | Joora | Not tested. |
 
-Ke2 and Kitou are said differently, so the listener can tell the sisters apart. **[DECIDED]**
+Ke2 and Kitou are said the same. **[DECIDED, Groucho 2026-12-13, supersedes the ruling that they differ]** The shared name stays an unexplained mystery for new listeners. Ch 7's "Sisters" scene pays it off, and returning TWB listeners get it at once. Box never explains it or marks it. The Prelude line stays as written.
 
 ## 14. Delivery map
 
@@ -223,7 +223,7 @@ Box witnessed none of EFS. What varies is her tie to each person. **[DECIDED]**
 3. **"Nothing moved but the girl and her inventions..."** "This was a wild place; they were wild machines." First held beat.
 4. **"Her name was Ke2..."** Full name once, clearly, at an even pace. "This was her place in the great tree of life": plain and sincere.
 5. **"She grinned and set out to catch them."** Light. Lightly amused at "she had to give up the chase".
-6. **"The beach she stood on was called the Skåligo bight..."** Geography, easy. Facts, not marvels.
+6. **"The beach she stood on was called the Skåligo bight..."** Geography, easy. Facts, not marvels. The doubled "a thousand kilometers" is deliberate: to go home she must go all the way round, a metaphor for what comes. **[DECIDED, Groucho 2026-12-13]** The second one gets slightly more weight. No swell, no pause the text does not mark.
 7. **"Here the milky-green ocean was speckled with pack-ice."** She has seen this sea. Plain and short. "It was never really warm in these parts of Fluxor": nearly a smile.
 8. **"Today was her sixteenth birthday..."** First tender moment, small. She met Ke2 at six. The voice warms a fraction on "sixteenth birthday", then settles. "She had no intention of giving up these epic windmills of hers": quiet relish.
 9. **"There were many paths for a young Pursang woman to take."** Calm. "She might be a soldier, but she had no interest in war": weight for Box, said plainly. "She was the rustle of leaves in autumn": plain, not poetic. "whispered in stories": do not whisper.
