@@ -2,7 +2,7 @@
 
 How the theme is placed under the end of the Prelude episode, from the Prelude's last line to the end of the file. The model is Amphetamine's Episode 1, which was locked 2026-12-11 (`amphetamine/specs/theme_music_spec.md`, Placement 3). In it the credits were spoken over the theme, which sat 8 dB down, and the theme then rose and played to its composed end.
 
-Status: draft. The ending is decided: option A, back-timed to the composed end (director, 2026-12-13).
+Status: draft. The ending is decided: option A, back-timed to the composed end (director, 2026-12-13). The Prelude is now its own episode; this is its end.
 
 ## The sequence (director's script, 2026-12-13)
 
@@ -34,7 +34,7 @@ Send "Vic20" as "Vic Twenty". Amphetamine learned that one.
 
 Taken from Amphetamine, then adapted. The times are measured from the end of take 9.
 
-1. **Wind.** It swells over about 2 s after the last word of take 9 and holds. **[PROPOSED]** The bible's rule (9) is "no wind in the frame": the wind is in the story. So the theme comes in under the held wind, and the wind fades out as the theme reaches full. It must be gone before Box's first trailer word.
+1. **Wind.** It swells over about 2 s after the last word of take 9 and holds for a real beat, not a breath. **[DECIDED, Groucho 2026-12-13]** The hold is a minimum; the theme comes up only after it, and nothing goes under take 9. Its length: **[PROPOSED]** at least 3 s of held wind before the theme begins. The bible's rule (9) is "no wind in the frame": the wind is in the story. So the theme comes in under the held wind, and the wind fades out as the theme reaches full. It must be gone before Box's first trailer word.
 2. **Theme, up full.** It enters on a phrase start, with an S-curve rise (Amphetamine: 4.5 s esin for the curtain, 1.5 s quarter-sine for the bed statement). It plays alone at full level for one musical phrase, about 6 to 10 s, ending on a natural breath. Pick the phrase by onset measurement, then the director checks it by ear.
 3. **Dip.** The theme falls 8 dB over 1 s, finishing as Box starts. Amphetamine used 8 dB under its credits.
 4. **Trailer.** Box over the dipped theme. The dip is a static gain: no riding to the words (bible 7.4: no swells to underline a line). Report the voice-over-music margin sentence by sentence. The stand-in's level moves by about 6 dB across its length (-17 to -11 LUFS short-term), so the margin will move too. Change it only on a note.
@@ -68,8 +68,8 @@ Rejected alternatives, kept for the record:
 
 ## Tensions with the sound bible (raised once, the director decides)
 
-- **7.2 says**, for Ep 1: "Hold the wind for a breath. Then the book title on silence." This script brings the theme up instead. If the script wins, the bible line needs the producer to change it.
-- **7.4 (proposed)** says not to pre-empt the full playing in Ep 10. Option A plays the stand-in's last ~2 minutes under the frame. That is fine for a stand-in. With Adrian's track, choose the frame's section so that only the final phrase is the one the episodes share.
+- **7.2 said**, for Ep 1: "Hold the wind for a breath. Then the book title on silence." Resolved 2026-12-13: the script wins; bible 7.2 now has the held wind (a real beat, at least 3 s) and then the theme.
+- **7.4 (proposed)** says not to pre-empt the full playing in Ep 13 (Ep 10 before the 2026-12-13 renumbering). Option A plays the stand-in's last ~2 minutes under the frame. That is fine for a stand-in. With Adrian's track, choose the frame's section so that only the final phrase is the one the episodes share.
 - **9** says the title and trailer never sit on wind. Step 1 is written to keep to that.
 
 ## Making it (for the Samsara agent)
@@ -78,5 +78,6 @@ Rejected alternatives, kept for the record:
 2. Generate takes 10 and 11 in Box's voice, using her locked "softer" recipe (`casting/box-locked.json`) with the director's line, "plainer, out of the tale". It is a step out of the dream, not a new voice. The trailer is one unit per paragraph. The credits are one unit. Respell Zz as "Zee" and Vic20 as "Vic Twenty". Check the words and the s sounds on every take.
 3. Measure the chosen takes, then compute the music entry by back-timing (option A): the rise after the last credit starts at source 5:05.5, then count back through the credits, the gap, the trailer and the solo phrase, then move to the nearest phrase start.
 4. Build it as a scripted mix with a manifest in `takes/<date>-<label>/`, like `pipeline/slug.py`: the whole end at full length, plus a short preview of each join (take 9 into the wind and theme, the theme into the trailer, the last credit into the tail).
-5. Verify loudness and true peak, check that no theme is under take 9, that the wind is gone before take 10, and that the final second is at or below -60 dBFS without gating the composer's tail.
-6. Tom gets the stems and this cue sheet. The placement is his to refine (bible 7).
+5. Add an A/B preview of the wind-to-theme join **[DECIDED, Groucho 2026-12-13]**: two 20-second clips, from the end of take 9 to Box's first trailer line. A: the wind is fully out before "Escape From Samsara". B: the wind thins out under her first line. The director chooses by ear. (B lets wind touch the frame for a moment; the director decides whether that keeps to bible 9.)
+6. Verify loudness and true peak, check that no theme is under take 9, that the wind is gone before take 10, and that the final second is at or below -60 dBFS without gating the composer's tail.
+7. Tom gets the stems and this cue sheet. The placement is his to refine (bible 7).

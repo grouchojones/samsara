@@ -36,6 +36,26 @@ Strand key: **K** = Kat / Seed King. **Z** = Macro / Zz. **F** = frame (outside 
 
 ## 2. Candidate episode grammars
 
+**Decided (Groucho, 2026-12-13): grammar A, one chapter per episode, no merges.** Each episode is numbered as the chapter it holds, Ep 1 to Ep 13. The Prelude and the Coda are their own episodes, unnumbered; the Prelude is the trailer episode in the podcast feed. Episodes run 3 to 27 min (Ch 1 is 3.0, Ch 7 is 4.4, Ch 13 is 6.7). B and C below are kept for the record; C was the earlier recommendation.
+
+| Ep | Content | Min | Ends on |
+|---|---|---|---|
+| Prelude | Prelude, then the trailer and credits over the theme | 2.4 + trailer and credits | The theme's composed end |
+| 1 | 1 Kat Zam | 3.0 | "I'll show you" |
+| 2 | 2 Zz | 13.3 | "Let's talk." |
+| 3 | 3 Spiders | 25.1 | "Where am I?" |
+| 4 | 4 Ratfvcker | 14.5 | The ice-cream offering |
+| 5 | 5 Rosea | 20.7 | "It's *big*." |
+| 6 | 6 Spell on You | 26.5 | The cabal |
+| 7 | 7 Ke2 | 4.4 | Kat outside the laughter |
+| 8 | 8 The River of Souls | 13.4 | The arrest |
+| 9 | 9 Slowly, Together | 12.8 | Stillness, Ke2 asleep |
+| 10 | 10 Voss | 19.9 | "He told Voss everything." |
+| 11 | 11 Zebulon | 23.8 | "This is my war." |
+| 12 | 12 Body Memory | 12.2 | "into the storm." |
+| 13 | 13 Rupture | 6.7 | The World's voice |
+| Coda | Coda | 8.1 | "To be continued." |
+
 ### A. One chapter per episode
 
 - 14 episodes if the Prelude joins Chapter 1 and the Coda stands alone.
@@ -59,11 +79,12 @@ Strand key: **K** = Kat / Seed King. **Z** = Macro / Zz. **F** = frame (outside 
 - For: every episode carries both strands, which is the book's native rhythm. Episode 5 (the kiss, then the torture) would be the strongest contrast in the series.
 - Against: the pairing breaks at Episode 6, where both chapters are Zz. Episodes 2, 3 and 6 are long for a narrated serial, and Episode 3 stacks the book's two heaviest chapters back to back.
 
-### C. Chapter order, short chapters folded in (recommended)
+### C. Chapter order, short chapters folded in (the earlier recommendation, superseded 2026-12-13; numbers below are grammar C's)
 
 | Ep | Content | Min | Ends on |
 |---|---|---|---|
-| 1 (pilot) | Prelude + trailer + 1 + 2 | 18.7 + trailer | "Let's talk." |
+| Prelude | Prelude, then the trailer and credits over the theme. Unnumbered; the trailer episode in the podcast feed. **[DECIDED, Groucho 2026-12-13]** | 2.4 + trailer and credits | The theme's composed end |
+| 1 (pilot) | 1 + 2 (Ch 1 standalone under consideration, Groucho 2026-12-13) | 16.3 + trailer | "Let's talk." |
 | 2 | 3 Spiders | 25.1 | "Where am I?" |
 | 3 | 4 Ratfvcker | 14.5 | The ice-cream offering |
 | 4 | 5 Rosea | 20.7 | "It's *big*." |
@@ -86,7 +107,7 @@ Strand key: **K** = Kat / Seed King. **Z** = Macro / Zz. **F** = frame (outside 
 - Ch 6 at "That night he conspired": 2,558 / 1,420 words.
 - Ch 11 at "The ferryman was at dinner": 1,802 / 1,762 words.
 
-**Tempo note on Episode 5.** If any chapter earns a cold tempo pass before recording, it is Chapter 6. The kit rule applies: cut the writer's redundancy, keep the character's.
+**Tempo note on Episode 6.** If any chapter earns a cold tempo pass before recording, it is Chapter 6. The kit rule applies: cut the writer's redundancy, keep the character's.
 
 ---
 
@@ -125,7 +146,7 @@ Ranked by estimated lines, with presence as the tiebreak. "Inner" means wetware 
 **Voice-spec order after Box** (casting by first appearance in grammar C, weighted by rank):
 
 1. **Wave 1, the pilot:** Macro, Hope, Kat, the twin, Phi, Psych.
-2. **Wave 2, Episode 2:** Seed King, Ke2, Waldo, Atomic, Sun Tzu, plus the mess-hall four (Fleurie, Anais, Bily, Haxty). Episode 2 is the most cast-heavy episode in the series: ten speaking parts.
+2. **Wave 2, Episode 3:** Seed King, Ke2, Waldo, Atomic, Sun Tzu, plus the mess-hall four (Fleurie, Anais, Bily, Haxty). Episode 3 is the most cast-heavy episode in the series: ten speaking parts.
 3. **Wave 3:** Sybil, Coficine, Rosea, Inkt.
 4. **Wave 4:** Creepr, Voss, and the rest.
 
@@ -202,7 +223,7 @@ Invented-name density per 1,000 words, counted with a script, approximate:
 
 - **Kat / cat.** "Curled like a cat", "the mottled blue cats", "Wild Kat". [Inference: deliberate. Audio makes it louder.]
 - **Hope / hope.** "He hoped Hope could take care of herself" (Ch 4). It jingles by ear.
-- **Box is named in Ch 9** ("My friend Ophelia Box gave me the specs"). The narrator hears herself named by a character. This is the agreed anchor for Box's first frame-breaking line, which Groucho is drafting. It falls in Episode 7, the quiet episode just before Voss, which suits a breath of amusement.
+- **Box is named in Ch 9** ("My friend Ophelia Box gave me the specs"). The narrator hears herself named by a character. This is the agreed anchor for Box's first frame-breaking line, which Groucho is drafting. It falls in Episode 9, the quiet episode just before Voss, which suits a breath of amusement.
 - **Accent collision with the narrator.** Inkt's "Nay" and "d'you" read as northern British. If he is cast Scottish, he lands next to Box's burr.
 
 ### 4.8 Untagged dialogue
@@ -213,7 +234,7 @@ Most quoted lines in the book carry no "said X". On the page, line breaks and co
 
 ## 5. Other notes
 
-- **Warmth beat per episode** (kit rule: one nonverbal offering per episode). Under grammar C it is present in Episodes 2, 3, 4, 5, 6 (the ferryman refuses payment), 7, 9 and 11. It is absent from Episode 8, which is right for that episode. It is absent from Episodes 1 and 10. Episode 1 is the pilot.
+- **Warmth beat per episode** (kit rule: one nonverbal offering per episode). Counted under grammar C, it was present in the episodes now numbered 3, 4, 5, 6, 8 (the ferryman refuses payment), 9, 11 and the Coda. It is absent from Episode 10, which is right for that episode. With one chapter per episode, Episodes 1, 2, 7, 12 and 13 need checking: under C they shared an episode with a chapter that had one, or had none.
 - **Ice cream is a motif.** It appears in Ch 4 (the soda, the vendor's offering), Ch 6 (Phi takes Hope out for it) and the Coda (Aleph: "can we get some ice cream?"). That is a candidate for a recurring sound cue.
 - **Psych rule.** Psych's death in Ch 13 gets no consequence-time inside Season One. As a season finale, that holds as a cliff. The consequence scene is owed early in Book Two.
 - **Content.** Strong language, torture and "A rape." (Ch 6) mean the series will need an explicit flag on podcast platforms.
