@@ -4,6 +4,8 @@ Dated log, newest first. The series bible holds the full running log for collabo
 
 | Date | Decision | Source |
 |---|---|---|
+| 2026-12-13 | Prelude bed: the approved wind plus the sea (low swell raised 8 dB, a wash of breaking water after each crest, both dipping 3 dB under Box). No gull, in line with the sound bible. "1-sea-with-box.wav is stunning. we don't need the gull." (`takes/2026-12-13-prelude-sea-b`, `sound/prelude-wind/prelude_wind_sea.py`) | Groucho |
+| 2026-12-13 | Box's voice found: the mythic opening made softer still, dreamy, a quieter presentation, after listeners' feedback; the accent unchanged. "i believe we have found her voice." Replaces the 12-12 opening as the reference take. | Groucho, listeners |
 | 2026-12-12 | Prelude opening re-locked in a mythic register: Box as a mythic storyteller with a sparkling mind, soft Scottish burr. "beautiful. a cut." Replaces the first opening take. Her s sounds are fixed in the direction, never by processing. | Groucho |
 | 2026-12-12 | Prelude wind: Amphetamine's moaning wind at its own low pitch, the sea kept far back. "1 is good wind." Replaces the v2 wind. | Groucho |
 | 2026-12-12 | Box locked on Ashleigh for development, with two reference takes: the Prelude opening and the end scene. The takes win over the spec where they differ. Pace follows the thought; dreamy scenes sit low; drama is held in. Strandbeests = "strand-baysts". Spec v0.6 replaces v0.5. | Groucho |
