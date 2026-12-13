@@ -4,6 +4,7 @@ Dated log, newest first. The series bible holds the full running log for collabo
 
 | Date | Decision | Source |
 |---|---|---|
+| 2026-12-13 | Pronunciation: Skåligo = "SKAW-lee-go" (Scandinavian "aw"); Algoma'aa = "al-go-mah". Delivery: the doubled "a thousand kilometers" in the Prelude is deliberate (to go home she must go all the way round); Box gives the second slightly more weight, no swell. Spec v0.6.2 replaces v0.6.1. | Groucho |
 | 2026-12-13 | Ep 1 title slug sits inside the Prelude, after "This was a wild place; they were wild machines." Adrian's music, then the director in the Frame voice: "Escape From Samsara. A Thousand Worlds novel, by Groucho Jones." Then back to Box. The treatment is copied from Amphetamine, from a spec the director is getting from that project. The Spiral Tribe (the trilogy) goes in the trailer and show notes. | Groucho |
 | 2026-12-13 | Temp music: Adrian North's Amphetamine track "Gas Stop Prom Night" (https://soundcloud.com/adrian-north-749636347/gas-stop-prom-night), used with his permission, until he chooses this series' theme. | Groucho |
 | 2026-12-13 | Pronunciation: Ke2 = "Kee-too", equal stress on both syllables, the same as Kitou (Japanese for "devil's head"). Reverses "Kay-two". The shared name is left as a mystery for new listeners, paid off in Ch 7 ("Sisters"). The Prelude line stays as written. Request respelling "Kee too" for both, so Fish never reads a digit. Any take that says "Kay-two" must be regenerated. Spec v0.6.1 replaces v0.6. | Groucho |

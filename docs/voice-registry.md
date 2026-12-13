@@ -8,7 +8,7 @@ The standing company of synthetic voices, shared across the author's projects. O
 |---|---|
 | Role | Narrator, Escape From Samsara (and later The Water Bear) |
 | Service | Fish Audio. Development voice: Ashleigh, a library voice. Licence unresolved. |
-| Spec | `docs/specs/voice-spec-ophelia-box-narrator-v0.6.1.md` |
+| Spec | `docs/specs/voice-spec-ophelia-box-narrator-v0.6.2.md` |
 | Position | Close and dry, every line |
 | Voice name | `<fish-voice:box>` (Ashleigh, for development) |
 | References | Two locked reference takes (spec v0.6, section 0). Audio kept off the repo. |
