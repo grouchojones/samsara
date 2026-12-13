@@ -108,6 +108,22 @@
       "edit": "1 s lead; -3.6 dB; rests filled to: sentences 0.66-1.39 s, semicolon 0.84 s, paragraphs 1.75 s; no time-stretch, no s repair",
       "wind": "sound/prelude-wind/prelude_wind_moan.py, pitch 1.0, cues moved to this take's lines; listening mix, not the master",
       "status": "superseded 2026-12-13 by prelude_opening (softer)"
+    },
+    "intro_slug": {
+      "take": "takes/2026-12-13-slug-box-d/S1-t02.wav",
+      "sha256": "8677f7862db365ad5e7f3cf5ff4b0463d70d23b9eb49244d8d36fa906624fecb",
+      "in_place": "takes/2026-12-13-slug-in-prelude-d/opening-then-d-S1-t02.wav",
+      "director_note": "i'll keep opening-then-d-S1-t02 (2026-12-13)",
+      "recipe": {
+        "model": "drama-3",
+        "units": "direction/slug-beats.json S1",
+        "direction": "softer still, hushed and dreamy, a quiet voice close to the ear, a mythic storyteller with a sparkling mind, announcing a title, unhurried, each phrase given its own space, intimate, never loud, clear diction, every s clean",
+        "tagged": "<soft>[soft, as if opening a legend, a secret in it] Escape From Samsara. [light, a quiet spark in it] Book One of The Spiral Tribe. [simple, warm] By Groucho Jones.</soft>",
+        "speed": 1.24
+      },
+      "placement": "Episode 1: inside the Prelude, after the opening and before the next vocal take, 7 s after 'They were wild machines', over the continuing wind and sea, with wind in the pause; no music",
+      "edit": "none; the take as recorded",
+      "path_to_it": "speed 1.0 too slow ('a jump in tempo from the text to the title'); 1.18 good; 'just a touch faster - subtly faster' -> 1.24"
     }
   },
   "respelled_in_request": {

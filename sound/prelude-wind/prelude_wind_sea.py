@@ -44,8 +44,8 @@ def distant(call, seed=7):
     return 0.55 * dry + 0.8 * wet
 
 
-def build(narr, lines, gull=None):
-    bed, voice, L = moan.build(narr, 1.0, lines)
+def build(narr, lines, gull=None, after=()):
+    bed, voice, L = moan.build(narr, 1.0, lines, after)
     n = len(bed); t = np.arange(n) / SR; g = L["gate"]; duck = (10 ** (-DUCK_SEA * g / 20))[:, None]
     ends = env([(0, 0), (4, 1), (t[-1] - 3, 1), (t[-1], 0)], t)[:, None]
     swell = L["surf"] * 10 ** (SEA_UP / 20)
