@@ -4,6 +4,7 @@ Newest first. Where these and the voice spec disagree, the director's later word
 
 | Date | Director |
 |---|---|
+| 2026-12-13 | Title slug: "they could be a touch faster. there is a jump in tempo from the text to the title"; "we also need an extra beat in there before the title"; "it needs a longer beat before the title. i want the ear to linger on the wind and the sea"; "pause-7s is good. ... can we have some wind in the gap? ... can she speak just a touch faster - subtly faster". Chosen: "i'll keep opening-then-d-S1-t02" (speed 1.24). |
 | 2026-12-13 | Listeners: "the accent is perfect but everyone envisages box as softer still, dreamy, a quieter presentation." Chosen: "i will take ...2-softer-with-wind.wav. i believe we have found her voice." Then: "can we add the sounds of the sea? perhaps a lonesome gull cawing?" |
 | 2026-12-12 | On the clean re-recordings (`takes/2026-12-12-box-opening-mythic-clean-beats`): "beautiful. a cut." (locked in `box-locked.json` as take 1). Confirmed: "i meant 1. 2 still has some 'sh'". Take 2's average s measured clean (7757 Hz, take 1 7841), so the average is not enough: judge the dullest words too. Strandbeests 5060 Hz and Walkers 4902 in take 2, 6769 and 5832 in take 1. |
 | 2026-12-12 | On the repaired, time-stretched version: "her voice is distorted, robotic, still 'sh'". Both processes dropped. Re-recorded at speed 1.18 with "clear diction, every s clean" added to the direction (`takes/2026-12-12-box-opening-mythic-clean`, beats and wind in `-clean-beats`). |

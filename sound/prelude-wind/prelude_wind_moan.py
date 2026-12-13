@@ -16,13 +16,14 @@ WIND_DB, DUCK, SURF_DB, SEED = -40.0, 5.0, -16.0, 2009   # 2009 = 1998 + 11, Amp
 LINES = [1.16, 10.56, 12.74, 17.09, 21.60, 29.33, 36.23, 42.50, 47.59, 50.30, 55.72, 62.88, 65.90, 67.99]
 
 
-def build(narr, pitch=1.0, lines=LINES):
-    """`lines`: the same 14 times measured in another reading; every cue moves with its line."""
+def build(narr, pitch=1.0, lines=LINES, after=()):
+    """`lines`: the same 14 times measured in another reading; every cue moves with its line.
+    `after`: extra (narration time, gust) keys after the reading ends, e.g. wind in the pause before the title. Empty = the approved Prelude."""
     T = PRE + len(narr) / SR + POST; N = int(T * SR); t = np.arange(N) / SR
     M = lambda n: float(np.interp(n, [0] + LINES + [LINES[-1] + 10], [0] + list(lines) + [lines[-1] + 10])) + PRE
     gust = env([(0, 0), (2, .12), (7, 1), (10, .35), (12.3, .7), (M(2), .4), (M(9), .55), (M(16), .35), (M(23), .55), (M(30), .35),
                 (M(38), .52), (M(47), .38), (M(49.4), .42), (M(51.5), .95), (M(55.5), .8), (M(56.5), .65), (M(58.2), 0),
-                (M(68.1), 0), (T - 3, .65), (T, 0)], t)
+                (M(68.1), 0)] + [(PRE + a, g) for a, g in after] + [(T - 3, .65), (T, 0)], t)
     gust = np.clip(gust * (1 + .15 * slow(N, .25, 1)), 0, 1)
     w = moan(gust, SR, WIND_DB, SEED, pitch)
     rng = np.random.default_rng(5); rng.standard_normal((N, 2))                  # the same surf noise as v2
