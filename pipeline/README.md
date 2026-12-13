@@ -13,6 +13,7 @@ Ported from `grouchojones/amphetamine` (`pipeline/`) as the work needs them. The
 | `rise.py` | Does the line end up or down | Nothing |
 | `join_cut.py` | Keeps spans of a take and crossfades the joins, for trimming a pause | Added `--lead`: silence at the start of listening copies |
 | `level_match.py` | Copies of takes at one loudness, for comparing by ear. Gain only. | New here, not a port |
+| `slug.py` | The intro slug: theme region, then Box over it, ducked 8 dB, then the theme back up. Gain and fades only. | New here, after Amphetamine's Ep 1 credits mix (done in ffmpeg there). Spec `docs/specs/intro-slug-v0.1.md` |
 
 ## A voice, from brief to audition
 

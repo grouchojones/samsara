@@ -4,6 +4,7 @@ Dated log, newest first. The series bible holds the full running log for collabo
 
 | Date | Decision | Source |
 |---|---|---|
+| 2026-12-13 | Intro slug: "Escape From Samsara. Book One of The Spiral Tribe. By Groucho Jones." over the theme, built like Amphetamine's Episode 1 credits. Box speaks it, which replaces the bible's proposal of Groucho in the Frame. The music for now is Amphetamine's theme, until Adrian picks a track. Both the CURTAIN and BED regions are to be tried. Spec: `docs/specs/intro-slug-v0.1.md`. "We have created an Ophelia Box voice in the new project. Allow the new project to add her voice." / "Let's try both". | Groucho |
 | 2026-12-13 | Prelude bed: the approved wind plus the sea (low swell raised 8 dB, a wash of breaking water after each crest, both dipping 3 dB under Box). No gull, in line with the sound bible. "1-sea-with-box.wav is stunning. we don't need the gull." (`takes/2026-12-13-prelude-sea-b`, `sound/prelude-wind/prelude_wind_sea.py`) | Groucho |
 | 2026-12-13 | Box's voice found: the mythic opening made softer still, dreamy, a quieter presentation, after listeners' feedback; the accent unchanged. "i believe we have found her voice." Replaces the 12-12 opening as the reference take. | Groucho, listeners |
 | 2026-12-12 | Prelude opening re-locked in a mythic register: Box as a mythic storyteller with a sparkling mind, soft Scottish burr. "beautiful. a cut." Replaces the first opening take. Her s sounds are fixed in the direction, never by processing. | Groucho |
