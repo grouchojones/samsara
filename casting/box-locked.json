@@ -4,29 +4,32 @@
   "locked": "the two takes below, as Box's reference reads; the voice itself is still 'for development' because its licence is UNRESOLVED (casting/box.json)",
   "takes": {
     "prelude_opening": {
-      "take": "takes/2026-12-12-box-sentence-beats/opening.wav",
-      "sha256": "80cef02d38da3d30d61542c6f20d4bac7139a6de3e329f0980574897bbfe9551",
-      "performance": "takes/2026-12-12-box-opening-dramatic-a/F1-t09.wav",
-      "director_note": "oh, opening.wav is perfect. i love it. likewise box-drama-fast. i love it equally. these are takes. (2026-12-12)",
+      "take": "takes/2026-12-12-box-opening-mythic-clean-beats/1-clean.wav",
+      "sha256": "8131789499b74b6e9382cbf9b3259b8117598441e6865012ef97b5151e278eed",
+      "with_wind": "takes/2026-12-12-box-opening-mythic-clean-beats/1-clean-with-wind.wav",
+      "performance": "takes/2026-12-12-box-opening-mythic-clean/K2-t01.wav",
+      "director_note": "beautiful. a cut. (2026-12-12)",
+      "which_file": "confirmed: \"i meant 1. 2 still has some 'sh'\" (2026-12-12)",
       "recipe": {
         "model": "drama-3",
-        "direction": "very soft, close and private, airy, a dreamer and an intellectual beginning an epic story, deep feeling held just under the surface, alive to every image, the pace always changing, expressive, intimate, never loud",
+        "direction": "very soft, close and private, airy, a mythic storyteller with a sparkling mind, spellbinding, playful and knowing, alive to every image, the pace always changing, deep feeling held just under the surface, intimate, never loud, clear diction, every s clean",
         "wrap": "<soft>",
         "mood_cues": [
-          "soft, full of promise",
-          "quick, light, bright-eyed",
+          "soft, as if opening a legend, a secret in it",
+          "quick, light, a spark in it",
           "slower, a chill in it",
-          "quick, amused, a light aside",
-          "light, rhythmic, building",
+          "quick, playful, sharing a private joke",
+          "light, rhythmic, relishing it",
           "quiet wonder, moved",
           "gathering pace, excited",
-          "quick, breathless delight",
+          "quick, mischievous delight",
           "sudden hush, still",
           "awed, deep feeling held in"
         ],
-        "speed": 1.12
+        "speed": 1.18
       },
-      "edit": "1 s lead; -3.4 dB; semicolon rest 0.85 s; paragraph beats 1.8 s; 0.4 s added after each sentence"
+      "edit": "1 s lead; -3.6 dB; rests filled to: sentences 0.66-1.39 s, semicolon 0.84 s, paragraphs 1.75 s; no time-stretch, no s repair",
+      "wind": "sound/prelude-wind/prelude_wind_moan.py, pitch 1.0, cues moved to this take's lines; listening mix, not the master"
     },
     "final_chapter_drama": {
       "take": "takes/2026-12-12-box-drama-fast/box-drama-fast.wav",
@@ -50,6 +53,32 @@
         "speed": 1.1
       },
       "edit": "1 s lead; -3.4 dB; rests between sentences cut to 0.3-0.8 s"
+    },
+    "prelude_opening_first": {
+      "take": "takes/2026-12-12-box-sentence-beats/opening.wav",
+      "sha256": "80cef02d38da3d30d61542c6f20d4bac7139a6de3e329f0980574897bbfe9551",
+      "performance": "takes/2026-12-12-box-opening-dramatic-a/F1-t09.wav",
+      "director_note": "oh, opening.wav is perfect. i love it. likewise box-drama-fast. i love it equally. these are takes. (2026-12-12)",
+      "recipe": {
+        "model": "drama-3",
+        "direction": "very soft, close and private, airy, a dreamer and an intellectual beginning an epic story, deep feeling held just under the surface, alive to every image, the pace always changing, expressive, intimate, never loud",
+        "wrap": "<soft>",
+        "mood_cues": [
+          "soft, full of promise",
+          "quick, light, bright-eyed",
+          "slower, a chill in it",
+          "quick, amused, a light aside",
+          "light, rhythmic, building",
+          "quiet wonder, moved",
+          "gathering pace, excited",
+          "quick, breathless delight",
+          "sudden hush, still",
+          "awed, deep feeling held in"
+        ],
+        "speed": 1.12
+      },
+      "edit": "1 s lead; -3.4 dB; semicolon rest 0.85 s; paragraph beats 1.8 s; 0.4 s added after each sentence",
+      "status": "superseded 2026-12-12 by prelude_opening; kept as the reference for clean s sounds"
     }
   },
   "respelled_in_request": {
@@ -61,6 +90,8 @@
     "pace set by the thought, never one speed",
     "dreamy scenes low, headroom kept for drama",
     "drama is held in, not breaking through",
-    "a beat between sentences and paragraphs in the dreamy opening; the end scene is fast"
+    "a beat between sentences and paragraphs in the dreamy opening; the end scene is fast",
+    "the Prelude is told in a mythic register: a storyteller with a sparkling mind",
+    "ask for clean s sounds in the direction and check them on every take; never repair or time-stretch her"
   ]
 }
