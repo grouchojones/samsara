@@ -126,12 +126,22 @@
       "path_to_it": "speed 1.0 too slow ('a jump in tempo from the text to the title'); 1.18 good; 'just a touch faster - subtly faster' -> 1.24"
     },
     "prelude_episode": {
-      "file": "takes/2026-12-13-prelude-episode-c/prelude-episode-A.wav",
-      "sha256": "5241792057e2c89119ec9153e68b2efe71e7b96b37c5c348f63fe9a4bac5b285",
-      "locked": "2026-12-13",
-      "director": "i'll take prelude-episode-A",
-      "contains": "opening, title, section 2, takes 7-9 (P7-t04, P8-t01, P9-t03), held wind, theme (join A), trailer T1-T7, credits (C2-t02 first line + C1-t01 lines 3-7)",
-      "build": "manifest.json in the same folder"
+      "file": "takes/2026-12-14-prelude-episode-i/prelude-episode-A.wav",
+      "sha256": "eaac67a1f796ec0aab1137562130686d999058d9ccd7a7052194d0ac23e9de05",
+      "mp3": "takes/2026-12-14-prelude-episode-i/prelude-episode.mp3",
+      "mp3_sha256": "79d6d4dc61f55229b00440700430d90dd60eca70502267aa457da33794c4bd03",
+      "locked": "2026-12-14",
+      "director": "ah, spine tingling. i love it. such a small change.",
+      "contains": "opening (breath after 'sails' fixed) with 'She grinned and set out to catch them…' (S2P2-t01) moved in before 'Nothing moved'; title TA-t04 with the theme running on; section 2 (S2P1-t04, S2P3-t01 spliced, S2P4-t04); takes 7-9 (P7-t04 with 'She could be a soldier' WD-t06, P8-t01, P9-t03); held wind; theme (join A); trailer T1-T7 (T2 with the Zz break); credits (C2-t02 first line + C1-t01 lines 3-7)",
+      "build": "manifest.json and build/ in the same folder",
+      "replaces": {
+        "file": "takes/2026-12-13-prelude-episode-c/prelude-episode-A.wav",
+        "sha256": "5241792057e2c89119ec9153e68b2efe71e7b96b37c5c348f63fe9a4bac5b285",
+        "locked": "2026-12-13",
+        "director": "i'll take prelude-episode-A",
+        "contains": "opening, title, section 2, takes 7-9 (P7-t04, P8-t01, P9-t03), held wind, theme (join A), trailer T1-T7, credits (C2-t02 first line + C1-t01 lines 3-7)",
+        "build": "manifest.json in the same folder"
+      }
     }
   },
   "respelled_in_request": {
