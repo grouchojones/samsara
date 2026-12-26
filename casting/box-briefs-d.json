@@ -1,0 +1,35 @@
+{
+  "note": "Ophelia Box, narrator, the last design round (recast). Round 3 (box-briefs-c.json) was rejected: 'none of those sounds scottish'. Spec v0.7 section 17: shorter briefs (place, accent, age), stronger brief-following. JC is a control. Briefs approved by the director 2026-12-26. Original voices; no real person is imitated.",
+  "line": "Their jointed limbs traced geometric patterns in the sand. The wind caught their sails. One by one, they picked up their skirts and ran.",
+  "n": 4,
+  "language": "en",
+  "settings": [
+    {
+      "name": "r",
+      "guidance_scale": 4,
+      "instruct_guidance_scale": 3
+    },
+    {
+      "name": "s",
+      "guidance_scale": 6,
+      "instruct_guidance_scale": 3
+    }
+  ],
+  "briefs": [
+    {
+      "name": "JA",
+      "seed": 3201,
+      "instruction": "Scottish woman from Inverness. Scottish Highland accent. Late thirties."
+    },
+    {
+      "name": "JB",
+      "seed": 3202,
+      "instruction": "Scottish woman from the Isle of Skye. Scottish Highland accent. Late thirties."
+    },
+    {
+      "name": "JC",
+      "seed": 3203,
+      "instruction": "Scottish woman. Scottish accent. Late thirties."
+    }
+  ]
+}
