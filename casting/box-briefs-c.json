@@ -1,0 +1,40 @@
+{
+  "note": "Ophelia Box, narrator, design round 3 (recast). Briefs and line word for word from docs/specs/voice-spec-ophelia-box-narrator-v0.7.md, section 15. Original voices; no real person is imitated. Settings: p is Fish's default, q follows the brief more strongly (a starting guess).",
+  "line": "Their jointed limbs traced geometric patterns in the sand. The wind caught their sails. One by one, they picked up their skirts and ran.",
+  "n": 4,
+  "language": "en",
+  "settings": [
+    {
+      "name": "p",
+      "guidance_scale": 2,
+      "instruct_guidance_scale": 0
+    },
+    {
+      "name": "q",
+      "guidance_scale": 4,
+      "instruct_guidance_scale": 1
+    }
+  ],
+  "briefs": [
+    {
+      "name": "HA",
+      "seed": 3101,
+      "instruction": "Scottish woman from Inverness, in the Highlands. Soft, light Highland accent. Late thirties. Quiet, calm, unhurried, close."
+    },
+    {
+      "name": "HB",
+      "seed": 3102,
+      "instruction": "Scottish woman from the Isle of Lewis who grew up speaking Gaelic. Soft, light Hebridean accent, with an easy rise and fall. Late thirties. Quiet, calm, unhurried, close."
+    },
+    {
+      "name": "HC",
+      "seed": 3103,
+      "instruction": "Scottish woman from the Isle of Skye. Soft, light Highland accent, lightly tapped r. Early forties. Low, quiet and calm, softly spoken, a little airy, as if remembering. Close."
+    },
+    {
+      "name": "HD",
+      "seed": 3104,
+      "instruction": "Scottish woman from the north-west Highlands, late thirties, sitting by a window at home and telling a friend about something she remembers. Soft, light Highland accent, lightly tapped r. Low, quiet, thoughtful voice, unhurried, lightly amused. Close."
+    }
+  ]
+}

@@ -4,7 +4,7 @@ Ported from `grouchojones/amphetamine` (`pipeline/`) as the work needs them. The
 
 | Tool | What it does | Changed in the port |
 |---|---|---|
-| `design.py` | Candidate voices from a briefs file, one seeded request each | Creates `takes/` if missing. Saves the manifest after every candidate, with the briefs file's hash. |
+| `design.py` | Candidate voices from a briefs file, one seeded request per brief and setting | Creates `takes/` if missing. Saves the manifest after every request, with the briefs file's hash. A briefs file can set `n`, the two guidance scales and `language`, and run each brief at several settings. Cost is counted per request. |
 | `save_design.py` | Saves the chosen candidate as a private Fish voice | The id goes only to `casting/voices.local.json`. No id or wallet balance in the tracked record. `--role` is required. |
 | `voices.py` | Voice names to ids, at send time | Added `remember()`, which refuses to replace a name. |
 | `generate.py` | Takes of one or more units in one voice | Reads a units file only; the Ghost's script and its options are gone. Added `--respell`. Direction is optional. Token limit raised to 4096: the default cut slow takes off at about 47.5 s. |
@@ -13,6 +13,7 @@ Ported from `grouchojones/amphetamine` (`pipeline/`) as the work needs them. The
 | `rise.py` | Does the line end up or down | Nothing |
 | `join_cut.py` | Keeps spans of a take and crossfades the joins, for trimming a pause | Added `--lead`: silence at the start of listening copies |
 | `level_match.py` | Copies of takes at one loudness, for comparing by ear. Gain only. | New here, not a port |
+| `reel.py` | Blind listening reels from a design run: one a brief, shuffled, one loudness. The key is in the manifest only. | New here, not a port |
 | `slug.py` | The intro slug: theme region, then Box over it, ducked 8 dB, then the theme back up. Gain and fades only. | New here, after Amphetamine's Ep 1 credits mix (done in ffmpeg there). Spec `docs/specs/intro-slug-v0.2.md` (in Ep 1 the title sits in the Prelude without music; slug.py is kept for the theme version) |
 
 ## A voice, from brief to audition
