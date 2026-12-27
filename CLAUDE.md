@@ -11,7 +11,7 @@ Read HANDOVER.md before starting. It is how we work.
 
 ## Ground truth
 - `script/source/`: the novel master, v2.11. Never edited. Local only.
-- `script/episodes/`: the recording scripts, in the Amphetamine format. What is performed. Re-read the current one before each section. Local only.
+- `script/episodes/`: the recording scripts, in the Amphetamine format. What is performed. Re-read the current one before each section. Public.
 - `docs/specs/`: the narrator voice spec, episode map and sound bible. The latest version is the one in the repo.
 - `docs/decisions.md`: the dated decision log. Check it before acting on anything older.
 - `docs/voice-registry.md`: the standing company of voices and where each has played.
@@ -33,7 +33,7 @@ Read HANDOVER.md before starting. It is how we work.
 - Check words and speakers on every take before presenting it.
 - Decisions go in `casting/*-locked.json` with the director's words. Production decisions also get a line in `docs/decisions.md`.
 - Secrets: API key in `.env`, voice ids in `casting/voices.local.json`. Never print or commit either.
-- This repo is public. Never commit the novel text, the recording scripts, audio, voice ids, keys or personal details.
+- This repo is public, and everything goes in it except sounds: scripts, prompts, specs and records are all committed. Never commit audio, `.env`, `casting/voices.local.json`, voice ids, keys or personal details. Write a voice as `<fish-voice:NAME>` or `<elevenlabs-voice:NAME>` (the tools' own files use `<eleven-voice:NAME>`). Search for ids and keys before every commit.
 - Ask before using any Amphetamine voice, including the director's clone.
 - Commit, push and stitch only when asked.
 

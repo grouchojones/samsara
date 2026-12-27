@@ -1,0 +1,65 @@
+{
+  "role": "Kat Zam",
+  "status": "cast",
+  "voice": {
+    "id": "<fish-voice:kat-a>",
+    "title": "kat-a",
+    "state": "trained",
+    "visibility": "private",
+    "created_at": "2026-12-27T10:44:57.892493+00:00"
+  },
+  "design": {
+    "run": "2026-12-27-ch1-kat-design-b",
+    "candidate": "KH-q-2",
+    "seed": 4214,
+    "audio_sha256": "8dee46b5556d60770575f161695eba527a427a033a9284f8186f3b922951e780"
+  },
+  "cast": "2026-12-27",
+  "scene": {
+    "file": "takes/2026-12-27-ch1-quiet-ship-listen-b/quiet ship, Kat laughs - 1.wav",
+    "sha256": "28c7a6327d29bdbff3888e782907422fd4e948a224cc377c2bc5c777001ce4b5",
+    "approved": "cast; laugh 1 chosen for now ('i think 1 although 3 is good. 1 is subtle, 3 is personal. i'm torn')"
+  },
+  "method": "one voice per request; multi-speaker mode gave Psych's last line to Kat's voice in 3 of 3 takes",
+  "recipe": {
+    "model": "drama-3",
+    "speed": 1.0,
+    "directions": {
+      "spiders": "[soft nervous chuckle] + alone for days and hardly used to speaking, hushed, as in a dream, wondering",
+      "what do you mean": "meeting a stranger for the first time, hushed, as in a dream, a little wary, fascinated in spite of herself, the voice almost catches and then steadies"
+    },
+    "range": "script/auditions/ch1-kat-alive.json (local)",
+    "rule": "give each line a thought to play, not a tone to hold; never 'level' or 'plain'; nothing nasal",
+    "position": "in the room, a little left"
+  },
+  "takes": {
+    "spiders": "takes/2026-12-27-ch1-kat-laugh/L2-t02.wav",
+    "what do you mean": "takes/2026-12-27-ch1-kat-first-meeting/C2-t01.wav",
+    "kept for later, a more personal laugh": "takes/2026-12-27-ch1-kat-laugh/L1-t01.wav"
+  },
+  "director": [
+    {
+      "date": "2026-12-27",
+      "heard": "first reel, 9",
+      "words": "9. i am averse to nasal voices. we could even go deeper than this"
+    },
+    {
+      "date": "2026-12-27",
+      "heard": "second round, 32",
+      "words": "one from leftfield. kat 32. it has personality"
+    },
+    {
+      "date": "2026-12-27",
+      "words": "there should alsomst be a break in kat's voice. she is not flat. ... she *will* love. this is her first meetingh with psych"
+    },
+    {
+      "date": "2026-12-27",
+      "words": "a small, nervous laugh before \"spiders?\""
+    },
+    {
+      "date": "2026-12-27",
+      "heard": "takes/2026-12-27-ch1-quiet-ship-listen-b/quiet ship, Kat laughs - 1.wav",
+      "words": "yes. they are not what i expected. a good sign"
+    }
+  ]
+}

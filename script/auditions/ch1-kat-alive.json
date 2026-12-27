@@ -1,0 +1,37 @@
+{
+ "K1": {
+  "text": "Spiders?",
+  "direction": "half asleep, caught off guard, puzzled, did I hear that right, quiet and natural",
+  "tagged": "Spiders?"
+ },
+ "K2": {
+  "text": "What do you mean?",
+  "direction": "waking up now, curious in spite of herself, a trace of warmth, natural, conversational",
+  "tagged": "What do you mean?"
+ },
+ "R1": {
+  "text": "Like me.",
+  "direction": "it slips out before she can stop it, soft, private, natural",
+  "tagged": "Like me."
+ },
+ "R2": {
+  "text": "I have to. It's my job. Let's wargame this.",
+  "direction": "brisk and dry, thinking as she speaks, then keen, her mind already on the plan, natural, conversational",
+  "tagged": "I have to. It's my job. Let's wargame this."
+ },
+ "R3": {
+  "text": "No. Get another executioner. Please.",
+  "direction": "digging her heels in, dry disbelief, then the please costs her something, natural",
+  "tagged": "No. Get another executioner. [pause] Please."
+ },
+ "R4": {
+  "text": "By you? You fucking narcissist. And what's this about combat wetware?",
+  "direction": "incredulous, then icy contempt, every word aimed, then sharp suspicion, not loud",
+  "tagged": "By you? You fucking narcissist. And what's this about combat wetware?"
+ },
+ "R5": {
+  "text": "Psych. Dead. Perimeter.",
+  "direction": "the breath knocked out of her, disbelief, then training takes over and she snaps into command",
+  "tagged": "Psych. Dead. [pause] Perimeter."
+ }
+}

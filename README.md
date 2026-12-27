@@ -16,7 +16,7 @@ Series bible (shared, always current): https://claude.ai/artifact/C2vfDCBAAzhisN
 | `docs/scripts/` | Short texts cleared for publication: trailer v1 | Yes |
 | `docs/founding-kit.md` | The project's founding kit and standing editorial rules | Yes |
 | `docs/reference/` | Amphetamine v5 audio script, the format reference | Yes |
-| `script/` | The novel master and the recording scripts | No, local only |
+| `script/` | The recording scripts, audition lines and prompts. The novel master (`source/`) is local only. | Yes, except `source/` |
 | `direction/` | Briefs, cue lists, `tag-map.md` | Yes |
 | `casting/` | Character files and locked takes. Voice ids in `voices.local.json`, local only. | Partly |
 | `pipeline/` | Python and ffmpeg tools | Yes |

@@ -1,0 +1,66 @@
+{
+  "role": "Psych",
+  "status": "cast",
+  "voice": {
+    "id": "<fish-voice:psych-a>",
+    "state": "trained",
+    "visibility": "private",
+    "clip": "takes/2026-12-27-ch1-psych-15-softer/P15-t01.wav",
+    "clip_sha256": "2dd289cabc867981a9ca5445076a9a0582a15204030b4032d9b0ec04835fd3aa",
+    "created_at": "2026-12-27T10:33:16.634687+00:00"
+  },
+  "design": {
+    "run": "2026-12-27-ch1-psych-design-a",
+    "candidate": "PD-q-1",
+    "then": [
+      "2026-12-27-ch1-psych-15-softer/P15-t01.wav",
+      "2026-12-27-ch1-psych-wispy/W3-t03.wav"
+    ]
+  },
+  "cast": "2026-12-27",
+  "scene": {
+    "file": "takes/2026-12-27-ch1-quiet-ship-listen-b/quiet ship, Kat laughs - 1.wav",
+    "sha256": "28c7a6327d29bdbff3888e782907422fd4e948a224cc377c2bc5c777001ce4b5",
+    "approved": "cast; laugh 1 chosen for now ('i think 1 although 3 is good. 1 is subtle, 3 is personal. i'm torn')"
+  },
+  "method": "one voice per request; multi-speaker mode gave Psych's last line to Kat's voice in 3 of 3 takes",
+  "recipe": {
+    "model": "drama-3",
+    "speed": 1.0,
+    "wrap": "<whisper>...</whisper>",
+    "direction_base": "wispy, faint, barely voiced, just above a whisper, tender, reverent, unhurried, close to one person",
+    "directions": {
+      "P1": "wispy, faint, just above a whisper, tender, reverent, close to one person, musical, a real question, truly wanting to know, lifting at the end",
+      "P2": "wispy, faint, just above a whisper, tender, reverent, close to one person, musical, confiding a delicate secret, a little amused, leaning on 'care'",
+      "P3": "wispy, faint, just above a whisper, tender, reverent, close to one person, musical, a gentle invitation, a smile in it"
+    },
+    "position": "in the room, 3 dB under Kat, a little right"
+  },
+  "takes": {
+    "P1": "takes/2026-12-27-ch1-psych-alive/P1-t01.wav",
+    "P2": "takes/2026-12-27-ch1-psych-alive/P2-t02.wav",
+    "P3": "takes/2026-12-27-ch1-psych-alive/P3-t01.wav"
+  },
+  "director": [
+    {
+      "date": "2026-12-27",
+      "heard": "first reel, 15",
+      "words": "15 is closest - in my head i hear a soft contralto, a deep woman's voice. but *much* softer, exquisite. psych is an etheral presence. almost holy"
+    },
+    {
+      "date": "2026-12-27",
+      "heard": "61",
+      "words": "61 is the best but softer wispy"
+    },
+    {
+      "date": "2026-12-27",
+      "heard": "takes/2026-12-27-ch1-psych-wispy-listen, 79",
+      "words": "79"
+    },
+    {
+      "date": "2026-12-27",
+      "heard": "takes/2026-12-27-ch1-quiet-ship-listen-b/quiet ship, Kat laughs - 1.wav",
+      "words": "yes. they are not what i expected. a good sign"
+    }
+  ]
+}

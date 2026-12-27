@@ -1,0 +1,47 @@
+{
+  "role": "Psych",
+  "status": "director's choice, on trial",
+  "voice": {
+    "id": "<fish-voice:psych-a>",
+    "state": "trained",
+    "visibility": "private",
+    "clip": "takes/2026-12-27-ch1-psych-15-softer/P15-t01.wav",
+    "clip_sha256": "2dd289cabc867981a9ca5445076a9a0582a15204030b4032d9b0ec04835fd3aa",
+    "created_at": "2026-12-27T10:33:16.634687+00:00"
+  },
+  "chosen_take": {
+    "file": "takes/2026-12-27-ch1-psych-wispy/W3-t03.wav",
+    "sha256": "7bc433054681bd50c59e37da6ddaa4892fd17dd82a6ffa726ed46931c6ce09a8"
+  },
+  "recipe": {
+    "model": "drama-3",
+    "direction": "wispy, faint, barely voiced, just above a whisper, tender, reverent, unhurried, close to one person",
+    "speed": 1.0,
+    "wrap": "<whisper>...</whisper>"
+  },
+  "design": {
+    "run": "2026-12-27-ch1-psych-design-a",
+    "candidate": "PD-q-1",
+    "then": [
+      "2026-12-27-ch1-psych-15-softer/P15-t01.wav",
+      "2026-12-27-ch1-psych-wispy/W3-t03.wav"
+    ]
+  },
+  "director": [
+    {
+      "date": "2026-12-27",
+      "heard": "first reel, 15",
+      "words": "15 is closest - in my head i hear a soft contralto, a deep woman's voice. but *much* softer, exquisite. psych is an etheral presence. almost holy"
+    },
+    {
+      "date": "2026-12-27",
+      "heard": "61",
+      "words": "61 is the best but softer wispy"
+    },
+    {
+      "date": "2026-12-27",
+      "heard": "takes/2026-12-27-ch1-psych-wispy-listen, 79",
+      "words": "79"
+    }
+  ]
+}

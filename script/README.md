@@ -1,8 +1,10 @@
 # script/
 
-Local only. Everything in this folder except this file is gitignored.
+Public, except `source/`. Everything in the repo is public now except sounds (Groucho, 2026-12-27).
 
-- `source/`: the novel master (Escape From Samsara v2.11). Never edited.
 - `episodes/`: the recording scripts, one per episode, in the Amphetamine format: `[TAKE]` blocks, `[SFX: ...]` cues, character name headers, italic delivery notes. These are what is performed. Re-read the current one before each section.
+- `auditions/`: the lines and directions sent to the voice services.
+- `cc-*.md`: the prompts Claude Code worked from.
+- `source/`: the novel master (Escape From Samsara v2.11). Never edited. Local only until Groucho says otherwise.
 
-The recording scripts carry the novel's prose almost whole, so they stay out of the public repo with the novel itself until they are ready. They will be published later. The format reference is `docs/reference/amphetamine-v5-audio-script.md`.
+Never put a voice id or a key in this folder. Write a voice as `<fish-voice:NAME>` or `<elevenlabs-voice:NAME>` (the tools' own files use `<eleven-voice:NAME>`); the real ids live in `casting/voices.local.json`, which is gitignored. The format reference is `docs/reference/amphetamine-v5-audio-script.md`.

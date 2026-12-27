@@ -1,0 +1,47 @@
+{
+  "role": "Kat Zam",
+  "status": "director's choice, on trial",
+  "design": {
+    "run": "2026-12-27-ch1-kat-design-b",
+    "candidate": "KH-q-2",
+    "seed": 4214,
+    "audio_sha256": "8dee46b5556d60770575f161695eba527a427a033a9284f8186f3b922951e780"
+  },
+  "voice": {
+    "id": "<fish-voice:kat-a>",
+    "title": "kat-a",
+    "state": "trained",
+    "visibility": "private",
+    "request": [
+      [
+        "type",
+        "tts"
+      ],
+      [
+        "title",
+        "kat-a"
+      ],
+      [
+        "train_mode",
+        "fast"
+      ],
+      [
+        "visibility",
+        "private"
+      ],
+      [
+        "enhance_audio_quality",
+        "false"
+      ],
+      [
+        "texts",
+        "What do you mean? They're alive. Why kill them? Get another executioner. Why do you need all those corridors anyway?"
+      ],
+      [
+        "voice_design_signatures",
+        "see design manifest"
+      ]
+    ],
+    "created_at": "2026-12-27T10:44:57.892493+00:00"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "P1": {"text": "I need you to take care of some spiders.", "direction": "unhurried, calm, slightly formal, quiet, even, plain"},
+  "P2": {"text": "I'll show you.", "direction": "unhurried, calm, slightly formal, quiet, even, plain"},
+  "K1": {"text": "Spiders?", "direction": "half-asleep, a sleepy blink, small and quiet, soft"},
+  "K2": {"text": "What do you mean?", "direction": "quiet, quick, wary, small"}
+}
