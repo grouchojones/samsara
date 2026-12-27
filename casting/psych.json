@@ -34,7 +34,8 @@
       "P2": "wispy, faint, just above a whisper, tender, reverent, close to one person, musical, confiding a delicate secret, a little amused, leaning on 'care'",
       "P3": "wispy, faint, just above a whisper, tender, reverent, close to one person, musical, a gentle invitation, a smile in it"
     },
-    "position": "in the room, 3 dB under Kat, a little right"
+    "position": "in the room, 3 dB under Kat, a little right",
+    "chapter_level": "a real whisper: -29.5 LUFS, 11.5 dB under Kat and Box, the ship hushed under hir; a little right, in the room"
   },
   "takes": {
     "P1": "takes/2026-12-27-ch1-psych-alive/P1-t01.wav",
@@ -61,6 +62,10 @@
       "date": "2026-12-27",
       "heard": "takes/2026-12-27-ch1-quiet-ship-listen-b/quiet ship, Kat laughs - 1.wav",
       "words": "yes. they are not what i expected. a good sign"
+    },
+    {
+      "date": "2026-12-27",
+      "words": "psych needs to be quieter. a real whisper ... one notch quieter"
     }
   ]
 }

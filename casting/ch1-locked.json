@@ -1,0 +1,88 @@
+{
+  "what": "Chapter 1, whole. 'mix' is the chapter without its ending; 'with_theme' is the finished episode",
+  "locked": "2026-12-27",
+  "director": "then lock this. and we will move on next session",
+  "note": "locked on the choice of Kat 3 and the notes given; this final build was checked by measurement and had not yet been heard when they locked it",
+  "mix": "takes/2026-12-27-ch1-whole-b/Chapter One - Kat Zam.wav",
+  "sha256": "7ba2cbef650a90063e02c7e345fb9e9f01e74911844db2f81225c28594745374",
+  "mp3": {
+    "file": "takes/2026-12-27-ch1-whole-b/Chapter One - Kat Zam.mp3",
+    "sha256": "41ca117336dd55c0b09e3798ced9ac8a818e07910dc4f013c48599011e67441c"
+  },
+  "section_b": {
+    "mix": "takes/2026-12-27-ch1-section-b-mix-k/Section B - Psych.wav",
+    "sha256": "a13570dcd09f43ae5253fa3d618701bb864eb356b6919536ff00bdaac6179b37",
+    "build": "takes/2026-12-27-ch1-section-b-mix-k/build.py",
+    "takes": {
+      "B5": "t02; first two sentences B5H-t01; Pursang sentence B5N-t04; captain sentence B5M-t04; deserter B5Q-t03",
+      "B6": "t03; sentence 1 B6H-t03, 8 B6R-t03",
+      "B7": "t02"
+    }
+  },
+  "section_a": "casting/ch1-section-a-locked.json",
+  "join": "the ship crossfades over 3 s at 3:19.9",
+  "length": "6:45.6",
+  "lufs": -19.85,
+  "true_peak_dbtp": -3.33,
+  "cast": {
+    "P1": {
+      "at": "0:24.7",
+      "voice": -29.4,
+      "ship": -43.7
+    },
+    "K1": {
+      "at": "0:50.2",
+      "voice": -17.8,
+      "ship": -31.9
+    },
+    "K3": {
+      "at": "0:53.0",
+      "voice": -17.8,
+      "ship": -32.0
+    },
+    "P2": {
+      "at": "2:54.9",
+      "voice": -29.4,
+      "ship": -46.5
+    },
+    "K2": {
+      "at": "3:01.6",
+      "voice": -18.0,
+      "ship": -35.0
+    },
+    "P3": {
+      "at": "3:06.4",
+      "voice": -29.3,
+      "ship": -45.7
+    }
+  },
+  "times": {
+    "P1": "3:43.6",
+    "K1": "4:09.1",
+    "K3": "4:11.9",
+    "P2": "6:13.8",
+    "K2": "6:20.5",
+    "P3": "6:25.3",
+    "rooms": "4:42.7",
+    "abyss": "5:57.1",
+    "ends": "6:26.5"
+  },
+  "units": "script/auditions/ch1-section-b.json",
+  "with_theme": {
+    "locked": "2026-12-27",
+    "director": "oh, that is so good - i love it. and the respect to the theme at the end is perfect.",
+    "mix": "takes/2026-12-27-ch1-whole-c/Chapter One - Kat Zam.wav",
+    "sha256": "d57e7c34f10850ff8fbc34cf2bc1780be58246d2c00e69fa71cb12c5884da922",
+    "build": "takes/2026-12-27-ch1-whole-c/build.py",
+    "length": "8:37.9",
+    "ending": "the theme alone, no spoken credits; it enters at 6:39.9 on the ship's last G"
+  },
+  "publish": {
+    "mp3": "takes/2026-12-27-ch1-publish/escape-from-samsara-chapter-one.mp3",
+    "sha256": "c6920475beb5bf7e6df7f7ddc133ad7fa9b6e6ed09fc9ff2344c1f7394d69336",
+    "transistor_episode": 3865118,
+    "status": "published 2026-12-27, season 1 number 2",
+    "url": "https://share.transistor.fm/s/68febad7",
+    "transcript": "takes/2026-12-27-ch1-publish/escape-from-samsara-chapter-one.srt"
+  }
+}
