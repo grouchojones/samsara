@@ -1,0 +1,27 @@
+{
+ "R1": {
+  "text": "Like me.",
+  "direction": "quiet, plain",
+  "tagged": "Like me."
+ },
+ "R2": {
+  "text": "I have to. It's my job. Let's wargame this.",
+  "direction": "level",
+  "tagged": "I have to. It's my job. Let's wargame this."
+ },
+ "R3": {
+  "text": "No. Get another executioner. Please.",
+  "direction": "stubborn, quiet",
+  "tagged": "No. Get another executioner. [pause] Please."
+ },
+ "R4": {
+  "text": "By you? You fucking narcissist. And what's this about combat wetware?",
+  "direction": "cold, exact",
+  "tagged": "By you? You fucking narcissist. And what's this about combat wetware?"
+ },
+ "R5": {
+  "text": "Psych. Dead. Perimeter.",
+  "direction": "shocked, quiet",
+  "tagged": "Psych. Dead. [pause] Perimeter."
+ }
+}

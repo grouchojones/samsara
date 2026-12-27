@@ -1,0 +1,37 @@
+{
+  "NA": {
+    "text": "Her name was Ke2, Ke2 Gorgonza d Atwusk’niges,",
+    "direction": "softer still, hushed and dreamy, a quiet voice close to the ear, as if remembering, close and private, airy, a mythic storyteller with a sparkling mind, spellbinding, playful and knowing, alive to every image, the pace always changing, deep feeling held just under the surface, intimate, never loud, clear diction, every s clean",
+    "tagged": "<soft>[a quiet ceremony, unhurried, not announced] Her name was Ke2, Ke2 Gorgonza d Atwusk’niges,</soft>"
+  },
+  "NB": {
+    "text": "a citizen of the vertical forest of Fluxor, beneath the holy mountain Lhotse.",
+    "direction": "softer still, hushed and dreamy, a quiet voice close to the ear, as if remembering, close and private, airy, a mythic storyteller with a sparkling mind, spellbinding, playful and knowing, alive to every image, the pace always changing, deep feeling held just under the surface, intimate, never loud, clear diction, every s clean",
+    "tagged": "<soft>[a quiet ceremony, unhurried, not announced] a citizen of the vertical forest of Fluxor, beneath the holy mountain Lhotse.</soft>"
+  },
+  "NB2": {
+    "text": "a citizen of the vertical forest of Fluxor, beneath the holy mountain Lhotse.",
+    "direction": "softer still, hushed and dreamy, a quiet voice close to the ear, as if remembering, close and private, airy, a mythic storyteller with a sparkling mind, spellbinding, playful and knowing, alive to every image, the pace always changing, deep feeling held just under the surface, intimate, never loud, clear diction, every s clean",
+    "tagged": "<soft>[a quiet ceremony, unhurried, not announced] a citizen of the vertical forest of Fluxor, beneath the holy mountain Lhotse.</soft>"
+  },
+  "NC": {
+    "text": "The beach she stood on was called the Skåligo bight,",
+    "direction": "softer still, hushed and dreamy, a quiet voice close to the ear, as if remembering, close and private, airy, a mythic storyteller with a sparkling mind, spellbinding, playful and knowing, alive to every image, the pace always changing, deep feeling held just under the surface, intimate, never loud, clear diction, every s clean",
+    "tagged": "<soft>[told plainly] The beach she stood on was called the Skåligo bight,</soft>"
+  },
+  "ND": {
+    "text": "from the city of Jura to the vast polar wastes called the Freezer.",
+    "direction": "softer still, hushed and dreamy, a quiet voice close to the ear, as if remembering, close and private, airy, a mythic storyteller with a sparkling mind, spellbinding, playful and knowing, alive to every image, the pace always changing, deep feeling held just under the surface, intimate, never loud, clear diction, every s clean",
+    "tagged": "<soft>[told plainly] from the city of Jura to the vast polar wastes called the Freezer.</soft>"
+  },
+  "NE": {
+    "text": "To follow the shore winding south through the Algoma’aa valley — the valley of flowers —",
+    "direction": "softer still, hushed and dreamy, a quiet voice close to the ear, as if remembering, close and private, airy, a mythic storyteller with a sparkling mind, spellbinding, playful and knowing, alive to every image, the pace always changing, deep feeling held just under the surface, intimate, never loud, clear diction, every s clean",
+    "tagged": "<soft>[told plainly] To follow the shore winding south through the Algoma’aa valley — the valley of flowers —</soft>"
+  },
+  "NF": {
+    "text": "was to walk a thousand kilometers home to Atwusk’niges.",
+    "direction": "softer still, hushed and dreamy, a quiet voice close to the ear, as if remembering, close and private, airy, a mythic storyteller with a sparkling mind, spellbinding, playful and knowing, alive to every image, the pace always changing, deep feeling held just under the surface, intimate, never loud, clear diction, every s clean",
+    "tagged": "<soft>[told plainly, a little more weight] was to walk a thousand kilometers [short pause] home to Atwusk’niges.</soft>"
+  }
+}

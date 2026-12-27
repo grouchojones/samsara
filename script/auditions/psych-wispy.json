@@ -1,0 +1,17 @@
+{
+ "W1": {
+  "text": "Are you frightened of spiders? I need you to take care of some spiders. I'll show you.",
+  "direction": "softer still, light, gentle, hushed, tender, reverent, unhurried, close to one person",
+  "tagged": "<soft>Are you frightened of spiders? I need you to take care of some spiders. I'll show you.</soft>"
+ },
+ "W2": {
+  "text": "Are you frightened of spiders? I need you to take care of some spiders. I'll show you.",
+  "direction": "wispy, faint, light as a thread, hushed, the voice almost dissolving, tender, reverent, unhurried, close to one person",
+  "tagged": "<soft>Are you frightened of spiders? I need you to take care of some spiders. I'll show you.</soft>"
+ },
+ "W3": {
+  "text": "Are you frightened of spiders? I need you to take care of some spiders. I'll show you.",
+  "direction": "wispy, faint, barely voiced, just above a whisper, tender, reverent, unhurried, close to one person",
+  "tagged": "<whisper>Are you frightened of spiders? I need you to take care of some spiders. I'll show you.</whisper>"
+ }
+}

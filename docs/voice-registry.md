@@ -7,14 +7,38 @@ The standing company of synthetic voices, shared across the author's projects. O
 | | |
 |---|---|
 | Role | Narrator, Escape From Samsara (and later The Water Bear) |
-| Service | Fish Audio. Development voice: Ashleigh, a library voice. Licence unresolved. |
+| Service | Fish Audio. Box Vic20, made by Tom McCreery (Vic20). Permission held in writing by the director. |
 | Spec | `docs/specs/voice-spec-ophelia-box-narrator-v0.6.2.md` |
 | Position | Close and dry, every line |
-| Voice name | `<fish-voice:box>` (Ashleigh, for development) |
+| Voice name | `<fish-voice:box-vic20>`. `<fish-voice:box>` is the earlier development voice (Ashleigh), kept so old takes can be traced. |
 | References | Two locked reference takes (spec v0.6, section 0). Audio kept off the repo. |
-| Locked takes | Prelude opening; end scene (development only) |
-| Works played | None yet. First: the Prelude (its own episode). |
-| Status | Spec v0.6. Round 1 designed voices rejected. Ashleigh chosen for development after round 2. Nothing is final until her licence is cleared. |
+| Locked takes | The Prelude, complete |
+| Works played | The Prelude, published 2026-12-27 |
+| Status | Cast. Recipe: `casting/box-vic20-locked.json`. The spec predates this voice and needs updating. |
+
+## Psych
+
+| | |
+|---|---|
+| Role | The captain, a Wu (ze / hir), Escape From Samsara |
+| Service | Fish Audio, voice design. Original, made from a written brief; no real person's voice. |
+| Character | Whispered, wispy, tender, reverent; an ethereal presence, almost holy |
+| Position | In the room, 3 dB under Kat |
+| Voice name | `<fish-voice:psych-a>` |
+| Works played | None yet. First: Chapter 1. |
+| Status | Cast 2026-12-27. Recipe: `casting/psych.json`. |
+
+## Kat Zam
+
+| | |
+|---|---|
+| Role | Lead, Escape From Samsara |
+| Service | Fish Audio, voice design. Original, made from a written brief; no real person's voice. |
+| Character | Light Danish accent; quick, private, dry, never flat; in Chapter 1 the voice almost catches |
+| Position | In the room |
+| Voice name | `<fish-voice:kat-a>` |
+| Works played | None yet. First: Chapter 1. |
+| Status | Cast 2026-12-27. Recipe: `casting/kat.json`. |
 
 ## Trailer voice (the author)
 

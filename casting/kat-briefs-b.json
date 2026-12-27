@@ -1,0 +1,39 @@
+{
+  "note": "Kat, second round, on the director's words of 2026-12-27 about reel clip 9: 'i am averse to nasal voices. we could even go deeper than this'. Engineer's briefs. Original voices; no real person is named or imitated.",
+  "line": "What do you mean? They're alive. Why kill them? Get another executioner. Why do you need all those corridors anyway?",
+  "n": 2,
+  "settings": [
+    {
+      "name": "p",
+      "guidance_scale": 2,
+      "instruct_guidance_scale": 0
+    },
+    {
+      "name": "q",
+      "guidance_scale": 4,
+      "instruct_guidance_scale": 1
+    }
+  ],
+  "briefs": [
+    {
+      "name": "KE",
+      "seed": 4204,
+      "instruction": "Scandinavian woman, twenty-three. Light Scandinavian accent. Contralto. Deep, level, quiet. Open chest tone, not nasal."
+    },
+    {
+      "name": "KF",
+      "seed": 4212,
+      "instruction": "Young Scandinavian woman in her twenties with an unusually deep voice. Light Scandinavian accent. Dark, rounded, resonant in the chest, not nasal. Level, plain, quiet."
+    },
+    {
+      "name": "KG",
+      "seed": 4213,
+      "instruction": "A Norwegian woman of twenty-three speaking fluent English. Light Norwegian accent. A deep, dark contralto from the chest, open and rounded, not nasal. Level, plain and reserved. Says what she means and stops. Quiet. Talking to someone she does not know well. Real conversation, not reading, not narrating."
+    },
+    {
+      "name": "KH",
+      "seed": 4214,
+      "instruction": "A Danish woman in her twenties speaking fluent English. Light Danish accent. Deep, smooth, dark voice from the chest, not nasal. Level, sparing, quiet. Talking to one person in a quiet room. Not reading, not narrating."
+    }
+  ]
+}

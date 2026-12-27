@@ -1,0 +1,17 @@
+{
+ "P1": {
+  "text": "Are you frightened of spiders?",
+  "direction": "wispy, faint, just above a whisper, tender, reverent, close to one person, musical, a real question, truly wanting to know, lifting at the end",
+  "tagged": "<whisper>Are you frightened of spiders?</whisper>"
+ },
+ "P2": {
+  "text": "I need you to take care of some spiders.",
+  "direction": "wispy, faint, just above a whisper, tender, reverent, close to one person, musical, confiding a delicate secret, a little amused, leaning on 'care'",
+  "tagged": "<whisper>I need you to take care of some spiders.</whisper>"
+ },
+ "P3": {
+  "text": "I'll show you.",
+  "direction": "wispy, faint, just above a whisper, tender, reverent, close to one person, musical, a gentle invitation, a smile in it",
+  "tagged": "<whisper>I'll show you.</whisper>"
+ }
+}

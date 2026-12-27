@@ -54,7 +54,9 @@
     "folder": "takes/2026-12-27-vic20-prelude-publish-b/",
     "mp3_sha256": "ecf68ddd16b17c387e24825e21b268ba4b10a77089e84af6b4890821a3aeb6c9",
     "wav_sha256": "23eeaf3b5aab6a8a72c7031f937eaddded7b91d60c107c731f00bb864ce97093",
-    "published": false
+    "published": true,
+    "published_on": "2026-12-27",
+    "where": "Transistor, The Spiral Tribe, episode \"Prelude\""
   },
   "replaces": "the Prelude in Ashleigh's voice (casting/box-locked.json, prelude_episode), kept as a record"
 }

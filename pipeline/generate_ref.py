@@ -3,7 +3,7 @@
     python pipeline/generate_ref.py N2G --units <file> --respell direction/respell.json --ref takes/<run>/x.wav --ref-text "..." --label x --takes 3 --speed 1.12
 
 Same units, text checks and settings as generate.py. The clip and its exact transcript go with each request as MessagePack.
-Only clips from a box-eleven run are accepted: Ashleigh's audio must never be used as a source.
+Only clips from a box-eleven run, or from a Fish voice-design run (synthetic, from our own written briefs), are accepted: no real person's audio, and never Ashleigh's.
 """
 import argparse, datetime, hashlib, json, sys
 from concurrent.futures import ThreadPoolExecutor
@@ -22,7 +22,12 @@ def main():
     ap.add_argument("--takes", type=int, default=1); ap.add_argument("--speed", type=float, default=1.0)
     a = ap.parse_args()
     refs = [(ROOT / x).resolve() for x in a.ref]
-    if any("box-eleven" not in x.relative_to(ROOT / "takes").parts[0] for x in refs): sys.exit("refused: the reference must come from a box-eleven run")
+    def allowed(x):
+        run = ROOT / "takes" / x.relative_to(ROOT / "takes").parts[0]; m = run / "manifest.json"
+        if "box-eleven" in run.name: return True
+        d = json.loads(m.read_text(encoding="utf-8")) if m.exists() else {}
+        return d.get("tool") == "pipeline/design.py" or (d.get("tool") == "pipeline/generate_ref.py" and all(allowed(ROOT / r["file"]) for r in d["references"]))   # a take made from an allowed clip
+    if not all(map(allowed, refs)): sys.exit("refused: the reference must come from a box-eleven run or a voice-design run")
     read = lambda p: json.loads((ROOT / p).read_text(encoding="utf-8")); units, table = read(a.units), read(a.respell)
     jobs = [prepare(u, units[u], table) for u in a.unit]; clips = [x.read_bytes() for x in refs]; key = api_key()
     out = ROOT / "takes" / f"{datetime.date.today():%Y-%m-%d}-{a.label}"; out.mkdir(exist_ok=False)

@@ -1,0 +1,34 @@
+{
+  "note": "Psych, second round, French accent: 'maybe we try a pure french accent?' (director, 2026-12-27). Engineer's briefs. Original voices; no real person is named or imitated.",
+  "line": "Are you frightened of spiders? I need you to take care of some spiders. I'll show you.",
+  "n": 2,
+  "settings": [
+    {
+      "name": "p",
+      "guidance_scale": 2,
+      "instruct_guidance_scale": 0
+    },
+    {
+      "name": "q",
+      "guidance_scale": 4,
+      "instruct_guidance_scale": 1
+    }
+  ],
+  "briefs": [
+    {
+      "name": "PI",
+      "seed": 4121,
+      "instruction": "A French woman from France with a true contralto voice, around forty, speaking fluent English with a French accent. Deep, velvety and very soft. She speaks just above a murmur to one person beside her, in no hurry, each word placed with care. Serene, kind, courteous. Real conversation, not reading, not narrating."
+    },
+    {
+      "name": "PJ",
+      "seed": 4122,
+      "instruction": "A deep, very soft contralto. A Parisian woman speaking fluent English, with a natural French accent, in a chapel at night, careful not to disturb the silence. Smooth, tender, reverent, completely calm. Slow. Talking to one person."
+    },
+    {
+      "name": "PK",
+      "seed": 4123,
+      "instruction": "French woman, contralto. French accent. Very low, very soft, smooth. Serene and gentle. Unhurried."
+    }
+  ]
+}

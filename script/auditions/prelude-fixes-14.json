@@ -1,0 +1,37 @@
+{
+ "SA": {
+  "text": "She might be a soldier but she had no interest in war.",
+  "direction": "softer still, hushed and dreamy, a quiet voice close to the ear, as if remembering, close and private, airy, a mythic storyteller with a sparkling mind, spellbinding, playful and knowing, alive to every image, the pace always changing, deep feeling held just under the surface, intimate, never loud, clear diction, every s clean",
+  "tagged": "<soft>[said plainly, an option dismissed, the pitch falling on soldier] She might be a soldier but she had no interest in war.</soft>"
+ },
+ "SB": {
+  "text": "She might be a soldier but she had no interest in war.",
+  "direction": "softer still, hushed and dreamy, a quiet voice close to the ear, as if remembering, close and private, airy, a mythic storyteller with a sparkling mind, spellbinding, playful and knowing, alive to every image, the pace always changing, deep feeling held just under the surface, intimate, never loud, clear diction, every s clean",
+  "tagged": "<soft>[plain, a possibility set aside, voice dropping] She might be a soldier [short pause] but she had no interest in war.</soft>"
+ },
+ "ZA": {
+  "text": "Above the ringworld Zz.",
+  "direction": "soft and close, plainer, out of the tale, a step out of the dream, not a new voice, close and private, airy, alive to every image, the pace always changing, deep feeling held just under the surface, intimate, never loud, clear diction, every s clean",
+  "tagged": "<soft>[plain, a full stop, the pitch falling on the last word] Above the ringworld Zz.</soft>"
+ },
+ "ZB": {
+  "text": "Above the ringworld Zz. A megastructure so vast its builders are mythology, it begins as the oppression of a people.",
+  "direction": "soft and close, plainer, out of the tale, a step out of the dream, not a new voice, close and private, airy, alive to every image, the pace always changing, deep feeling held just under the surface, intimate, never loud, clear diction, every s clean",
+  "tagged": "<soft>[plain, the pitch falling on the last word] Above the ringworld Zz. [pause] [starting fresh] A megastructure so vast its builders are mythology, it begins as the oppression of a people.</soft>"
+ },
+ "WA": {
+  "text": "She might have become a soldier, but she had no interest in war.",
+  "direction": "softer still, hushed and dreamy, a quiet voice close to the ear, as if remembering, close and private, airy, a mythic storyteller with a sparkling mind, spellbinding, playful and knowing, alive to every image, the pace always changing, deep feeling held just under the surface, intimate, never loud, clear diction, every s clean",
+  "tagged": "<soft>[said plainly, an option dismissed, the pitch falling on soldier] She might have become a soldier, but she had no interest in war.</soft>"
+ },
+ "WB": {
+  "text": "She could have become a soldier, but she had no interest in war.",
+  "direction": "softer still, hushed and dreamy, a quiet voice close to the ear, as if remembering, close and private, airy, a mythic storyteller with a sparkling mind, spellbinding, playful and knowing, alive to every image, the pace always changing, deep feeling held just under the surface, intimate, never loud, clear diction, every s clean",
+  "tagged": "<soft>[said plainly, an option dismissed, the pitch falling on soldier] She could have become a soldier, but she had no interest in war.</soft>"
+ },
+ "WC": {
+  "text": "She could have been a soldier, but she had no interest in war.",
+  "direction": "softer still, hushed and dreamy, a quiet voice close to the ear, as if remembering, close and private, airy, a mythic storyteller with a sparkling mind, spellbinding, playful and knowing, alive to every image, the pace always changing, deep feeling held just under the surface, intimate, never loud, clear diction, every s clean",
+  "tagged": "<soft>[said plainly, an option dismissed, the pitch falling on soldier] She could have been a soldier, but she had no interest in war.</soft>"
+ }
+}

@@ -1,0 +1,39 @@
+{
+  "note": "Psych, second round, on the director's words of 2026-12-27: 'a soft contralto, a deep woman's voice. but *much* softer, exquisite ... almost holy'. Engineer's briefs. Original voices; no real person is named or imitated.",
+  "line": "Are you frightened of spiders? I need you to take care of some spiders. I'll show you.",
+  "n": 2,
+  "settings": [
+    {
+      "name": "p",
+      "guidance_scale": 2,
+      "instruct_guidance_scale": 0
+    },
+    {
+      "name": "q",
+      "guidance_scale": 4,
+      "instruct_guidance_scale": 1
+    }
+  ],
+  "briefs": [
+    {
+      "name": "PE",
+      "seed": 4111,
+      "instruction": "A woman with a true contralto voice, around forty, neutral Canadian accent. Deep, velvety and very soft. She speaks just above a murmur to one person beside her, in no hurry, each word placed with care. Serene, kind, courteous. Real conversation, not reading, not narrating."
+    },
+    {
+      "name": "PF",
+      "seed": 4112,
+      "instruction": "A French Canadian woman with a true contralto voice, around forty, speaking fluent English with a very light accent. Deep, velvety and very soft. She speaks just above a murmur to one person beside her, in no hurry. Serene, kind, courteous. Real conversation, not reading, not narrating."
+    },
+    {
+      "name": "PG",
+      "seed": 4113,
+      "instruction": "A deep, very soft contralto. A woman speaking quietly in a chapel at night, careful not to disturb the silence. Smooth, tender, reverent, completely calm. Slow, with space around the words. Neutral accent. Talking to one person."
+    },
+    {
+      "name": "PH",
+      "seed": 4114,
+      "instruction": "Woman, contralto. Very low, very soft, smooth. Serene and gentle. Unhurried."
+    }
+  ]
+}

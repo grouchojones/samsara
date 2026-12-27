@@ -9,7 +9,7 @@ Ported from `grouchojones/amphetamine` (`pipeline/`) as the work needs them. The
 | `voices.py` | Voice names to ids, at send time | Added `remember()`, which refuses to replace a name. Handles ElevenLabs voices too; each service refuses the other's. |
 | `generate_eleven.py` | Takes in an ElevenLabs voice (`eleven_v4` or `eleven_multilingual_v2`), from the same units files. Respellings in `direction/respell-eleven.json`. | New here, not a port |
 | `fast_gauss.py` | The wide smoothing filter used by the Prelude wind, done by FFT: same numbers, about 45 times faster. Checks itself against scipy each time. | New here, not a port |
-| `generate_ref.py` | Fish takes in a voice given as reference clips in the request; no voice model is made. Accepts clips from `box-eleven` runs only. Needs `msgpack`. | New here, not a port |
+| `generate_ref.py` | Fish takes in a voice given as reference clips in the request; no voice model is made. Accepts clips from `box-eleven` and voice-design runs only. Needs `msgpack`. | New here, not a port |
 | `pace.py` | Speaking rate with and without rests, pauses the text does not mark, and copies with the rests set to given lengths. Never time-stretches. | New here, not a port |
 | `generate.py` | Takes of one or more units in one voice | Reads a units file only; the Ghost's script and its options are gone. Added `--respell`. Direction is optional. Token limit raised to 4096: the default cut slow takes off at about 47.5 s. |
 | `transcribe.py` | Word check with Fish ASR | Nothing |

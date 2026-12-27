@@ -1,0 +1,39 @@
+{
+  "note": "Psych, Chapter 1. Brief: script/cc-ch1-voices-v4.md (local). Original voices; no real person is named or imitated.",
+  "line": "Are you frightened of spiders? I need you to take care of some spiders. I'll show you.",
+  "n": 2,
+  "settings": [
+    {
+      "name": "p",
+      "guidance_scale": 2,
+      "instruct_guidance_scale": 0
+    },
+    {
+      "name": "q",
+      "guidance_scale": 4,
+      "instruct_guidance_scale": 1
+    }
+  ],
+  "briefs": [
+    {
+      "name": "PA",
+      "seed": 4101,
+      "instruction": "A French Canadian from Quebec speaking fluent English. An androgynous adult voice that could belong to a man or a woman. Light French Canadian accent. Middle pitch, smooth. Unhurried, courteous, exact. Talking quietly to one person in a small room. Real conversation, not reading, not narrating."
+    },
+    {
+      "name": "PB",
+      "seed": 4102,
+      "instruction": "A French Canadian man from Quebec, around forty, speaking fluent English. Light French Canadian accent. A light, high, gentle voice, easily taken for a woman. Smooth and clear. Calm, polite, slightly formal, in no hurry. Talking quietly to one person."
+    },
+    {
+      "name": "PC",
+      "seed": 4103,
+      "instruction": "A French Canadian woman from Quebec, around forty, speaking fluent English. Light French Canadian accent. A low, even, clear voice, easily taken for a man. No huskiness. Calm, polite, slightly formal, in no hurry. Talking quietly to one person."
+    },
+    {
+      "name": "PD",
+      "seed": 4104,
+      "instruction": "An English-speaking Canadian. An androgynous adult voice that could belong to a man or a woman. Neutral Canadian accent. Middle pitch, smooth. Calm, polite, slightly formal, in no hurry. Talking quietly to one person."
+    }
+  ]
+}
