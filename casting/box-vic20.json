@@ -1,0 +1,67 @@
+{
+  "role": "Ophelia Box",
+  "status": "Ophelia Box. New Box lines use the voice name box-vic20; `box` stays as the earlier voice so old takes can be traced",
+  "voice": {
+    "id": "<fish-voice:box-vic20>",
+    "service": "Fish Audio",
+    "title": "Box Vic20",
+    "maker": "Tom McCreery (Vic20)"
+  },
+  "permission": "held in writing by the director (2026-12-27)",
+  "director": [
+    {
+      "date": "2026-12-27",
+      "words": "It is an authentically soft, Highland, fairy-tale voice, much softer than the other two."
+    },
+    {
+      "date": "2026-12-27",
+      "heard": "the opening, light direction, and both name takes",
+      "words": "both names are good. this is worth exploring. i'll report back to tom for permission. let's try the next step."
+    },
+    {
+      "date": "2026-12-27",
+      "heard": "takes/2026-12-27-vic20-prelude-episode-a/prelude-toms-box.wav",
+      "words": "that is a clear winner. soft, densely emotional. i'll get the permission now."
+    },
+    {
+      "date": "2026-12-27",
+      "words": "I have the permissions preserved and everyone is delighted. The prelude prototype is almost good enough to publish imo. I will make the episode public in time for nye. two small changes to follow."
+    },
+    {
+      "date": "2026-12-27",
+      "heard": "takes/2026-12-27-vic20-prelude-episode-a, after long listening",
+      "words": "the opening sentences can be slightly faster. the creaminess is lovely but could be better led into. and Gor-gon-za. the stresss is on the gon"
+    },
+    {
+      "date": "2026-12-27",
+      "heard": "takes/2026-12-27-vic20-notes1-listen",
+      "words": "a wins. try2 for gorgonza"
+    },
+    {
+      "date": "2026-12-27",
+      "heard": "takes/2026-12-27-vic20-prelude-episode-b/prelude-toms-box.wav",
+      "words": "lock with gratitude this is beautiful"
+    },
+    {
+      "date": "2026-12-27",
+      "heard": "takes/2026-12-27-vic20-prelude-episode-b/prelude-toms-box.wav",
+      "words": "the line \"she had no idea how much it would cost her to go there\" is a bit full and loud. could we mnake that one line quieter?"
+    },
+    {
+      "date": "2026-12-27",
+      "heard": "takes/2026-12-27-vic20-prelude-episode-c/prelude-toms-box.wav",
+      "words": "perfect , locked now"
+    }
+  ],
+  "respell": "direction/respell.json",
+  "direction": "light direction, set B: script/auditions/prelude-vic20-opening.json (local); speed 1.0",
+  "prelude": {
+    "run": "takes/2026-12-27-vic20-prelude-episode-c",
+    "publish_copy": "takes/2026-12-27-vic20-prelude-publish-b",
+    "status": "locked 2026-12-27 (casting/box-vic20-locked.json)",
+    "opening": "rests between the first four sentences a quarter shorter (1.08, 0.65, 0.92 s); same performance",
+    "gorgonza": "sent to Fish as plain 'Gorgonza', stress on the second syllable",
+    "quieter_line": "'She had no idea...' 3.5 dB down, voice only"
+  },
+  "source": "one speaker, recorded by Tom McCreery reading a fairy tale (The Fox and the Crow), worked on by Tom, voice made in Fish Audio"
+}

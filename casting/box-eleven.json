@@ -1,0 +1,72 @@
+{
+  "role": "Ophelia Box",
+  "status": "not cast: Box Vic20 was chosen on 2026-12-27 (casting/box-vic20.json). Not cleared for release",
+  "voice": {
+    "id": "<eleven-voice:box-eleven>",
+    "service": "ElevenLabs",
+    "origin": "designed in ElevenLabs by the director"
+  },
+  "director": [
+    {
+      "date": "2026-12-26",
+      "words": "I have designed a new Box in ElevenLabs. Her timbre is excellent: like Ashleigh, but purer and more Highland. The pacing of my demo was off."
+    },
+    {
+      "date": "2026-12-27",
+      "heard": "takes/2026-12-26-box-eleven-opening-listen-b, 4.wav (v4 plain, take 1) and the v4 names",
+      "words": "4 is marginally best. it is brighter than the original but i am sure we can tune that out. the v4 names are good"
+    },
+    {
+      "date": "2026-12-27",
+      "words": "when i say 'brighter' - i meant more 'matter of fact'. they had lost an degree of mythic quality. 2-softer full is good. for example, 'grinned' is emphatic - it says grinning but it should be soft, mythic, fey and it seems somehow faster. 'it was a wild place. they were wild machines' sounds like an inventory instead of wondrous"
+    },
+    {
+      "date": "2026-12-27",
+      "words": "the acid test will be the whispered, awed \"it will not stay that way\""
+    },
+    {
+      "date": "2026-12-27",
+      "heard": "takes/2026-12-27-box-eleven-mythic-listen",
+      "words": "1 is certainly mythic, but the effect varies - it sounds unnatural. maybe a halfway is needed? the acid test is awed - good. again, those takes are overdone"
+    },
+    {
+      "date": "2026-12-27",
+      "words": "we do not need hi-res takes. the cost would be excessive"
+    },
+    {
+      "date": "2026-12-27",
+      "heard": "takes/2026-12-27-box-eleven-halfway-split",
+      "words": "opening - NEW BOX.wav is still uneven. she launches into \"it was a brisk day\" as though announcing a hike. this must be limitations with elevenlabs. ahhleigh is much better - no comparison. the original faster taes were also much better, more even. the slower ones are unusable"
+    },
+    {
+      "date": "2026-12-27",
+      "words": "i agree. there is no emotion in these new takes."
+    },
+    {
+      "date": "2026-12-27",
+      "heard": "takes/2026-12-27-box-fishref-listen",
+      "words": "excellent. now the emotion is there. i like both soft versions. although again a halfway might be ideal."
+    },
+    {
+      "date": "2026-12-27",
+      "words": "i changed my mind. [opening - NEW BOX in Fish, from plain clip] is best. it is bright - brighter than i want - but even. all the others seem uneven to me, uncanny. it's a shame - ashleigh is so much better. more natural variation. a better accent."
+    },
+    {
+      "date": "2026-12-27",
+      "heard": "takes/2026-12-27-box-fishref-effects, over the approved wind and sea",
+      "words": "actually that is much better. i will think on it."
+    },
+    {
+      "date": "2026-12-27",
+      "heard": "takes/2026-12-27-new-box-prelude-episode-a/prelude-new-box.wav",
+      "words": "ah, the new box full prelude heard cold is very good indeed. the pronounciation is perfect. i may use it. i have one more voice to audition. tom made it for me using his tools."
+    }
+  ],
+  "respell": "direction/respell-eleven.json",
+  "model": "eleven_v4",
+  "direction": "the approved recipe, sent to Fish (pipeline/generate_ref.py)",
+  "tone": "full softening EQ, takes/2026-12-27-box-eleven-tone/4-softer-full.wav",
+  "output": "mp3_44100_192; no hi-res takes",
+  "reference_clip": "takes/2026-12-27-box-eleven-refs/plain.wav",
+  "names": "all approved by ear in the full Prelude, 2026-12-27"
+}

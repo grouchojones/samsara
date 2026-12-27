@@ -1,0 +1,50 @@
+"""Fish takes in a voice given as a reference clip in the request (zero-shot). No voice model is made and none is stored.
+
+    python pipeline/generate_ref.py N2G --units <file> --respell direction/respell.json --ref takes/<run>/x.wav --ref-text "..." --label x --takes 3 --speed 1.12
+
+Same units, text checks and settings as generate.py. The clip and its exact transcript go with each request as MessagePack.
+Only clips from a box-eleven run are accepted: Ashleigh's audio must never be used as a source.
+"""
+import argparse, datetime, hashlib, json, sys
+from concurrent.futures import ThreadPoolExecutor
+from pathlib import Path
+import msgpack, requests
+from generate import API, MODEL, ROOT, USD_PER_MB, api_key, prepare
+from voices import redact
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("unit", nargs="+")
+    for k in ("units", "respell"): ap.add_argument("--" + k, type=Path, required=True)
+    ap.add_argument("--ref", type=Path, nargs="+", required=True, help="one clip, or several of the same words")
+    ap.add_argument("--ref-text", required=True); ap.add_argument("--label", required=True)
+    ap.add_argument("--takes", type=int, default=1); ap.add_argument("--speed", type=float, default=1.0)
+    a = ap.parse_args()
+    refs = [(ROOT / x).resolve() for x in a.ref]
+    if any("box-eleven" not in x.relative_to(ROOT / "takes").parts[0] for x in refs): sys.exit("refused: the reference must come from a box-eleven run")
+    read = lambda p: json.loads((ROOT / p).read_text(encoding="utf-8")); units, table = read(a.units), read(a.respell)
+    jobs = [prepare(u, units[u], table) for u in a.unit]; clips = [x.read_bytes() for x in refs]; key = api_key()
+    out = ROOT / "takes" / f"{datetime.date.today():%Y-%m-%d}-{a.label}"; out.mkdir(exist_ok=False)
+    man = {"run": out.name, "tool": "pipeline/generate_ref.py", "endpoint": f"POST {API}/v1/tts", "units": a.units.as_posix(),
+           "references": [{"file": x.relative_to(ROOT).as_posix(), "sha256": hashlib.sha256(c).hexdigest(), "text": a.ref_text} for x, c in zip(refs, clips)], "takes": []}
+
+    def one(job):
+        j, n = job; body = {"text": j["sent"], "temperature": 0.7, "top_p": 0.7, "repetition_penalty": 1.2, "max_new_tokens": 4096,
+            "chunk_length": 300, "normalize": True, "latency": "normal", "format": "wav", "sample_rate": 44100,
+            "prosody": {"speed": a.speed, "volume": 0, "normalize_loudness": False}}
+        t = {"take": n, **{k: v for k, v in j.items() if k != "sent"}, "model": MODEL, "request_body": body}
+        r = requests.post(f"{API}/v1/tts", data=msgpack.packb({**body, "references": [{"audio": c, "text": a.ref_text} for c in clips]}), timeout=300,
+                          headers={"Authorization": f"Bearer {key}", "Content-Type": "application/msgpack", "model": MODEL, "User-Agent": "python-client"})
+        if not r.ok: return {**t, "error": [r.status_code, redact(r.text)[:400]]}
+        p = out / f"{j['unit']}-t{n:02d}.wav"; p.write_bytes(r.content); b = len(j["sent"].encode())
+        return {**t, "file": p.name, "sha256": hashlib.sha256(r.content).hexdigest(), "input_bytes": b, "cost_usd_estimated": round(b * USD_PER_MB / 1e6, 5)}
+
+    with ThreadPoolExecutor(2) as pool:
+        for t in pool.map(one, [(j, n) for j in jobs for n in range(1, a.takes + 1)]):
+            man["takes"].append(t); print(out.name, t.get("file") or t["error"], t.get("cost_usd_estimated"))
+            (out / "manifest.json").write_text(json.dumps(man, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    if any("error" in t for t in man["takes"]): sys.exit(1)
+
+
+if __name__ == "__main__": main()
