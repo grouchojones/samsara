@@ -1,0 +1,60 @@
+{
+  "role": "Ophelia Box",
+  "voice": {
+    "id": "<fish-voice:box-vic20>",
+    "service": "Fish Audio",
+    "title": "Box Vic20",
+    "maker": "Tom McCreery (Vic20)"
+  },
+  "locked": "2026-12-27",
+  "director": "perfect , locked now",
+  "recipe": {
+    "model": "drama-3",
+    "speed": 1.0,
+    "direction": "light direction, set B: script/auditions/prelude-vic20-opening.json (local); speed 1.0",
+    "respell": "direction/respell.json"
+  },
+  "prelude_episode": {
+    "mix": "takes/2026-12-27-vic20-prelude-episode-c/prelude-toms-box.wav",
+    "sha256": "d085c540c5f148ea9a75e1515d8976bb756e1fdac133b8c87d8359cac106b465",
+    "takes": {
+      "OPEN": "takes/2026-12-27-box-vic20-b/B-t01.wav",
+      "TI": "takes/2026-12-27-vic20-prelude-story/TI-t01.wav",
+      "S2P1": "takes/2026-12-27-vic20-name-splice/S2P1-gorgonza.wav",
+      "S2P3": "takes/2026-12-27-vic20-prelude-story/S2P3-t01.wav",
+      "S2P4": "takes/2026-12-27-vic20-prelude-story/S2P4-t03.wav",
+      "P7": "takes/2026-12-27-vic20-soldier-e/P7-t04.wav",
+      "P8": "takes/2026-12-27-vic20-prelude-story/P8-t03.wav",
+      "P9": "takes/2026-12-27-vic20-prelude-story/P9-t05.wav",
+      "T1": "takes/2026-12-27-vic20-prelude-enda/T1-t03.wav",
+      "T2": "takes/2026-12-27-vic20-prelude-enda/T2-t04.wav",
+      "T3": "takes/2026-12-27-vic20-prelude-enda/T3-t03.wav",
+      "T4": "takes/2026-12-27-vic20-prelude-endb/T4-t03.wav",
+      "T5": "takes/2026-12-27-vic20-prelude-enda/T5-t04.wav",
+      "T6": "takes/2026-12-27-vic20-prelude-endb/T6-t02.wav",
+      "T7": "takes/2026-12-27-vic20-prelude-enda/T7-t02.wav",
+      "C": "takes/2026-12-27-vic20-prelude-endb/C-t03.wav"
+    },
+    "opening": "rests between the first four sentences a quarter shorter (1.08, 0.65, 0.92 s); same performance",
+    "gorgonza": "sent to Fish as plain 'Gorgonza', stress on the second syllable",
+    "length_s": 366.93,
+    "lufs": -20.16,
+    "true_peak_dbtp": -3.57,
+    "build": [
+      "takes/2026-12-27-vic20-prelude-episode-b/build/prelude_vic20_b.py",
+      "takes/2026-12-27-vic20-prelude-episode-c/build/quieter_line.py"
+    ],
+    "quieter_line": "'She had no idea...' 3.5 dB down, voice only",
+    "earlier_lock": {
+      "mix": "takes/2026-12-27-vic20-prelude-episode-b/prelude-toms-box.wav",
+      "words": "lock with gratitude this is beautiful"
+    }
+  },
+  "publish_copy": {
+    "folder": "takes/2026-12-27-vic20-prelude-publish-b/",
+    "mp3_sha256": "ecf68ddd16b17c387e24825e21b268ba4b10a77089e84af6b4890821a3aeb6c9",
+    "wav_sha256": "23eeaf3b5aab6a8a72c7031f937eaddded7b91d60c107c731f00bb864ce97093",
+    "published": false
+  },
+  "replaces": "the Prelude in Ashleigh's voice (casting/box-locked.json, prelude_episode), kept as a record"
+}

@@ -6,7 +6,11 @@ Ported from `grouchojones/amphetamine` (`pipeline/`) as the work needs them. The
 |---|---|---|
 | `design.py` | Candidate voices from a briefs file, one seeded request per brief and setting | Creates `takes/` if missing. Saves the manifest after every request, with the briefs file's hash. A briefs file can set `n`, the two guidance scales and `language`, and run each brief at several settings. Cost is counted per request. |
 | `save_design.py` | Saves the chosen candidate as a private Fish voice | The id goes only to `casting/voices.local.json`. No id or wallet balance in the tracked record. `--role` is required. |
-| `voices.py` | Voice names to ids, at send time | Added `remember()`, which refuses to replace a name. |
+| `voices.py` | Voice names to ids, at send time | Added `remember()`, which refuses to replace a name. Handles ElevenLabs voices too; each service refuses the other's. |
+| `generate_eleven.py` | Takes in an ElevenLabs voice (`eleven_v4` or `eleven_multilingual_v2`), from the same units files. Respellings in `direction/respell-eleven.json`. | New here, not a port |
+| `fast_gauss.py` | The wide smoothing filter used by the Prelude wind, done by FFT: same numbers, about 45 times faster. Checks itself against scipy each time. | New here, not a port |
+| `generate_ref.py` | Fish takes in a voice given as reference clips in the request; no voice model is made. Accepts clips from `box-eleven` runs only. Needs `msgpack`. | New here, not a port |
+| `pace.py` | Speaking rate with and without rests, pauses the text does not mark, and copies with the rests set to given lengths. Never time-stretches. | New here, not a port |
 | `generate.py` | Takes of one or more units in one voice | Reads a units file only; the Ghost's script and its options are gone. Added `--respell`. Direction is optional. Token limit raised to 4096: the default cut slow takes off at about 47.5 s. |
 | `transcribe.py` | Word check with Fish ASR | Nothing |
 | `measure.py` | Level, timing, gaps and pitch | Pitch fixed: it locked on to sub-multiples of the true pitch. Range now 55 to 500 Hz. |

@@ -22,7 +22,7 @@ Series bible (shared, always current): https://claude.ai/artifact/C2vfDCBAAzhisN
 | `pipeline/` | Python and ffmpeg tools | Yes |
 | `takes/<date>-<label>/` | All generated audio, each run with a `manifest.json` | No. Back it up separately. |
 
-Secrets: the Fish Audio key goes in `.env`. Neither it nor voice ids are ever committed.
+Secrets: the API keys go in `.env` as `FISH_API_KEY` and `ELEVENLABS_API_KEY`. Neither the keys nor voice ids are ever committed.
 
 ## Setup
 
