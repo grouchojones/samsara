@@ -1,0 +1,132 @@
+{
+ "what": "Chapter 1, Section A: the ship, the girl, the night, and the credit",
+ "locked": "2026-12-27",
+ "director": "yes i love it deeply",
+ "mix": "takes/2026-12-27-ch1-section-a-mix-o/Section A - the ship, the girl, the night.wav",
+ "sha256": "8b8a0ec52e602c96224dcff0ef51dac89db15c7dfa0e0012e55d312ad6bd056e",
+ "share_mp3": {
+  "file": "takes/2026-12-27-ch1-section-a-share/Escape From Samsara - Chapter One, opening.mp3",
+  "sha256": "e274ce76553702bc9d376995963f821fd42657cce345d18e2a5375e46314ae27"
+ },
+ "build": "takes/2026-12-27-ch1-section-a-mix-o/build.py",
+ "voice": "<fish-voice:box-vic20>",
+ "takes": {
+  "A2": "takes/2026-12-27-ch1-a-A2D/A2D-t02.wav",
+  "A3, A4, credit": "takes/2026-12-27-ch1-a-lift-b/"
+ },
+ "units": "script/auditions/ch1-section-a.json (A2D, A3N, A4N, A5N)",
+ "respell": "direction/respell-ch1.json; credit direction/respell-ch1-title-c.json",
+ "box": "direct, not the Prelude's storyteller; body and levelling in the mix (strong() in the build); 5% quicker; about 1.5 dB louder than the Prelude",
+ "pauses_s": [
+  20.0,
+  2.3,
+  1.8,
+  4.0,
+  4.6,
+  1.9,
+  3.8,
+  1.7,
+  3.4,
+  5.2,
+  2.0,
+  2.7,
+  2.1,
+  3.3,
+  3.4,
+  1.9,
+  2.4,
+  3.2,
+  9.4
+ ],
+ "ship": {
+  "code": [
+   "sound/ship-bed/ship_bed.py",
+   "sound/ship-bed/ship_score.py",
+   "sound/ship-bed/ship_voices.py"
+  ],
+  "figure": "G E C D, home to G",
+  "events": [
+   [
+    "0:05.5",
+    "voices"
+   ],
+   [
+    "0:09.6",
+    "hiss"
+   ],
+   [
+    "0:13.5",
+    "clang"
+   ],
+   [
+    "0:13.5",
+    "thrum"
+   ],
+   [
+    "0:35.1",
+    "hiss"
+   ],
+   [
+    "0:40.9",
+    "clang"
+   ],
+   [
+    "0:56.2",
+    "machine"
+   ],
+   [
+    "0:57.0",
+    "thrum"
+   ],
+   [
+    "1:16.0",
+    "clang"
+   ],
+   [
+    "1:22.3",
+    "hiss"
+   ],
+   [
+    "1:33.2",
+    "voices2"
+   ],
+   [
+    "1:40.0",
+    "thrum"
+   ],
+   [
+    "1:41.2",
+    "voices"
+   ],
+   [
+    "1:49.0",
+    "hiss"
+   ],
+   [
+    "2:02.4",
+    "machine"
+   ],
+   [
+    "2:06.7",
+    "thrum"
+   ],
+   [
+    "2:18.5",
+    "clang low"
+   ],
+   [
+    "2:28.0",
+    "thrum"
+   ],
+   [
+    "2:40.1",
+    "clang low"
+   ]
+  ],
+  "under_box_lu": 11.1
+ },
+ "length_s": 202.9,
+ "lufs": -19.89,
+ "true_peak_dbtp": -5.2,
+ "text_changes": "see docs/decisions.md, 2026-12-27; not yet in ch1-script-v3.md"
+}

@@ -1,0 +1,21 @@
+{
+  "role": "Kat Zam",
+  "status": "not used: tried in Section B, then judged too deep; Kat is kat-a lowered 2.5 semitones (casting/kat.json)",
+  "voice": {
+    "id": "<fish-voice:kat-b>",
+    "state": "trained",
+    "visibility": "private",
+    "clip": "takes/2026-12-27-ch1-kat-lower-a/KH-q-2.wav",
+    "clip_sha256": "53b9ff1c6d8eb1384e2173544f920e8befe6c2782ecb29616f993f6eb48045c3",
+    "created_at": "2026-12-27T14:24:30.999152+00:00"
+  },
+  "chosen_take": {
+    "file": "takes/2026-12-27-ch1-kat-deep-a/KS2-t01.wav",
+    "sha256": "da3c8bfb5d01dd1d66236d5f238da1ed93bb0fa650051b6ef7d6c31fd67b7144"
+  },
+  "recipe": {
+    "model": "drama-3",
+    "direction": "alone for days and hardly used to speaking, hushed, a low voice from the chest, amused in spite of herself",
+    "speed": 1.0
+  }
+}

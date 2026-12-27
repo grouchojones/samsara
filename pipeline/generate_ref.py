@@ -26,6 +26,7 @@ def main():
         run = ROOT / "takes" / x.relative_to(ROOT / "takes").parts[0]; m = run / "manifest.json"
         if "box-eleven" in run.name: return True
         d = json.loads(m.read_text(encoding="utf-8")) if m.exists() else {}
+        if d.get("tool") == "pipeline/lower_clip.py": return allowed(ROOT / d["source"]["file"])   # a deeper copy of an allowed clip
         return d.get("tool") == "pipeline/design.py" or (d.get("tool") == "pipeline/generate_ref.py" and all(allowed(ROOT / r["file"]) for r in d["references"]))   # a take made from an allowed clip
     if not all(map(allowed, refs)): sys.exit("refused: the reference must come from a box-eleven run or a voice-design run")
     read = lambda p: json.loads((ROOT / p).read_text(encoding="utf-8")); units, table = read(a.units), read(a.respell)
