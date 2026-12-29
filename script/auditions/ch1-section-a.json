@@ -73,5 +73,30 @@
   "text": "Escape From Samsara. Book One of The Spiral Tribe. Chapter One - Kat Zam.",
   "direction": "speaking directly to one person across a small table, low and grounded, full voice from the chest, certain, every word meant, dry wit underneath, clear diction, every s clean, unhurried",
   "tagged": "Escape From Samsara. [pause] Book One of The Spiral Tribe. [pause] Chapter One - Kat Zam."
+ },
+ "A2E": {
+  "text": "Kat Zam signed on as a cook on a rusting old hulk called the Seed King, which plied the empty trade routes between Fluxor and Zz. The rust was an illusion. Spacecraft don’t rust unless they’re in an atmosphere. The ship’s weathered appearance came from thermal expansion, micrometeoroid impacts, and the faded butterfly wings painted over its carbon titanium skin.",
+  "direction": "speaking directly to one person across a small table, low and grounded, full voice from the chest, certain, every word meant, dry wit underneath, clear diction, every s clean, unhurried, one thought running on from sentence to sentence, never starting afresh",
+  "tagged": "Kat Zam signed on as a cook on a rusting old hulk called the Seed King, which plied the empty trade routes between Fluxor and Zz. The rust was an illusion. Spacecraft don’t rust unless they’re in an atmosphere. The ship’s weathered appearance came from thermal expansion, micrometeoroid impacts, and the faded butterfly wings painted over its carbon titanium skin."
+ },
+ "A2F": {
+  "text": "Kat Zam signed on as a cook on a rusting old hulk called the Seed King, which plied the empty trade routes between Fluxor and Zz. The rust was an illusion. Spacecraft don’t rust unless they’re in an atmosphere. The ship’s weathered appearance came from thermal expansion, micrometeoroid impacts, and the faded butterfly wings painted over its carbon titanium skin.",
+  "direction": "speaking directly to one person across a small table, low and grounded, full voice from the chest, certain, every word meant, dry wit underneath, clear diction, every s clean, unhurried, one thought running on from sentence to sentence, never starting afresh",
+  "tagged": "Kat Zam signed on as a cook on a rusting old hulk called the Seed King, which plied the empty trade routes between Fluxor and Zz. The rust was an illusion. Spacecraft don’t rust unless they’re in an atmosphere. [same tone, carrying straight on, explaining] The ship’s weathered appearance came from thermal expansion, micrometeoroid impacts, and the faded butterfly wings painted over its carbon titanium skin."
+ },
+ "A3C": {
+  "text": "Kat was twenty-three, with unruly hair floating around her like fire in the weightless conditions. People called her the Wild Kat for her appearance, although the name fit her temperament too. The ship was equally unconventional. In a cosmos shaped by economics, it didn’t appear to belong to anyone but itself. A position aboard was a rite of passage for certain kinds of travelers.",
+  "direction": "speaking directly to one person across a small table, low and grounded, full voice from the chest, certain, every word meant, dry wit underneath, clear diction, every s clean, unhurried, fond of her",
+  "tagged": "Kat was twenty-three, with unruly hair floating around her like fire in the weightless conditions. People called her the Wild Kat for her appearance, although the name fit her temperament too. The ship was equally unconventional. In a cosmos shaped by economics, it didn’t appear to belong to anyone but itself. A position aboard was a rite of passage for certain kinds of travelers."
+ },
+ "A4C": {
+  "text": "Time here was measured in cycles. Days on their destination lasted 0.6 times as long as days on Fluxor, so the days were becoming shorter, like the lengthening shadows of autumn. This made Kat feel nocturnal. She roamed the ship’s corridors in her pajamas, wrapped in a blanket. There was no one to stop her. The crew were like ghosts in the intimate spaces. She rarely saw them. Sometimes, she felt like a ghost herself.",
+  "direction": "speaking directly to one person across a small table, low and grounded, full voice from the chest, certain, every word meant, dry wit underneath, clear diction, every s clean, unhurried, quieter in the room but no weaker in the voice, something is coming",
+  "tagged": "Time here was measured in cycles. Days on their destination lasted 0.6 times as long as days on Fluxor, so the days were becoming shorter, like the lengthening shadows of autumn. This made Kat feel nocturnal. She roamed the ship’s corridors in her pajamas, wrapped in a blanket. There was no one to stop her. [lower, closer] The crew were like ghosts in the intimate spaces. She rarely saw them. Sometimes, she felt like a ghost herself."
+ },
+ "A4H": {
+  "text": "Time here was measured in cycles. Days on their destination lasted 0.6 times as long as days on Fluxor, so the days were becoming shorter, like the lengthening shadows of autumn. This made Kat feel nocturnal. She roamed the ship’s corridors in her pajamas, wrapped in a blanket. There was no one to stop her. The crew were like ghosts in the intimate spaces. She hardly saw them at all. Sometimes, she felt like a ghost herself.",
+  "direction": "speaking directly to one person across a small table, low and grounded, full voice from the chest, certain, every word meant, dry wit underneath, clear diction, every s clean, unhurried, quieter in the room but no weaker in the voice, something is coming",
+  "tagged": "Time here was measured in cycles. Days on their destination lasted 0.6 times as long as days on Fluxor, so the days were becoming shorter, like the lengthening shadows of autumn. This made Kat feel nocturnal. She roamed the ship’s corridors in her pajamas, wrapped in a blanket. There was no one to stop her. [lower, closer] The crew were like ghosts in the intimate spaces. She hardly saw them at all. Sometimes, she felt like a ghost herself."
  }
 }

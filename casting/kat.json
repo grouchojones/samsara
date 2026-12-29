@@ -27,13 +27,14 @@
     "directions": {
       "spiders": "[soft nervous chuckle] + alone for days and hardly used to speaking, hushed, as in a dream, wondering",
       "what do you mean": "meeting a stranger for the first time, hushed, as in a dream, a little wary, fascinated in spite of herself, the voice almost catches and then steadies",
-      "chapter performance": "a young woman alone for days, meeting a stranger, hushed and close, curious in spite of herself, dry, alive to every thought, nothing nasal"
+      "chapter performance": "a young woman alone for days, meeting a stranger, hushed and close, curious in spite of herself, dry, alive to every thought, nothing nasal",
+      "from 2026-12-29": "elegiac, soft and low, lonely, as if remembering this long afterwards, a young woman alone for days, close and quiet, curious in spite of herself, tender underneath, nothing nasal, no emphasis"
     },
     "range": "script/auditions/ch1-kat-alive.json (local)",
     "rule": "give each line a thought to play, not a tone to hold; never 'level' or 'plain'; nothing nasal",
     "position": "in the room, a little left",
     "depth": "every take lowered 2.5 semitones after recording: 1.05 by tape, 1.45 by pitch with formants kept, same length; then 3 dB at 180 Hz and a light peak limit: kat() in takes/2026-12-27-ch1-section-b-mix-k/build.py",
-    "chapter_level": "-18 LUFS, a little left, in the room"
+    "chapter_level": "-20.5 LUFS from 2026-12-29 (was -18), a little left, in the room"
   },
   "director": [
     {
@@ -71,6 +72,11 @@
       "date": "2026-12-27",
       "heard": "takes/2026-12-27-ch1-kat-depth-listen",
       "words": "halfway. good selection. ... 3"
+    },
+    {
+      "date": "2026-12-29",
+      "heard": "Kat 2 - new performance, softer and quieter",
+      "words": "i need kat's voice to be one notch quieter [and / or softer] throughout - this might be a general change to kat's voice. ... is perfect"
     }
   ],
   "takes_before_2026-12-27_evening": {
@@ -78,8 +84,12 @@
     "what do you mean": "takes/2026-12-27-ch1-kat-first-meeting/C2-t01.wav",
     "kept for later, a more personal laugh": "takes/2026-12-27-ch1-kat-laugh/L1-t01.wav"
   },
-  "takes": {
+  "takes_2026-12-27_published": {
     "chuckle, Spiders?, What do you mean?": "takes/2026-12-27-ch1-kat-depth-src/KT-t04.wav (0 to 2.25 s, 2.5 to 3.95 s)",
     "second Spiders?": "takes/2026-12-27-ch1-b-KS9a/KS9-t03.wav"
+  },
+  "takes": {
+    "Spiders? What do you mean, spiders?": "takes/2026-12-29-ch1-b-KE/KE-t03.wav",
+    "Spiders.": "takes/2026-12-29-ch1-b-KW-voiced/KW3-t02.wav"
   }
 }

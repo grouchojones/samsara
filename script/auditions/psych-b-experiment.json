@@ -1,0 +1,27 @@
+{
+ "X1": {
+  "text": "Are you frightened of spiders? I need you... spiders. I'll show you.",
+  "direction": "very soft, tiny and clear, a glass bell heard far off, gentle air around every word, tender, full of quiet wonder, nothing sharp, still voiced, not a whisper",
+  "tagged": "<soft>Are you frightened of spiders? I need you...</soft> [long pause] <soft>spiders.</soft> [quieter, slower, eerie, a secret about to open] <soft>I'll</soft> <emphasis>show</emphasis> <soft>you.</soft>"
+ },
+ "X2": {
+  "text": "Are you frightened of spiders? I need you... spiders. I'll show you.",
+  "direction": "very soft, tiny and clear, a glass bell heard far off, gentle air around every word, tender, full of quiet wonder, nothing sharp, still voiced, not a whisper; unearthly calm at the end",
+  "tagged": "<soft>Are you frightened of spiders? I need you... [long pause] spiders. [almost nothing, slow, eerie, leaning on 'show'] I'll show you.</soft>"
+ },
+ "X3": {
+  "text": "Are you frightened of spiders? I need you to take care of our spiders. I'll show you.",
+  "direction": "very soft, tiny and clear, a glass bell heard far off, gentle air around every word, tender, full of quiet wonder, nothing sharp, still voiced, not a whisper; the last line distant, already drifting away, fading to nothing",
+  "tagged": "<soft>Are you frightened of spiders? I need you to take care of our spiders.</soft> [long pause] [distant, drifting away, slower, fading] <soft>I'll show you.</soft>"
+ },
+ "X4": {
+  "text": "Are you frightened of spiders? I need you to take care of our spiders. I'll show you.",
+  "direction": "very soft, tiny and clear, a glass bell heard far off, gentle air around every word, tender, full of quiet wonder, nothing sharp, still voiced, not a whisper; 'take care of' is light, even and unstressed, passing quickly; the weight of the line falls on 'our spiders'",
+  "tagged": "<soft>Are you frightened of spiders? I need you to take care of</soft> <emphasis>our spiders.</emphasis> <soft>I'll show you.</soft>"
+ },
+ "X5": {
+  "text": "Are you frightened of spiders? I need you to take care of our spiders. I'll show you.",
+  "direction": "very soft, tiny and clear, a glass bell heard far off, gentle air around every word, tender, full of quiet wonder, nothing sharp, still voiced, not a whisper; 'take care of' thrown away, flat and light; leaning tenderly on 'our', then 'spiders', as if naming children",
+  "tagged": "<soft>Are you frightened of spiders? I need you to take care of</soft> <stress>our</stress> <emphasis>spiders.</emphasis> <soft>I'll show you.</soft>"
+ }
+}

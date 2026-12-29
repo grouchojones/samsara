@@ -1,0 +1,21 @@
+{
+ "line": "Are you frightened of spiders? I need you to take care of some spiders. I'll show you.",
+ "n": 4,
+ "briefs": [
+  {
+   "name": "french",
+   "seed": 1200,
+   "instruction": "A small, gentle woman's voice with a light French accent. Light and high in the throat, silvery, delicate, rounded vowels, a tender lilt. Spoken in a soft, clear, voiced tone, not a whisper: warm, kind, unhurried, completely safe to be near. An adult, not a child, with no age you could name. Intimate studio recording, very quiet room."
+  },
+  {
+   "name": "japanese",
+   "seed": 1201,
+   "instruction": "A small, gentle woman's voice with a light Japanese accent. Delicate, clear and still, precise soft consonants, courteous, serene, a quiet inner smile. Spoken in a soft, clear, voiced tone, not a whisper: warm, kind, unhurried, completely safe to be near. An adult, not a child, with no age you could name. Intimate studio recording, very quiet room."
+  },
+  {
+   "name": "between",
+   "seed": 1202,
+   "instruction": "A small, gentle woman's voice with a faint accent that can't be placed, somewhere between French and Japanese. Airy, melodic, otherworldly but tender. Spoken in a soft, clear, voiced tone, not a whisper: warm, kind, unhurried, completely safe to be near. An adult, not a child, with no age you could name. Intimate studio recording, very quiet room."
+  }
+ ]
+}

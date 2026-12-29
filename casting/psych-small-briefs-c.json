@@ -1,0 +1,16 @@
+{
+ "line": "Are you frightened of spiders? I need you to take care of some spiders. I'll show you.",
+ "n": 4,
+ "briefs": [
+  {
+   "name": "open",
+   "seed": 1212,
+   "instruction": "A small, very soft woman's voice, velvety, with a light French accent. Petite, tender, soothing, as if comforting a frightened animal. The sound is open, round and warm, made in the mouth and chest, with an open throat: nothing nasal, nothing pinched. Voiced, not a whisper; kind, unhurried, completely safe to be near. An adult, not a child, with no age you could name. Intimate studio recording, very quiet room."
+  },
+  {
+   "name": "airy",
+   "seed": 1221,
+   "instruction": "A small, very soft woman's voice, velvety, with a light French accent. Petite, tender, soothing, as if comforting a frightened animal. Gentle air around every word, relaxed and low in effort, round open vowels, soft consonants: nothing nasal, nothing sharp. Voiced, not a whisper; kind, unhurried, completely safe to be near. An adult, not a child, with no age you could name. Intimate studio recording, very quiet room."
+  }
+ ]
+}
