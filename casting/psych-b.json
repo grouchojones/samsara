@@ -52,11 +52,16 @@
     {
       "date": "2026-12-29",
       "words": "beautiful. genuinely so. ... take the stress off \"care\" - it gives the game away. instead stress \"our spiders\""
+    },
+    {
+      "date": "2026-12-29",
+      "words": "the captain's parting words are mesmeric. spacious, distant. strange. i would like to experiment with making that her voice ... this wins ... can \"our spiders\" be subtly and equally emphasised? ... i love it"
     }
   ],
   "chapter_takes": {
-    "line_1": "takes/2026-12-28-ch1-psych-bell-09/G2-t03.wav",
-    "line_2": "takes/2026-12-29-ch1-psych-our-stress/X5-t02.wav",
+    "line_1": "takes/2026-12-28-ch1-psych-bell-09/G2-t03.wav, held at the distance",
+    "line_2": "takes/2026-12-29-ch1-psych-our-stress/X5-t02.wav, the word \"our\" eased (takes/2026-12-29-ch1-psych-lines-e), held at the distance",
     "line_3": "takes/2026-12-29-ch1-psych-distant/X3-t04.wav, then made duller and more distant, sinking 7 dB, in the build"
-  }
+  },
+  "distance": "every line is held far off: a duller, more distant copy of the approved performance, level across the line (setting .7, -24 LUFS); the last line of a scene may drift away further. In the Section B build, _far()"
 }

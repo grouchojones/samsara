@@ -1,18 +1,18 @@
 {
   "what": "Chapter 1, whole. 'mix' is the chapter without its ending; 'with_theme' is the finished episode",
   "locked": "2026-12-29",
-  "director": "lock, and push to transistor please",
-  "replaces": "casting/ch1-locked-2026-12-27.json (the first published version)",
-  "mix": "takes/2026-12-29-ch1-whole-i/Chapter One - Kat Zam.wav",
-  "sha256": "a7c6497cb450f57bd22b026f7cb05dd882bb65b32162c1902c33dcf881092d17",
-  "length": "6:54.4",
-  "true_peak_dbtp": -3.66,
+  "director": "lock, replace, ppm. i love it",
+  "replaces": "the version locked and published earlier on 2026-12-29 (takes/2026-12-29-ch1-whole-j; this file at commit d85dbda), and casting/ch1-locked-2026-12-27.json before it",
+  "mix": "takes/2026-12-29-ch1-whole-q/Chapter One - Kat Zam.wav",
+  "sha256": "8453920b7f6e6a3435b56c0707f341ad4fe4005f8f6ecf18bb8263ad056877f6",
+  "length": "6:54.7",
+  "true_peak_dbtp": -3.6,
   "section_a": {
-    "mix": "takes/2026-12-29-ch1-section-a-mix-c/Section A - the ship, the girl, the night.wav",
-    "sha256": "5b3bb259575bb4ecaa5b049c9924c0b5aca6f312e34254184aeeb97696b38f62",
-    "build": "takes/2026-12-29-ch1-section-a-mix-c/build.py",
+    "mix": "takes/2026-12-29-ch1-section-a-mix-d/Section A - the ship, the girl, the night.wav",
+    "sha256": "b155a67b0f5020a08d27429b71256a4874f3a1d60d337151ac606682d31404a1",
+    "build": "takes/2026-12-29-ch1-section-a-mix-d/build.py",
     "takes": {
-      "A2": "takes/2026-12-28-ch1-a-runon-splice/A2S.wav",
+      "A2": "takes/2026-12-29-ch1-a-plied/A2S.wav (the same take, one 18.5 ms break in \"plied\" closed)",
       "A3, A4": "takes/2026-12-29-ch1-a-cuts-c/",
       "credit": "takes/2026-12-27-ch1-a-lift-b/"
     },
@@ -24,74 +24,75 @@
     "units": "script/auditions/ch1-section-a.json (A2D, A3C, A4H, A5N)"
   },
   "section_b": {
-    "mix": "takes/2026-12-29-ch1-section-b-mix-f/Section B - Psych.wav",
-    "sha256": "892570ed0f568eea573104a5900e565da719587d256ec5abd341eb0aa2c03954",
-    "build": "takes/2026-12-29-ch1-section-b-mix-f/build.py",
+    "mix": "takes/2026-12-29-ch1-section-b-mix-j/Section B - Psych.wav",
+    "sha256": "5d29c496042b8f0d178c713c6ef977b68c525ae480130f80ac50c55bfcc5e4f7",
+    "build": "takes/2026-12-29-ch1-section-b-mix-j/build.py",
     "units": "script/auditions/ch1-section-b.json, script/auditions/psych-b-experiment.json",
-    "psych": "takes/2026-12-29-ch1-psych-lines-c/our-stress.wav",
+    "psych": "takes/2026-12-29-ch1-psych-lines-e/our-eased.wav",
     "kat": {
       "Spiders? What do you mean, spiders?": "takes/2026-12-29-ch1-b-KE/KE-t03.wav",
       "Spiders.": "takes/2026-12-29-ch1-b-KW-voiced/KW3-t02.wav"
-    }
+    },
+    "box_felines": "takes/2026-12-29-ch1-b-felines/B5F-t01.wav"
   },
   "cast": {
     "P1": {
       "at": "0:26.9",
-      "voice": -21.2,
-      "ship": -38.4
+      "voice": -24.0,
+      "ship": -37.7
     },
     "K1": {
-      "at": "0:52.7",
+      "at": "0:53.0",
       "voice": -20.5,
       "ship": -31.6
     },
     "K3": {
-      "at": "0:55.8",
+      "at": "0:56.1",
       "voice": -20.5,
-      "ship": -32.5
+      "ship": -32.6
     },
     "P2": {
-      "at": "3:09.9",
-      "voice": -21.2,
-      "ship": -40.5
+      "at": "3:10.4",
+      "voice": -24.0,
+      "ship": -40.8
     },
     "K2": {
-      "at": "3:16.8",
+      "at": "3:17.1",
       "voice": -26.5,
-      "ship": -32.2
+      "ship": -32.7
     },
     "P3": {
-      "at": "3:24.7",
+      "at": "3:25.0",
       "voice": -30.0,
-      "ship": -40.0
+      "ship": -41.4
     }
   },
   "times": {
     "P1": "3:36.4",
-    "K1": "4:02.2",
-    "K3": "4:05.3",
-    "P2": "6:19.4",
-    "K2": "6:26.3",
-    "P3": "6:34.2",
-    "rooms": "4:38.3",
-    "abyss": "5:55.1",
-    "ends": "6:35.3"
+    "K1": "4:02.5",
+    "K3": "4:05.6",
+    "P2": "6:19.9",
+    "K2": "6:26.6",
+    "P3": "6:34.5",
+    "rooms": "4:38.6",
+    "abyss": "5:55.4",
+    "ends": "6:35.7"
   },
   "join": "3:10.5",
   "with_theme": {
-    "mix": "takes/2026-12-29-ch1-whole-j/Chapter One - Kat Zam.wav",
-    "sha256": "de5f40135b37908dca338654627032d44dec3759a4ccf9af5e88e8ec1c3f53ac",
-    "build": "takes/2026-12-29-ch1-whole-j/build.py",
-    "length": "8:46.7",
-    "ending": "the theme alone, no spoken credits; it enters at 6:48.7"
+    "mix": "takes/2026-12-29-ch1-whole-r/Chapter One - Kat Zam.wav",
+    "sha256": "f0e8ad8f1969ac32feee013c514446136306a2838c058df007c2addeaf071367",
+    "build": "takes/2026-12-29-ch1-whole-r/build.py",
+    "length": "8:47.1",
+    "ending": "the theme alone, no spoken credits; it enters at 6:49.1"
   },
   "publish": {
-    "mp3": "takes/2026-12-29-ch1-publish/escape-from-samsara-chapter-one.mp3",
-    "sha256": "b57eef2b75912ed89ced1a1a388e1c3110a91bc57aba513261ba756dbdbe7179",
-    "transcript": "takes/2026-12-29-ch1-publish/escape-from-samsara-chapter-one.srt",
+    "mp3": "takes/2026-12-29-ch1-publish-b/escape-from-samsara-chapter-one.mp3",
+    "sha256": "f57983da73bd619bbda254c21695fd72e367990ae70ca556497eb28d62a530a1",
+    "transcript": "takes/2026-12-29-ch1-publish-b/escape-from-samsara-chapter-one.srt",
     "transistor_episode": 3865118,
     "url": "https://share.transistor.fm/s/68febad7",
-    "status": "live 2026-12-29, replacing the audio of 27 December; the subtitles on Transistor are still the old ones"
+    "status": "live 2026-12-29 (second replacement that day), checked against the MP3; the subtitles on Transistor are still the earlier ones until the director uploads the new file"
   },
-  "text_changes": "docs/decisions.md, 2026-12-28 and 2026-12-29; not yet in ch1-script-v3.md"
+  "text_changes": "in script/episodes/ch1-script-v4.md"
 }
