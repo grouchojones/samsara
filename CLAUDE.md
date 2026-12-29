@@ -7,7 +7,7 @@ Read HANDOVER.md before starting. It is how we work.
 - The user is the director: text, casting, notes, take selection. Their decisions are final.
 - You are the engineer: directions, generation, mixing, records. You can't hear; report measurements, not opinions of the sound.
 - Disagree once, with a reason, then do what they decide. Name your own additions so they can be vetoed.
-- Creative work (editorial, scripts, specs) happens in a separate thread with the producer. This repo receives its outputs. Don't rewrite a spec or a script line here; raise it with the director.
+- Creative work (editorial, scripts, specs) happens in a separate thread with the producer. This repo receives its outputs. Don't rewrite a spec here; raise it with the director. The episode scripts are kept here: after each lock, bring `script/episodes/` into line with what was performed. They will be published at the end of the season. Don't invent a script line; propose it.
 
 ## Ground truth
 - `script/source/`: the novel master, v2.11. Never edited. Local only.
