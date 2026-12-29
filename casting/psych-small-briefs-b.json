@@ -1,0 +1,21 @@
+{
+ "line": "Are you frightened of spiders? I need you to take care of some spiders. I'll show you.",
+ "n": 4,
+ "briefs": [
+  {
+   "name": "ageless",
+   "seed": 1210,
+   "instruction": "A small, soft, ageless woman's voice, neither young nor old, with a trace of a French accent. Slightly worn like old silk, gentle, wise, reverent. Spoken in a soft, clear, voiced tone, not a whisper: warm, kind, unhurried, completely safe to be near. An adult, not a child, with no age you could name. Intimate studio recording, very quiet room."
+  },
+  {
+   "name": "bell",
+   "seed": 1211,
+   "instruction": "A small, pure woman's voice like a tiny glass bell heard far off, with a trace of a Japanese accent. Simple, luminous, calm, full of wonder. Spoken in a soft, clear, voiced tone, not a whisper: warm, kind, unhurried, completely safe to be near. An adult, not a child, with no age you could name. Intimate studio recording, very quiet room."
+  },
+  {
+   "name": "low-small",
+   "seed": 1212,
+   "instruction": "A small, soft woman's voice, a little lower and velvety, with a light French accent. Petite, tender, close, soothing, as if comforting a frightened animal. Spoken in a soft, clear, voiced tone, not a whisper: warm, kind, unhurried, completely safe to be near. An adult, not a child, with no age you could name. Intimate studio recording, very quiet room."
+  }
+ ]
+}

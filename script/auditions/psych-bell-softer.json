@@ -1,0 +1,12 @@
+{
+ "G1": {
+  "text": "Are you frightened of spiders? I need you to take care of some spiders. I'll show you.",
+  "direction": "soft as breath on glass, airy, relaxed, open mouth, warm, a small smile, nothing nasal, still voiced, not a whisper",
+  "tagged": "<soft>Are you frightened of spiders? I need you to take care of some spiders. I'll show you.</soft>"
+ },
+ "G2": {
+  "text": "Are you frightened of spiders? I need you to take care of some spiders. I'll show you.",
+  "direction": "very soft, tiny and clear, a glass bell heard far off, gentle air around every word, tender, full of quiet wonder, nothing sharp, still voiced, not a whisper",
+  "tagged": "<soft>Are you frightened of spiders? I need you to take care of some spiders. I'll show you.</soft>"
+ }
+}

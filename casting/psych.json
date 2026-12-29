@@ -1,6 +1,6 @@
 {
   "role": "Psych",
-  "status": "cast",
+  "status": "retired 2026-12-29; replaced by casting/psych-b.json",
   "voice": {
     "id": "<fish-voice:psych-a>",
     "state": "trained",

@@ -1,0 +1,62 @@
+{
+  "role": "Psych",
+  "status": "cast 2026-12-29; replaces psych-a",
+  "voice": {
+    "id": "<fish-voice:psych-b>",
+    "state": "trained",
+    "visibility": "private",
+    "clip": "takes/2026-12-28-ch1-psych-small-b/bell-3.wav",
+    "clip_sha256": "b8ea4e9368dd757f05cacd878d0ad796b051c245e97e081060f462085605064a",
+    "created_at": "2026-12-28T15:07:02.229421+00:00"
+  },
+  "chosen_take": {
+    "file": "takes/2026-12-28-ch1-psych-bell-09/G2-t03.wav",
+    "sha256": "c4b3619a23355082127fded8596ac43e58c2c1026d262b9e9c629241facebf64"
+  },
+  "recipe": {
+    "model": "drama-3",
+    "direction": "very soft, tiny and clear, a glass bell heard far off, gentle air around every word, tender, full of quiet wonder, nothing sharp, still voiced, not a whisper",
+    "speed": 1.0,
+    "wrap": "<soft>...</soft>"
+  },
+  "design": {
+    "run": "2026-12-28-ch1-psych-small-b",
+    "candidate": "bell-3",
+    "then": [
+      "2026-12-28-ch1-psych-bell-09/G2-t03.wav"
+    ]
+  },
+  "effect": {
+    "what": "a separate layer over the untouched voice: a halo tuned to the ship's G and D that rings on after each line, and a quieter second Psych 45 ms behind, slightly flat, to one side",
+    "level": "about 4 dB under hir voice while ze speaks, the same on every line",
+    "build": "takes/2026-12-28-ch1-psych-09-space/build.py (local)"
+  },
+  "position": "in the room, a little right, 3 to 5 dB under Kat; the ship hushes under hir",
+  "director": [
+    {
+      "date": "2026-12-28",
+      "words": "on multiple listens i find the whisper menacing... i hear psych as a small, gentle female... a small, soft voice. ageless. perhaps french or japanese sounding"
+    },
+    {
+      "date": "2026-12-28",
+      "words": "the bell effect was interesitng, if it was softer"
+    },
+    {
+      "date": "2026-12-28",
+      "words": "this is good but the middle sentence particularly \"I need you to take care of some spiders\" it has a spaciousness"
+    },
+    {
+      "date": "2026-12-28",
+      "words": "the voice is great. perfect."
+    },
+    {
+      "date": "2026-12-29",
+      "words": "beautiful. genuinely so. ... take the stress off \"care\" - it gives the game away. instead stress \"our spiders\""
+    }
+  ],
+  "chapter_takes": {
+    "line_1": "takes/2026-12-28-ch1-psych-bell-09/G2-t03.wav",
+    "line_2": "takes/2026-12-29-ch1-psych-our-stress/X5-t02.wav",
+    "line_3": "takes/2026-12-29-ch1-psych-distant/X3-t04.wav, then made duller and more distant, sinking 7 dB, in the build"
+  }
+}
