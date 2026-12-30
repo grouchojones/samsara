@@ -1,0 +1,17 @@
+{
+ "note": "Waldo Zam, Kat's brother. Engineer's briefs, on the director's words of 2026-12-31: '18, autistic, a poet and a mathematician', 'in no way robotic'. Written like Fish's own description of Hailey, Kat's voice, so that the accent matches. No real person is named or imitated. Round b: 'i hear him with a baritone'.",
+ "line": "If it's a test, we fail by doing nothing. If it's real, we fail worse. I worked it out... but too late. People died before I got brave.",
+ "n": 3,
+ "briefs": [
+  {
+   "name": "bari",
+   "seed": 5201,
+   "instruction": "An American-accented English young man's voice, eighteen years old, from Austin. A soft young baritone, his voice newly settled, resonant in the chest, open, never nasal, with breath in the tone. Quiet, shy, exact with words, full of feeling he keeps to himself. Natural, everyday conversation with one person he trusts. Not reading, not narrating."
+  },
+  {
+   "name": "verse",
+   "seed": 5202,
+   "instruction": "A baritone of eighteen, American, a poet and a mathematician. A young, warm, dark voice, smooth and unforced, no rasp, not nasal, clearly young and not a grown man's authority. He speaks low and close, in short runs, then stops to find the exact word. Tender, highly intelligent, unguarded. Real conversation in a small quiet room."
+  }
+ ]
+}

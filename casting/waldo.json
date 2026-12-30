@@ -1,0 +1,35 @@
+{
+  "role": "Waldo Zam",
+  "status": "chosen 2026-12-31; still to be heard in a scene with Kat",
+  "character": "Kat's brother. Eighteen, autistic, a poet and a mathematician, \"a bit like a young me\", \"in no way robotic\", a baritone (Groucho, 2026-12-31). The episode map says sixteen",
+  "design": {
+    "briefs": "casting/waldo-briefs-b.json",
+    "candidate": "bari-2",
+    "seed": 5201,
+    "file": "takes/2026-12-31-waldo-design-b/bari-2.wav",
+    "audio_sha256": "1de7849e48fc19c132014984b7683bb002e87b9ab0b6b7d2956772eea1b49db6"
+  },
+  "recipe": {
+    "tool": "pipeline/generate_ref.py (or generate_scene.py with a partner), the design clip as the reference",
+    "reference_text": "If it's a test, we fail by doing nothing. If it's real, we fail worse. I worked it out... but too late. People died before I got brave.",
+    "direction": "a young man of eighteen, a poet and a mathematician, exact with words, feeling far more than he shows, quiet, natural everyday American speech, talking to one person he has decided to trust, not performing, not a robot; and a thought to play for every line",
+    "treatment": "none",
+    "never": "flat, monotone or robotic"
+  },
+  "reference_performance": "takes/2026-12-31-waldo-baritone-listen/Waldo 2.wav",
+  "ruled_out": [
+    "Fish library Mason, Cody, Liam: \"none of those is quite right\"",
+    "made from Hailey, lowered: \"they both sound highly processed\""
+  ],
+  "director": [
+    {
+      "date": "2026-12-31",
+      "words": "i hear him with a baritone"
+    },
+    {
+      "date": "2026-12-31",
+      "heard": "takes/2026-12-31-waldo-baritone-listen",
+      "words": "Waldo 2"
+    }
+  ]
+}

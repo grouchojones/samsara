@@ -4,7 +4,7 @@
 
 *Book One of The Spiral Tribe, by Groucho Jones*
 
-The audio edition, as performed. Published 30 December 2026: https://share.transistor.fm/s/68febad7
+The audio edition, as performed. Published 31 December 2026: https://share.transistor.fm/s/68febad7
 
 **Voices:** OPHELIA BOX, the narrator, close and dry. PSYCH, captain of the Seed King. KAT ZAM, a cook.
 

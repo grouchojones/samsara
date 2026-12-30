@@ -125,6 +125,16 @@
       "date": "2026-12-30",
       "heard": "takes/2026-12-30-kat-depth-listen",
       "words": "someone just said psych and kat sound the same. can we experiment with kat being a touch deeper? ... 1 is good"
+    },
+    {
+      "date": "2026-12-31",
+      "heard": "takes/2026-12-31-kat-hailey-listen-b/2 - Hailey, a touch lower.wav",
+      "words": "very good. totally natural"
+    },
+    {
+      "date": "2026-12-31",
+      "heard": "takes/2026-12-31-kat-hailey-scene-listen, beside her own pitch in -listen-b",
+      "words": "i really like that ... the first one is better. lets keep it"
     }
   ],
   "takes_before_2026-12-27_evening": {
@@ -137,8 +147,8 @@
     "second Spiders?": "takes/2026-12-27-ch1-b-KS9a/KS9-t03.wav"
   },
   "takes": {
-    "Spiders? What do you mean, spiders?": "takes/2026-12-30-kat-scene-us/spiders-us-t04.wav",
-    "Spiders.": "takes/2026-12-30-kat-scene-us/spiders-us-t04.wav"
+    "Spiders? What do you mean, spiders?": "takes/2026-12-31-kat-hailey-a/H1-t02.wav",
+    "Spiders.": "takes/2026-12-31-kat-hailey-spiders/H2-t04.wav"
   },
   "reference_performance": "takes/2026-12-30-kat-directed-slower/Kat, directed, a touch slower.wav; units in script/auditions/kat-ship-talk.json",
   "dreamy_mode": {
@@ -153,8 +163,8 @@
     "reference_performance": "takes/2026-12-30-kat-earth-listen/2 - Kat, remembering.wav",
     "use": "Chapter 1, and when she is alone or remembering (the second is the engineer's suggestion). In action from Chapter 2 she is brisk"
   },
-  "voice_now": {
-    "status": "director's choice, 2026-12-30; in the locked and published Chapter 1 from that day",
+  "voice_until_2026-12-31": {
+    "status": "superseded 2026-12-31; heard in the Chapter 1 published on 2026-12-30",
     "references": [
       "takes/2026-12-29-kat-us-dir-exile/KB-t01.wav (our own designed American voice)",
       "takes/2026-12-30-kat-brisk-blend-b/KX-t03.wav (Kat, brisk, \"the nordic is gone\")"
@@ -165,5 +175,16 @@
     "treatment": "kat_voice.kat(x, slower=False); -3 dB at 170 Hz, -4 dB at 6.5 kHz; across the room: about 4 dB under Box, with the ship's echo (takes/2026-12-30-ch1-section-b-mix-c/build.py); then 1.5 semitones deeper (_deeper in takes/2026-12-30-ch1-section-b-mix-h/build.py), so she stands apart from Psych: 192 Hz to Psych's 213",
     "character": "Chapter 1 dreamy; from Chapter 2 brisk, forward, goes action first",
     "reference_performance": "takes/2026-12-30-kat-back-listen"
+  },
+  "voice_now": {
+    "status": "cast, 2026-12-31: Kat's voice from here on, and in the locked Chapter 1",
+    "voice": "<fish-voice:kat-hailey>",
+    "source": "Fish library, \"Hailey\" by Fish Official, designed from a written description; no real person",
+    "tool": "pipeline/generate.py --voice kat-hailey; units in script/auditions/kat-library.json",
+    "treatment": "1.5 semitones lower (deeper() in takes/2026-12-31-kat-hailey-listen-b/build.py); no kat_voice, no tone changes, which made her \"too dark and deep\"",
+    "note": "Fish's page calls the voice sixteen; always directed as twenty-three. The director confirms Kat has no sexual scenes",
+    "character": "Chapter 1 soft, alone for days; from Chapter 2 brisk, forward, goes action first",
+    "position": "across the room, about 4 dB under Box, with the ship's echo: kat() and L() in takes/2026-12-31-ch1-section-b-mix-a/build.py",
+    "reference_performance": "takes/2026-12-31-kat-hailey-scene-listen"
   }
 }
