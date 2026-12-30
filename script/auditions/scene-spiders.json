@@ -1,0 +1,86 @@
+{
+  "spiders": {
+    "speakers": {
+      "Kat": [
+        {
+          "file": "takes/2026-12-29-kat-us-dir-exile/KB-t01.wav",
+          "text": "Spiders? What do you mean, spiders? Is it really a choice, if you've already made it? I don't know what that means. What if he doesn't want to wake up? Why?"
+        },
+        {
+          "file": "takes/2026-12-30-kat-ship-talk-3/S6-t02.wav",
+          "text": "Who's in charge of you then? Please, explain? How can you not be? I don't know what that means. Mine can't?"
+        }
+      ],
+      "Psych": [
+        {
+          "file": "takes/2026-12-28-ch1-psych-bell-09/G2-t03.wav",
+          "text": "Are you frightened of spiders? I need you to take care of some spiders. I'll show you."
+        }
+      ]
+    },
+    "turns": [
+      [
+        "Psych",
+        "[very soft, tender, a real question] Are you frightened of spiders?"
+      ],
+      [
+        "Kat",
+        "[half asleep, caught out, a breath of a laugh, sure she has misheard] Spiders? [pause] [now she is awake, low, she needs the answer] What do you mean, spiders?"
+      ],
+      [
+        "Psych",
+        "[very soft, gently, as if it were nothing] I need you to take care of our spiders."
+      ],
+      [
+        "Kat",
+        "[a silence; it has landed; quietly, letting the word go, wonder and dread together] Spiders."
+      ],
+      [
+        "Psych",
+        "[very soft, far away] I'll show you."
+      ]
+    ]
+  },
+  "spiders-us": {
+    "speakers": {
+      "Kat": [
+        {
+          "file": "takes/2026-12-29-kat-us-dir-exile/KB-t01.wav",
+          "text": "Spiders? What do you mean, spiders? Is it really a choice, if you've already made it? I don't know what that means. What if he doesn't want to wake up? Why?"
+        },
+        {
+          "file": "takes/2026-12-30-kat-brisk-blend-b/KX-t03.wav",
+          "text": "Spiders? What do you mean, spiders? Who's in charge of you then? I have to. It's my job. Let's wargame this. Is it really a choice if you've already made it? I'm not liking this game."
+        }
+      ],
+      "Psych": [
+        {
+          "file": "takes/2026-12-28-ch1-psych-bell-09/G2-t03.wav",
+          "text": "Are you frightened of spiders? I need you to take care of some spiders. I'll show you."
+        }
+      ]
+    },
+    "turns": [
+      [
+        "Psych",
+        "[very soft, tender, a real question] Are you frightened of spiders?"
+      ],
+      [
+        "Kat",
+        "[American, natural everyday speech, soft, from across the room, half asleep, caught out, a breath of a laugh, sure she has misheard] Spiders? [pause] [now she is awake, quiet, she needs the answer] What do you mean, spiders?"
+      ],
+      [
+        "Psych",
+        "[very soft, gently, as if it were nothing] I need you to take care of our spiders."
+      ],
+      [
+        "Kat",
+        "[American, from across the room, a silence; it has landed; quietly, letting the word go, wonder and dread together] Spiders."
+      ],
+      [
+        "Psych",
+        "[very soft, far away] I'll show you."
+      ]
+    ]
+  }
+}

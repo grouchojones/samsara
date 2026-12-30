@@ -1,0 +1,57 @@
+{
+  "T1A": {
+    "text": "Spiders? What do you mean, spiders?",
+    "direction": "soft and low, breathy, natural, distant, thoughtful, as if remembering this long afterwards, a young woman of twenty-three alone for days, close and quiet, curious in spite of herself, tender underneath, nothing nasal, no emphasis, hardly any accent",
+    "tagged": "[soft chuckle] Spiders? [softly baffled] What do you mean, spiders?"
+  },
+  "T1B": {
+    "text": "Spiders.",
+    "direction": "very quiet and breathy but still voiced, not a whisper, a thread of low tone inside the breath, dreamy, far away, said to herself, not a question, the pitch drifting gently down, hardly any accent"
+  },
+  "T2A": {
+    "text": "Yes. What's it for? Please. Why do I know that name? Both? He? Like me. Duty to who? Forgive my stupidity. I don't know the difference. Is it so obvious? Alright, what's the difference? Without asking? No?",
+    "direction": "soft, low, breathy, natural, thoughtful, a young woman of twenty-three talking to a ship's mind that is far more powerful than she is, every line has its own thought, blunt questions, never polite, nothing nasal, hardly any accent",
+    "tagged": "[curious, careful] Yes. What's it for? [long pause] Please. [long pause] Why do I know that name? [long pause] Both? [long pause] He? [long pause] [it slips out] Like me. [long pause] [caught out, a little stung] Duty to who? [long pause] Forgive my stupidity. I don't know the difference. [long pause] Is it so obvious? [long pause] [changing the subject] Alright, what's the difference? [long pause] Without asking? [long pause] No?"
+  },
+  "T2B": {
+    "text": "Because the higher the fewer? Who's in charge of you then? Please, explain? How can you not be? I don't know what that means. Mine can't? Is it really a choice if you've already made it? I'm not liking this game. What if he doesn't want to wake up? Why?",
+    "direction": "soft, low, breathy, natural, thoughtful, a young woman of twenty-three talking to a ship's mind that is far more powerful than she is, every line has its own thought, blunt questions, never polite, nothing nasal, hardly any accent",
+    "tagged": "[smiling in spite of herself] Because the higher the fewer? [long pause] [refusing to pretend she follows] Who's in charge of you then? [long pause] Please, explain? [long pause] How can you not be? [long pause] I don't know what that means. [long pause] Mine can't? [long pause] [she has seen the trap] Is it really a choice if you've already made it? [long pause] I'm not liking this game. [long pause] [very quiet, she means herself] What if he doesn't want to wake up? [long pause] Why?"
+  },
+  "T3A": {
+    "text": "I have to. It's my job. Let's wargame this.",
+    "direction": "closing the subject, quiet, low, breathy, natural, a young woman of twenty-three, nothing nasal, hardly any accent"
+  },
+  "T3B": {
+    "text": "By you? You fucking narcissist. And what's this about combat wetware?",
+    "direction": "quiet at first, exact, furious, low, breathy, natural, a young woman of twenty-three, nothing nasal, hardly any accent"
+  },
+  "T3C": {
+    "text": "Psych. Dead. Perimeter.",
+    "direction": "low, breathy, natural, a young woman of twenty-three, nothing nasal, hardly any accent",
+    "tagged": "[in shock, barely able to say it] Psych. [pause] Dead. [very long pause] [the training takes over, clipped, cold] Perimeter."
+  },
+  "NOW-T2A": {
+    "text": "Yes. What's it for? Please. Why do I know that name? Both? He? Like me. Duty to who? Forgive my stupidity. I don't know the difference. Is it so obvious? Alright, what's the difference? Without asking? No?",
+    "direction": "soft, low, breathy, natural, thoughtful, a young woman of twenty-three talking to a ship's mind that is far more powerful than she is, every line has its own thought, blunt questions, never polite, nothing nasal",
+    "tagged": "[curious, careful] Yes. What's it for? [long pause] Please. [long pause] Why do I know that name? [long pause] Both? [long pause] He? [long pause] [it slips out] Like me. [long pause] [caught out, a little stung] Duty to who? [long pause] Forgive my stupidity. I don't know the difference. [long pause] Is it so obvious? [long pause] [changing the subject] Alright, what's the difference? [long pause] Without asking? [long pause] No?"
+  },
+  "NOW-T2B": {
+    "text": "Because the higher the fewer? Who's in charge of you then? Please, explain? How can you not be? I don't know what that means. Mine can't? Is it really a choice if you've already made it? I'm not liking this game. What if he doesn't want to wake up? Why?",
+    "direction": "soft, low, breathy, natural, thoughtful, a young woman of twenty-three talking to a ship's mind that is far more powerful than she is, every line has its own thought, blunt questions, never polite, nothing nasal",
+    "tagged": "[smiling in spite of herself] Because the higher the fewer? [long pause] [refusing to pretend she follows] Who's in charge of you then? [long pause] Please, explain? [long pause] How can you not be? [long pause] I don't know what that means. [long pause] Mine can't? [long pause] [she has seen the trap] Is it really a choice if you've already made it? [long pause] I'm not liking this game. [long pause] [very quiet, she means herself] What if he doesn't want to wake up? [long pause] Why?"
+  },
+  "NOW-T3A": {
+    "text": "I have to. It's my job. Let's wargame this.",
+    "direction": "closing the subject, quiet, low, breathy, natural, a young woman of twenty-three, nothing nasal"
+  },
+  "NOW-T3B": {
+    "text": "By you? You fucking narcissist. And what's this about combat wetware?",
+    "direction": "quiet at first, exact, furious, low, breathy, natural, a young woman of twenty-three, nothing nasal"
+  },
+  "NOW-T3C": {
+    "text": "Psych. Dead. Perimeter.",
+    "direction": "low, breathy, natural, a young woman of twenty-three, nothing nasal",
+    "tagged": "[in shock, barely able to say it] Psych. [pause] Dead. [very long pause] [the training takes over, clipped, cold] Perimeter."
+  }
+}

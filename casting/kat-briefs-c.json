@@ -1,0 +1,44 @@
+{
+  "note": "Kat, American audition, 2026-12-29. The director's briefs, from script/cc-kat-american-audition-v3.md. Original voices; no real person is named or imitated.",
+  "line": "What do you mean? They're alive. Why kill them? Get another executioner. Why do you need all those corridors anyway?",
+  "n": 2,
+  "settings": [
+    {
+      "name": "p",
+      "guidance_scale": 2,
+      "instruct_guidance_scale": 0
+    },
+    {
+      "name": "q",
+      "guidance_scale": 4,
+      "instruct_guidance_scale": 1
+    }
+  ],
+  "briefs": [
+    {
+      "name": "KI",
+      "seed": 4221,
+      "instruction": "An American woman of twenty-three. Soft General American accent, hard to place. A low voice from the chest, open and rounded, not nasal, not bright, with a little grain at the edge. Quiet and private, dry. Talking to one person in a quiet room. Real conversation, not reading, not narrating."
+    },
+    {
+      "name": "KJ",
+      "seed": 4222,
+      "instruction": "A young woman from the American Midwest, twenty-three. Light, soft Midwestern accent. Open vowels, a deep chest tone, not nasal. Her voice catches very slightly at the start of a phrase. Quick mind, few words. Talking to someone she does not know well. Not reading, not narrating."
+    },
+    {
+      "name": "KK",
+      "seed": 4223,
+      "instruction": "American woman, early twenties. Neutral American accent. Contralto. Soft, dark, close, slightly grainy. Not nasal."
+    },
+    {
+      "name": "KL",
+      "seed": 4224,
+      "instruction": "A young American woman who grew up on a remote farm and is not used to company. Soft rural Midwestern accent, very light. A low voice, a little rough from lack of use, not nasal. Amused, and trying not to show it. Talking to one person at night. Not reading, not narrating."
+    },
+    {
+      "name": "KM",
+      "seed": 4225,
+      "instruction": "A young American woman from the northern plains. Soft, light accent. Low, from the chest, not nasal. A fine grain in the voice. Unhurried until something interests her, then quick. Dry, curious. Talking to one person. Not reading, not narrating."
+    }
+  ]
+}
