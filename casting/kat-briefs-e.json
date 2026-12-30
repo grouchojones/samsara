@@ -1,0 +1,22 @@
+{
+  "note": "Kat, American audition, round 3. Engineer's briefs, on the director's words of 2026-12-30: '5 is closest. but still too nasal. this is a young woman with a soft voice', and on qualities the director likes in an example: low, languid, a narrow melody, chest rather than air. Written from qualities only; no real person is named or imitated, and no recording was sent anywhere.",
+  "line": "What if he doesn't want to wake up? Is it really a choice... if you've already made it? I don't know what that means.",
+  "n": 4,
+  "briefs": [
+    {
+      "name": "drift",
+      "seed": 4321,
+      "instruction": "A soft-voiced young woman of twenty-three, languid and low, telling the truth to one person late at night. Sad, unashamed, very intelligent. A little grain when the voice settles. Soft American accent, hard to place. Full, rounded chest tone, open throat, nothing in the nose. The melody is narrow: her voice stays low, hardly rises, even on a question, and drifts down at the end of each phrase. Unhurried, never performing. Close microphone, very quiet room."
+    },
+    {
+      "name": "free",
+      "seed": 4322,
+      "instruction": "A young woman who has lost nearly everything and found that she is free. Soft, low, slow, dreamy. A deep, private mind and a quiet nerve. Her voice nearly catches, once, and goes on. Soft American accent, hard to place. Full, rounded chest tone, open throat, nothing in the nose. The melody is narrow: her voice stays low, hardly rises, even on a question, and drifts down at the end of each phrase. Unhurried, never performing. Close microphone, very quiet room."
+    },
+    {
+      "name": "far",
+      "seed": 4323,
+      "instruction": "A young soldier and star traveler from an ancient people, a long way from home. Soft, low, velvety, tender and dangerous, thinking slowly and seeing everything. A fine grain in the low notes. Soft American accent, hard to place. Full, rounded chest tone, open throat, nothing in the nose. The melody is narrow: her voice stays low, hardly rises, even on a question, and drifts down at the end of each phrase. Unhurried, never performing. Close microphone, very quiet room."
+    }
+  ]
+}

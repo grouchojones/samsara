@@ -9,7 +9,7 @@ import numpy as np, pyloudnorm as pl, soundfile as sf
 from scipy.signal import resample_poly
 ROOT = Path(__file__).resolve().parent.parent
 ap = argparse.ArgumentParser(); ap.add_argument("run", type=Path); ap.add_argument("--label", required=True); ap.add_argument("--seed", type=int, required=True)
-ap.add_argument("--gap", type=float, default=2.0); ap.add_argument("--lead", type=float, default=1.0); ap.add_argument("--skip", nargs="*", default=[]); ap.add_argument("--pool", help="one reel of every clip, with this name"); a = ap.parse_args()
+ap.add_argument("--gap", type=float, default=2.0); ap.add_argument("--lead", type=float, default=1.0); ap.add_argument("--skip", nargs="*", default=[]); ap.add_argument("--pool", help="one reel of every clip, with this name"); ap.add_argument("--target", type=float, help="LUFS, to match another reel; no louder than the clips allow"); a = ap.parse_args()
 src = json.loads((a.run / "manifest.json").read_text(encoding="utf-8")); names = {c["name"] for c in src["candidates"]}
 if set(a.skip) - names: sys.exit(f"not in the run: {sorted(set(a.skip) - names)}")
 peak = lambda x: 20 * np.log10(np.abs(resample_poly(x, 4, 1)).max())
@@ -21,7 +21,11 @@ for c in src["candidates"]:
     x, sr = sf.read(a.run / c["file"])
     if x.ndim > 1 or sr != 44100: sys.exit(f"{c['file']}: expected 44.1 kHz mono")
     reels.setdefault(a.pool or c["name"].split("-")[0], []).append((c, x, pl.Meter(sr).integrated_loudness(x), peak(x)))
-target = min(l - 1 - t for r in reels.values() for *_, l, t in r); rng = random.Random(a.seed)
+target = min(l - 1 - t for r in reels.values() for *_, l, t in r)
+if a.target is not None:
+    if a.target > target: sys.exit(f"the loudest level these clips can all reach is {target:.2f} LUFS")
+    target = a.target
+rng = random.Random(a.seed)
 out = ROOT / "takes" / f"{datetime.date.today():%Y-%m-%d}-{a.label}"; out.mkdir(parents=True, exist_ok=False); man = []
 for brief, clips in reels.items():
     rng.shuffle(clips); parts = [np.zeros(round(a.lead * sr))]; at = len(parts[0]); key = []

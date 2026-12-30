@@ -1,0 +1,37 @@
+{
+  "note": "Kat, American audition, round 2. Engineer's briefs, on the director's words of 2026-12-29: 'all too fast, too nasal... soft, slow, breathy, a complex, intelligent human. an astronaut, a soldier, from an ancient culture'. Original voices; no real person is named or imitated.",
+  "line": "What if he doesn't want to wake up? Is it really a choice... if you've already made it? I don't know what that means.",
+  "n": 4,
+  "briefs": [
+    {
+      "name": "orbit",
+      "seed": 4301,
+      "instruction": "A young woman who has spent months alone in orbit, watching a planet turn. A soft, low, breathy voice, almost weightless, thoughtful and very intelligent. There is a fine grain in it, like dust in light. Her accent is from nowhere in particular, with only a trace of American. Open throat, dark, rounded vowels, all chest and breath, nothing in the nose. Slow, with silences she is not afraid of. Speaking very quietly to one person. Intimate studio recording, very quiet room."
+    },
+    {
+      "name": "watch",
+      "seed": 4302,
+      "instruction": "A young soldier on night watch who has not spoken for hours. A soft, low voice carried on the breath, calm, exact, grave, hiding a great deal. It catches very slightly at the start of a phrase. Her accent is from nowhere in particular, with only a trace of American. Open throat, dark, rounded vowels, all chest and breath, nothing in the nose. Slow, with silences she is not afraid of. Speaking very quietly to one person. Intimate studio recording, very quiet room."
+    },
+    {
+      "name": "elder",
+      "seed": 4303,
+      "instruction": "A young woman from a very old people, raised on long songs and long silences. A soft, dark, breathy voice, older than her years, patient, precise, a little sad. A small unevenness, like hand-made cloth. Her accent is from nowhere in particular, with only a trace of American. Open throat, dark, rounded vowels, all chest and breath, nothing in the nose. Slow, with silences she is not afraid of. Speaking very quietly to one person. Intimate studio recording, very quiet room."
+    },
+    {
+      "name": "hull",
+      "seed": 4304,
+      "instruction": "A young astronaut resting her forehead on cold glass, thinking aloud. Hushed, low, airy, with a fine grain at the edge of the breath. A deep and complicated mind, curious, private, unhurried. Her accent is from nowhere in particular, with only a trace of American. Open throat, dark, rounded vowels, all chest and breath, nothing in the nose. Slow, with silences she is not afraid of. Speaking very quietly to one person. Intimate studio recording, very quiet room."
+    },
+    {
+      "name": "exile",
+      "seed": 4305,
+      "instruction": "A young woman a long way from home, a soldier once, who carries something she will not talk about. A low, soft, breathy voice that nearly breaks and then steadies. Watchful, intelligent, tender underneath. Her accent is from nowhere in particular, with only a trace of American. Open throat, dark, rounded vowels, all chest and breath, nothing in the nose. Slow, with silences she is not afraid of. Speaking very quietly to one person. Intimate studio recording, very quiet room."
+    },
+    {
+      "name": "deep",
+      "seed": 4306,
+      "instruction": "A young woman's voice like a cello played very softly. Low, breathy, dark, slow. Each word is considered before it is spoken. Mysterious, thoughtful, with a slight roughness in the bow. Her accent is from nowhere in particular, with only a trace of American. Open throat, dark, rounded vowels, all chest and breath, nothing in the nose. Slow, with silences she is not afraid of. Speaking very quietly to one person. Intimate studio recording, very quiet room."
+    }
+  ]
+}

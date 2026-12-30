@@ -1,0 +1,42 @@
+{
+  "W1": {
+    "text": "Yes. What's it for? Please. Why do I know that name?",
+    "direction": "she has just been offered something strange, wary, then curious before she can help it, low and breathy, dreamy, a young woman of twenty-three alone at night with a ship's vast mind, natural everyday American speech, listening hard, every line an answer to what she has just heard, the pace always changing",
+    "tagged": "[after a moment] Yes. [suspicious, but interested] What's it for? [long pause] [small, giving in] Please. [long pause] [a name she half remembers, troubled] Why do I know that name?"
+  },
+  "W3": {
+    "text": "Duty to who? Forgive my stupidity. I don't know the difference. Is it so obvious?",
+    "direction": "stung, hiding it behind manners she does not mean, low and breathy, dreamy, a young woman of twenty-three alone at night with a ship's vast mind, natural everyday American speech, listening hard, every line an answer to what she has just heard, the pace always changing",
+    "tagged": "[sharp little question] Duty to who? [long pause] [dry, not sorry at all] Forgive my stupidity. [quieter, honest] I don't know the difference. [long pause] [embarrassed, half a smile] Is it so obvious?"
+  },
+  "W6": {
+    "text": "Who's in charge of you then? Please, explain? How can you not be? I don't know what that means. Mine can't?",
+    "direction": "trying to follow, refusing to pretend, each answer worries her more, low and breathy, dreamy, a young woman of twenty-three alone at night with a ship's vast mind, natural everyday American speech, listening hard, every line an answer to what she has just heard, the pace always changing",
+    "tagged": "[blunt] Who's in charge of you then? [long pause] [leaning in] Please, explain? [long pause] [baffled] How can you not be? [long pause] [slowly, admitting it] I don't know what that means. [long pause] [frightened, small] Mine can't?"
+  },
+  "W7": {
+    "text": "Is it really a choice if you've already made it? I'm not liking this game.",
+    "direction": "she has seen the trap, thinking aloud, then pulling back, low and breathy, dreamy, a young woman of twenty-three alone at night with a ship's vast mind, natural everyday American speech, listening hard, every line an answer to what she has just heard, the pace always changing",
+    "tagged": "[slow, working it out] Is it really a choice [short pause] if you've already made it? [long pause] [uneasy, under her breath] I'm not liking this game."
+  },
+  "W8": {
+    "text": "What if he doesn't want to wake up? Why?",
+    "direction": "she means herself and knows it, barely able to ask, low and breathy, dreamy, a young woman of twenty-three alone at night with a ship's vast mind, natural everyday American speech, listening hard, every line an answer to what she has just heard, the pace always changing",
+    "tagged": "[very quiet, afraid of the answer] What if he doesn't want to wake up? [long pause] [a breath] Why?"
+  },
+  "U3": {
+    "text": "Duty to who? Forgive my stupidity. I don't know the difference. Is it so obvious?",
+    "direction": "stung, hiding it behind manners she does not mean, low and breathy, dreamy, a young woman of twenty-three alone at night with a ship's vast mind, an ordinary young American, natural everyday American speech, talking softly from across a room, listening hard, every line an answer to what she has just heard, the pace always changing",
+    "tagged": "[sharp little question] Duty to who? [long pause] [dry, not sorry at all] Forgive my stupidity. [quieter, honest] I don't know the difference. [long pause] [embarrassed, half a smile] Is it so obvious?"
+  },
+  "U6": {
+    "text": "Who's in charge of you then? Please, explain? How can you not be? I don't know what that means. Mine can't?",
+    "direction": "trying to follow, refusing to pretend, each answer worries her more, low and breathy, dreamy, a young woman of twenty-three alone at night with a ship's vast mind, an ordinary young American, natural everyday American speech, talking softly from across a room, listening hard, every line an answer to what she has just heard, the pace always changing",
+    "tagged": "[blunt] Who's in charge of you then? [long pause] [leaning in] Please, explain? [long pause] [baffled] How can you not be? [long pause] [slowly, admitting it] I don't know what that means. [long pause] [frightened, small] Mine can't?"
+  },
+  "U7": {
+    "text": "Is it really a choice if you've already made it? I'm not liking this game.",
+    "direction": "she has seen the trap, thinking aloud, then pulling back, low and breathy, dreamy, a young woman of twenty-three alone at night with a ship's vast mind, an ordinary young American, natural everyday American speech, talking softly from across a room, listening hard, every line an answer to what she has just heard, the pace always changing",
+    "tagged": "[slow, working it out] Is it really a choice [short pause] if you've already made it? [long pause] [uneasy, under her breath] I'm not liking this game."
+  }
+}

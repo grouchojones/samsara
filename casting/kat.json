@@ -28,13 +28,17 @@
       "spiders": "[soft nervous chuckle] + alone for days and hardly used to speaking, hushed, as in a dream, wondering",
       "what do you mean": "meeting a stranger for the first time, hushed, as in a dream, a little wary, fascinated in spite of herself, the voice almost catches and then steadies",
       "chapter performance": "a young woman alone for days, meeting a stranger, hushed and close, curious in spite of herself, dry, alive to every thought, nothing nasal",
-      "from 2026-12-29": "elegiac, soft and low, lonely, as if remembering this long afterwards, a young woman alone for days, close and quiet, curious in spite of herself, tender underneath, nothing nasal, no emphasis"
+      "from 2026-12-29": "elegiac, soft and low, lonely, as if remembering this long afterwards, a young woman alone for days, close and quiet, curious in spite of herself, tender underneath, nothing nasal, no emphasis",
+      "chapter 1, new Kat": "soft and low, breathy, natural, distant, thoughtful, as if remembering this long afterwards, a young woman of twenty-three alone for days, close and quiet, curious in spite of herself, tender underneath, nothing nasal, no emphasis, hardly any accent"
     },
     "range": "script/auditions/ch1-kat-alive.json (local)",
-    "rule": "give each line a thought to play, not a tone to hold; never 'level' or 'plain'; nothing nasal",
+    "rule": "give each line a thought to play, not a tone to hold; never 'level' or 'plain'; nothing nasal; direct each thought separately and keep the pauses she performs (one general direction and equal pauses sounded robotic, 2026-12-30)",
     "position": "in the room, a little left",
-    "depth": "every take lowered 2.5 semitones after recording: 1.05 by tape, 1.45 by pitch with formants kept, same length; then 3 dB at 180 Hz and a light peak limit: kat() in takes/2026-12-27-ch1-section-b-mix-k/build.py",
-    "chapter_level": "-20.5 LUFS from 2026-12-29 (was -18), a little left, in the room"
+    "depth": "every take lowered 2.5 semitones after recording: 1.05 by tape, 1.45 by pitch with formants kept, same length; then 3 dB at 180 Hz and a light peak limit: kat() in takes/2026-12-27-ch1-section-b-mix-k/build.py. From Chapter 2 on: the same depth, 6 percent slower, by pipeline/kat_voice.py",
+    "chapter_level": "-20.5 LUFS from 2026-12-29 (was -18), a little left, in the room",
+    "accent": "from 2026-12-30: \"hardly any accent\" ends every direction. Never \"American\": asked for outright, it measured more nasal. Superseded the same day by voice_now",
+    "pace": "From 2026-12-30 not slowed: kat(x, slower=False). Chapter 1 dreamy; from Chapter 2 performed briskly",
+    "character_from_chapter_2": "she goes action first: brisk, forward, direct; she acts, then thinks. The slow, hushed, dreamlike Kat belongs to Chapter 1"
   },
   "director": [
     {
@@ -77,6 +81,50 @@
       "date": "2026-12-29",
       "heard": "Kat 2 - new performance, softer and quieter",
       "words": "i need kat's voice to be one notch quieter [and / or softer] throughout - this might be a general change to kat's voice. ... is perfect"
+    },
+    {
+      "date": "2026-12-30",
+      "words": "yes the kat we have is perfect except for the acdent"
+    },
+    {
+      "date": "2026-12-30",
+      "heard": "takes/2026-12-30-kat-herself-listen",
+      "words": "1 - Kat, hardly any accent is good"
+    },
+    {
+      "date": "2026-12-30",
+      "heard": "takes/2026-12-30-kat-choose",
+      "words": "b is better. it sounds robotic but i guess the lack of direction"
+    },
+    {
+      "date": "2026-12-30",
+      "heard": "takes/2026-12-30-kat-directed-slower",
+      "words": "that's good. maybe a touch slower ... yes, make that kat's standard pace"
+    },
+    {
+      "date": "2026-12-30",
+      "heard": "takes/2026-12-30-kat-accent-listen",
+      "words": "both still sound nordic to me. 2 is better. and this slow mode is only for this chapter. she goes action first from now on. a brisk, forward person"
+    },
+    {
+      "date": "2026-12-30",
+      "heard": "takes/2026-12-30-kat-earth-listen",
+      "words": "2 is better we can work with that. it fits the dreamy mode on ch1"
+    },
+    {
+      "date": "2026-12-30",
+      "heard": "takes/2026-12-30-kat-acting-listen",
+      "words": "box is a very good actor. kat so far is wooden ... she is quite good but way too loud. it's like she has the mic right at her mouth. and still rather nordic"
+    },
+    {
+      "date": "2026-12-30",
+      "heard": "takes/2026-12-30-kat-back-listen",
+      "words": "yes this is good"
+    },
+    {
+      "date": "2026-12-30",
+      "heard": "takes/2026-12-30-kat-depth-listen",
+      "words": "someone just said psych and kat sound the same. can we experiment with kat being a touch deeper? ... 1 is good"
     }
   ],
   "takes_before_2026-12-27_evening": {
@@ -89,7 +137,33 @@
     "second Spiders?": "takes/2026-12-27-ch1-b-KS9a/KS9-t03.wav"
   },
   "takes": {
-    "Spiders? What do you mean, spiders?": "takes/2026-12-29-ch1-b-KE/KE-t03.wav",
-    "Spiders.": "takes/2026-12-29-ch1-b-KW-voiced/KW3-t02.wav"
+    "Spiders? What do you mean, spiders?": "takes/2026-12-30-kat-scene-us/spiders-us-t04.wav",
+    "Spiders.": "takes/2026-12-30-kat-scene-us/spiders-us-t04.wav"
+  },
+  "reference_performance": "takes/2026-12-30-kat-directed-slower/Kat, directed, a touch slower.wav; units in script/auditions/kat-ship-talk.json",
+  "dreamy_mode": {
+    "status": "superseded the same day by \"voice_now\"",
+    "references": [
+      "takes/2026-12-29-kat-us-dir-exile/KB-t01.wav (our own designed American voice: moves the accent)",
+      "takes/2026-12-30-kat-herself-1/KG1-t06.wav (Kat)"
+    ],
+    "tool": "pipeline/generate_ref.py, both clips, in that order",
+    "direction": "dreamy and grounded, remembering a long summer that is over, unhurried, tired in a peaceful way, simple, low in the chest, breathy, close to the microphone, natural everyday American speech, nothing nasal, nothing performed, no emphasis, a young woman of twenty-three",
+    "treatment": "kat_voice.kat(x, slower=False); +2.5 dB at 150 Hz, -2 dB at 3.2 kHz; no echo; short dark room at -15 dB (takes/2026-12-30-kat-earth-listen/build.py)",
+    "reference_performance": "takes/2026-12-30-kat-earth-listen/2 - Kat, remembering.wav",
+    "use": "Chapter 1, and when she is alone or remembering (the second is the engineer's suggestion). In action from Chapter 2 she is brisk"
+  },
+  "voice_now": {
+    "status": "director's choice, 2026-12-30; in the locked and published Chapter 1 from that day",
+    "references": [
+      "takes/2026-12-29-kat-us-dir-exile/KB-t01.wav (our own designed American voice)",
+      "takes/2026-12-30-kat-brisk-blend-b/KX-t03.wav (Kat, brisk, \"the nordic is gone\")"
+    ],
+    "never": "a take in the old kat-a voice as a direct reference: it brings the Nordic back",
+    "tools": "pipeline/generate_scene.py when she has someone to play with (preferred); pipeline/generate_ref.py alone",
+    "direction": "a want or a fear behind every line; \"American, natural everyday speech\"; never \"nothing performed\" or \"no emphasis\", which made her wooden",
+    "treatment": "kat_voice.kat(x, slower=False); -3 dB at 170 Hz, -4 dB at 6.5 kHz; across the room: about 4 dB under Box, with the ship's echo (takes/2026-12-30-ch1-section-b-mix-c/build.py); then 1.5 semitones deeper (_deeper in takes/2026-12-30-ch1-section-b-mix-h/build.py), so she stands apart from Psych: 192 Hz to Psych's 213",
+    "character": "Chapter 1 dreamy; from Chapter 2 brisk, forward, goes action first",
+    "reference_performance": "takes/2026-12-30-kat-back-listen"
   }
 }

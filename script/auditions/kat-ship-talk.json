@@ -1,0 +1,42 @@
+{
+  "S1": {
+    "text": "Yes. What's it for? Please. Why do I know that name?",
+    "direction": "she has just been offered something strange, wary, then curious before she can help it, soft, low, breathy, natural, hardly any accent, nothing nasal, a young woman of twenty-three alone with a ship's vast mind, really talking, listening to its answers",
+    "tagged": "[after a moment] Yes. [suspicious, but interested] What's it for? [long pause] [small, giving in] Please. [long pause] [a name she half remembers, troubled] Why do I know that name?"
+  },
+  "S2": {
+    "text": "Both? He? Like me.",
+    "direction": "putting it together piece by piece, almost laughing, then suddenly lonely, soft, low, breathy, natural, hardly any accent, nothing nasal, a young woman of twenty-three alone with a ship's vast mind, really talking, listening to its answers",
+    "tagged": "[surprised] Both? [long pause] [quicker] He? [long pause] [it slips out, very soft, she wishes she hadn't said it] Like me."
+  },
+  "S3": {
+    "text": "Duty to who? Forgive my stupidity. I don't know the difference. Is it so obvious?",
+    "direction": "stung, hiding it behind manners she does not mean, soft, low, breathy, natural, hardly any accent, nothing nasal, a young woman of twenty-three alone with a ship's vast mind, really talking, listening to its answers",
+    "tagged": "[sharp little question] Duty to who? [long pause] [dry, not sorry at all] Forgive my stupidity. [quieter, honest] I don't know the difference. [long pause] [embarrassed, half a smile] Is it so obvious?"
+  },
+  "S4": {
+    "text": "Alright, what's the difference? Without asking? No?",
+    "direction": "changing the subject, a little bold, then shocked, soft, low, breathy, natural, hardly any accent, nothing nasal, a young woman of twenty-three alone with a ship's vast mind, really talking, listening to its answers",
+    "tagged": "[a sigh] Alright, what's the difference? [long pause] [appalled] Without asking? [long pause] [disbelieving] No?"
+  },
+  "S5": {
+    "text": "Because the higher the fewer?",
+    "direction": "a silly riddle from her childhood, she is smiling in spite of herself, soft, low, breathy, natural, hardly any accent, nothing nasal, a young woman of twenty-three alone with a ship's vast mind, really talking, listening to its answers",
+    "tagged": "[a breath of laughter] Because the higher the fewer?"
+  },
+  "S6": {
+    "text": "Who's in charge of you then? Please, explain? How can you not be? I don't know what that means. Mine can't?",
+    "direction": "trying to follow, refusing to pretend, each answer worries her more, soft, low, breathy, natural, hardly any accent, nothing nasal, a young woman of twenty-three alone with a ship's vast mind, really talking, listening to its answers",
+    "tagged": "[blunt] Who's in charge of you then? [long pause] [leaning in] Please, explain? [long pause] [baffled] How can you not be? [long pause] [slowly, admitting it] I don't know what that means. [long pause] [frightened, small] Mine can't?"
+  },
+  "S7": {
+    "text": "Is it really a choice if you've already made it? I'm not liking this game.",
+    "direction": "she has seen the trap, thinking aloud, then pulling back, soft, low, breathy, natural, hardly any accent, nothing nasal, a young woman of twenty-three alone with a ship's vast mind, really talking, listening to its answers",
+    "tagged": "[slow, working it out] Is it really a choice [short pause] if you've already made it? [long pause] [uneasy, under her breath] I'm not liking this game."
+  },
+  "S8": {
+    "text": "What if he doesn't want to wake up? Why?",
+    "direction": "she means herself and knows it, barely able to ask, soft, low, breathy, natural, hardly any accent, nothing nasal, a young woman of twenty-three alone with a ship's vast mind, really talking, listening to its answers",
+    "tagged": "[very quiet, afraid of the answer] What if he doesn't want to wake up? [long pause] [a breath] Why?"
+  }
+}

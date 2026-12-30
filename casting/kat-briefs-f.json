@@ -1,0 +1,22 @@
+{
+  "note": "Kat, American audition, round 5. Engineer's briefs, on the director's words of 2026-12-30 about Kat 8c: 'it is still a doll's voice, not a woman's voice', 'way too nasal, way too high'. No real person is named or imitated.",
+  "line": "What if he doesn't want to wake up? Is it really a choice... if you've already made it? I don't know what that means.",
+  "n": 4,
+  "briefs": [
+    {
+      "name": "woman",
+      "seed": 4331,
+      "instruction": "A deep contralto woman in her early thirties, a former soldier, introspective, worn by what she has seen. A fine grain in the low notes. A grown woman, never girlish, never cute. The sound is large and dark and comes from low in the chest, with a wide open throat and mouth; no nasal resonance at all. Very low pitch for a woman. Quiet, slow, breath in the tone, hesitant, thinking before each phrase. Hardly any rise and fall. A soft American accent, hard to place. Close microphone, very quiet room."
+    },
+    {
+      "name": "cello",
+      "seed": 4332,
+      "instruction": "A woman with an unusually deep voice, like the lowest string of a cello bowed very softly. Astronaut, long alone. Grave, intelligent, sensual without meaning to be. A grown woman, never girlish, never cute. The sound is large and dark and comes from low in the chest, with a wide open throat and mouth; no nasal resonance at all. Very low pitch for a woman. Quiet, slow, breath in the tone, hesitant, thinking before each phrase. Hardly any rise and fall. A soft American accent, hard to place. Close microphone, very quiet room."
+    },
+    {
+      "name": "dusk",
+      "seed": 4333,
+      "instruction": "A woman of thirty with a dark, heavy, almost tenor voice, speaking half asleep at the end of a long night. Melancholy, unashamed, free. A grown woman, never girlish, never cute. The sound is large and dark and comes from low in the chest, with a wide open throat and mouth; no nasal resonance at all. Very low pitch for a woman. Quiet, slow, breath in the tone, hesitant, thinking before each phrase. Hardly any rise and fall. A soft American accent, hard to place. Close microphone, very quiet room."
+    }
+  ]
+}

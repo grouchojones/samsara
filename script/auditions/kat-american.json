@@ -1,0 +1,79 @@
+{
+  "KA0": {
+    "text": "What do you mean? They're alive. Why kill them? Get another executioner. Why do you need all those corridors anyway?",
+    "direction": "elegiac, soft and low, lonely, as if remembering this long afterwards, a young woman alone for days, close and quiet, curious in spite of herself, tender underneath, nothing nasal, no emphasis"
+  },
+  "KA1": {
+    "text": "What do you mean? They're alive. Why kill them? Get another executioner. Why do you need all those corridors anyway?",
+    "direction": "soft General American accent, elegiac, soft and low, lonely, as if remembering this long afterwards, a young woman alone for days, close and quiet, curious in spite of herself, tender underneath, nothing nasal, no emphasis"
+  },
+  "KA2": {
+    "text": "What do you mean? They're alive. Why kill them? Get another executioner. Why do you need all those corridors anyway?",
+    "direction": "very light Danish accent, almost American, elegiac, soft and low, lonely, as if remembering this long afterwards, a young woman alone for days, close and quiet, curious in spite of herself, tender underneath, nothing nasal, no emphasis"
+  },
+  "KB": {
+    "text": "Spiders? What do you mean, spiders? Is it really a choice, if you've already made it? I don't know what that means. What if he doesn't want to wake up? Why?",
+    "direction": "soft, slow, breathy, close and quiet, an astronaut alone at a dark window, a soldier once, from an ancient people, thinking as she speaks, far more behind the words than in them, grave, curious, tender underneath, open throat, nothing nasal, still voiced, not a whisper, long silences",
+    "tagged": "[a small breath] Spiders? [softly baffled] What do you mean, spiders? [long pause] [slow, turning it over, she has seen the trap] Is it really a choice, [pause] if you've already made it? [long pause] [quiet, honest, refusing to pretend] I don't know what that means. [long pause] [almost to herself, she means herself] What if he doesn't want to wake up? [long pause] [barely there] Why?"
+  },
+  "KD1": {
+    "text": "Spiders? What do you mean, spiders? Is it really a choice, if you've already made it? I don't know what that means. What if he doesn't want to wake up? Why?",
+    "direction": "a young woman with a soft, low voice, languid, murmured, close, almost no rise and fall, the pitch staying low even on the questions, each phrase drifting gently down, sad and unashamed, she has already lived through it, full chest tone, nothing nasal, still voiced, not a whisper",
+    "tagged": "Spiders? What do you mean, spiders? [pause] Is it really a choice, if you've already made it? [pause] I don't know what that means. [pause] What if he doesn't want to wake up? [pause] Why?"
+  },
+  "KD2": {
+    "text": "Spiders? What do you mean, spiders? Is it really a choice, if you've already made it? I don't know what that means. What if he doesn't want to wake up? Why?",
+    "direction": "low and soft in the chest, slow, dreamy, narrow melody, never reaching up, never performing, telling the truth quietly to one person late at night, young, wounded, free, very intelligent, nothing nasal, still voiced, not a whisper",
+    "tagged": "Spiders? What do you mean, spiders? [pause] Is it really a choice, if you've already made it? [pause] I don't know what that means. [pause] What if he doesn't want to wake up? [pause] Why?"
+  },
+  "KE1": {
+    "text": "Spiders? What do you mean, spiders? Is it really a choice, if you've already made it? I don't know what that means. What if he doesn't want to wake up? Why?",
+    "direction": "a young woman thinking to herself, very quiet, hesitant, introspective, mostly breath, mouth open, throat open and relaxed, the sound falling out on a sigh, low, almost no rise and fall, nothing in the nose, still lightly voiced",
+    "tagged": "[soft exhale] <soft>Spiders?</soft> [hesitates] <soft>What do you mean, [short pause] spiders?</soft> [long pause] [unsure, feeling her way] <soft>Is it really a choice, [hesitates] if you've already made it?</soft> [long pause] [breath] <soft>I don't [short pause] know what that means.</soft> [long pause] [to herself] <soft>What if he doesn't [hesitates] want to wake up?</soft> [long pause] [barely voiced] <soft>Why?</soft>"
+  },
+  "KE2": {
+    "text": "Spiders? What do you mean, spiders? Is it really a choice, if you've already made it? I don't know what that means. What if he doesn't want to wake up? Why?",
+    "direction": "soft as breath on glass, airy, open mouth, nothing nasal, a private thought spoken aloud by accident, shy of her own voice, low, slow, searching for each phrase before she says it, still voiced, not a whisper",
+    "tagged": "<soft>Spiders? [short pause] What do you mean, spiders? [long pause] Is it really a choice, [breath] if you've already made it? [long pause] I don't know [short pause] what that means. [long pause] What if he doesn't want to [short pause] wake up? [long pause] Why?</soft>"
+  },
+  "KE3": {
+    "text": "Spiders? What do you mean, spiders? Is it really a choice, if you've already made it? I don't know what that means. What if he doesn't want to wake up? Why?",
+    "direction": "introspective, hushed, half voice and half breath, a long open 'ah' in the throat behind every word, jaw loose, sleepy, tender, doubtful, trailing off at the ends of phrases, low in the chest, nothing nasal, nothing sharp",
+    "tagged": "[slow breath in] <soft>Spiders?</soft> [quietly puzzled] <soft>What do you mean, spiders?</soft> [long pause] [trailing off] <soft>Is it really a choice, if you've already made it?</soft> [long pause] [very quiet] <soft>I don't know what that means.</soft> [long pause] [hesitant, afraid of the answer] <soft>What if he doesn't want to wake up?</soft> [long pause] [a breath with a word in it] <soft>Why?</soft>"
+  },
+  "KF": {
+    "text": "Spiders? What do you mean, spiders? Who's in charge of you then? Is it really a choice if you've already made it? I'm not liking this game. What if he doesn't want to wake up?",
+    "direction": "a grown woman, low and dark in the chest, quiet, dry, quick-minded, blunt, she wants the answer and does not care if you like her, amused against her will, hiding that she is hurt, breath in the tone, open throat, nothing nasal, staying low even on the questions, soft American accent",
+    "tagged": "[a breath of a laugh, she thinks she misheard] Spiders? [now she knows she didn't] What do you mean, spiders? [pause] [testing it, a little sly] Who's in charge of you then? [long pause] [slowly, she has seen the trap] Is it really a choice [short pause] if you've already made it? [pause] [dry, under her breath] I'm not liking this game. [long pause] [the guard drops, very quiet, she means herself] What if he doesn't want to wake up?"
+  },
+  "KG1": {
+    "text": "Spiders? What do you mean, spiders? Is it really a choice, if you've already made it? I don't know what that means. What if he doesn't want to wake up? Why?",
+    "direction": "soft and low, breathy, natural, distant, thoughtful, as if remembering this long afterwards, a young woman of twenty-three alone for days, close and quiet, curious in spite of herself, tender underneath, nothing nasal, no emphasis, hardly any accent",
+    "tagged": "[soft chuckle] Spiders? [softly baffled] What do you mean, spiders? [long pause] [softer, thinking] Is it really a choice, if you've already made it? [long pause] [quiet, honest] I don't know what that means. [long pause] [to herself] What if he doesn't want to wake up? [long pause] [a breath] Why?"
+  },
+  "KG2": {
+    "text": "Spiders? What do you mean, spiders? Is it really a choice, if you've already made it? I don't know what that means. What if he doesn't want to wake up? Why?",
+    "direction": "soft and low, breathy, natural, distant, thoughtful, as if remembering this long afterwards, a young woman of twenty-three alone for days, close and quiet, curious in spite of herself, tender underneath, nothing nasal, no emphasis, the faintest American accent",
+    "tagged": "[soft chuckle] Spiders? [softly baffled] What do you mean, spiders? [long pause] [softer, thinking] Is it really a choice, if you've already made it? [long pause] [quiet, honest] I don't know what that means. [long pause] [to herself] What if he doesn't want to wake up? [long pause] [a breath] Why?"
+  },
+  "KX": {
+    "text": "Spiders? What do you mean, spiders? Who's in charge of you then? I have to. It's my job. Let's wargame this. Is it really a choice if you've already made it? I'm not liking this game.",
+    "direction": "brisk, forward, a young woman who acts first and thinks while she is moving, quick, direct, dry, low soft voice, natural everyday American speech, relaxed, nothing nasal",
+    "tagged": "[a quick, startled laugh] Spiders? [straight back at them] What do you mean, spiders? [pause] [blunt] Who's in charge of you then? [pause] [already moving] I have to. It's my job. Let's wargame this. [pause] [quick, she has spotted the trick] Is it really a choice if you've already made it? [short pause] [dry] I'm not liking this game."
+  },
+  "KY": {
+    "text": "Spiders? What do you mean, spiders? Who's in charge of you then? I have to. It's my job. Let's wargame this. Is it really a choice if you've already made it? I'm not liking this game.",
+    "direction": "dreamy, unhurried, low and breathy, half inside her own head, a young woman of twenty-three remembering this from a long way off, words drifting and trailing away, soft but sure of herself, natural everyday American speech, relaxed, nothing nasal",
+    "tagged": "[a soft breath of a laugh] Spiders? [long pause] [wondering] What do you mean, spiders? [long pause] [quietly curious] Who's in charge of you then? [long pause] [simply, already decided] I have to. [pause] It's my job. [pause] [a private smile] Let's wargame this. [long pause] [drifting, thinking aloud] Is it really a choice [short pause] if you've already made it? [long pause] [almost to herself] I'm not liking this game."
+  },
+  "KZ1": {
+    "text": "Spiders? What do you mean, spiders? Who's in charge of you then? I have to. It's my job. Let's wargame this. Is it really a choice if you've already made it? I'm not liking this game.",
+    "direction": "dreamy, barely awake, murmuring, as if the words arrive by themselves, slow to answer, low in the chest, breathy, close to the microphone, natural everyday American speech, nothing nasal, nothing performed, no emphasis, a young woman of twenty-three",
+    "tagged": "[murmuring] Spiders? [long pause] What do you mean, spiders? [long pause] [softly] Who's in charge of you then? [long pause] I have to. [pause] It's my job. [long pause] Let's wargame this. [long pause] [drifting] Is it really a choice [pause] if you've already made it? [long pause] [fading] I'm not liking this game."
+  },
+  "KZ2": {
+    "text": "Spiders? What do you mean, spiders? Who's in charge of you then? I have to. It's my job. Let's wargame this. Is it really a choice if you've already made it? I'm not liking this game.",
+    "direction": "dreamy and grounded, remembering a long summer that is over, unhurried, tired in a peaceful way, simple, low in the chest, breathy, close to the microphone, natural everyday American speech, nothing nasal, nothing performed, no emphasis, a young woman of twenty-three",
+    "tagged": "[quietly] Spiders? [long pause] What do you mean, spiders? [long pause] Who's in charge of you then? [long pause] [low] I have to. It's my job. [long pause] Let's wargame this. [long pause] [far away] Is it really a choice if you've already made it? [long pause] [a slow breath out] I'm not liking this game."
+  }
+}
