@@ -13,7 +13,7 @@ from generate import API, MODEL, ROOT, USD_PER_MB, api_key, prepare
 from voices import redact
 
 
-DESIGNED = {"<fish-voice:kat-a>"}   # voices made from our own written briefs; never Box, never a real person
+DESIGNED = {"<fish-voice:kat-a>", "<fish-voice:kat-hailey>", "<fish-voice:waldo-mason>", "<fish-voice:waldo-cody>", "<fish-voice:waldo-liam>"}   # voices designed from written briefs, ours or Fish's own (source: voice_design); never Box, never a real person
 
 
 def main():

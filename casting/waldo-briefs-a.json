@@ -1,0 +1,22 @@
+{
+ "note": "Waldo Zam, Kat's brother. Engineer's briefs, on the director's words of 2026-12-31: '18, autistic, a poet and a mathematician', 'in no way robotic'. Written like Fish's own description of Hailey, Kat's voice, so that the accent matches. No real person is named or imitated.",
+ "line": "If it's a test, we fail by doing nothing. If it's real, we fail worse. I worked it out... but too late. People died before I got brave.",
+ "n": 3,
+ "briefs": [
+  {
+   "name": "brother",
+   "seed": 5101,
+   "instruction": "An American-accented English young man's voice, eighteen years old, from Austin. Quiet, gentle, thoughtful. A light tenor, soft and open, never nasal, with breath in the tone. Shy, but every word is chosen exactly. Natural, everyday conversation with one person he trusts. Not reading, not narrating."
+  },
+  {
+   "name": "poet",
+   "seed": 5102,
+   "instruction": "An American-accented English young man's voice, eighteen years old. A poet who is also a mathematician. A clear, soft, youthful voice, open and unforced, not nasal, not deep. He speaks in short quick runs when an idea catches him and then stops to find the exact word. Full of feeling he keeps to himself. Intimate, natural conversation in a small quiet room."
+  },
+  {
+   "name": "night",
+   "seed": 5103,
+   "instruction": "A young American man of eighteen, talking late at night to a friend. Soft, slightly husky from not having spoken for days, light in pitch, warm, open throat, not nasal. Hesitant, tender, very intelligent. Real conversation, unpolished, ordinary American accent."
+  }
+ ]
+}

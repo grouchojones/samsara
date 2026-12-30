@@ -1,0 +1,100 @@
+{
+  "what": "Chapter 1, whole. 'mix' is the chapter without its ending; 'with_theme' is the finished episode",
+  "locked": "2026-12-30",
+  "director": "yes i will keep all of that. ppm and send to transistor please",
+  "replaces": "the version locked and published on 2026-12-29 (casting/ch1-locked-2026-12-29.json), and casting/ch1-locked-2026-12-27.json before it",
+  "mix": "takes/2026-12-30-ch1-whole-o/Chapter One - Kat Zam.wav",
+  "sha256": "088484ec6b70b96b95323a0f786e85f796d68f5a36268ba8935c52d7e17624b0",
+  "length": "6:54.7",
+  "true_peak_dbtp": -2.62,
+  "section_a": {
+    "mix": "takes/2026-12-29-ch1-section-a-mix-d/Section A - the ship, the girl, the night.wav",
+    "sha256": "b155a67b0f5020a08d27429b71256a4874f3a1d60d337151ac606682d31404a1",
+    "build": "takes/2026-12-29-ch1-section-a-mix-d/build.py",
+    "takes": {
+      "A2": "takes/2026-12-29-ch1-a-plied/A2S.wav (the same take, one 18.5 ms break in \"plied\" closed)",
+      "A3, A4": "takes/2026-12-29-ch1-a-cuts-c/",
+      "credit": "takes/2026-12-27-ch1-a-lift-b/"
+    },
+    "respell": [
+      "direction/respell-ch1.json",
+      "direction/respell-ch1-wildcat-b.json",
+      "direction/respell-ch1-title-c.json"
+    ],
+    "units": "script/auditions/ch1-section-a.json (A2D, A3C, A4H, A5N)"
+  },
+  "section_b": {
+    "mix": "takes/2026-12-30-ch1-section-b-mix-j/Section B - Psych.wav",
+    "sha256": "6b6c8060a398c6b395fce6928c37c32f2619f5090d6573e5a7a1cc3a157a1185",
+    "build": "takes/2026-12-30-ch1-section-b-mix-j/build.py",
+    "units": "script/auditions/ch1-section-b.json (B5W, B5Y, B6J, B7G new), script/auditions/scene-spiders.json (Kat), script/auditions/psych-b-experiment.json",
+    "psych": "takes/2026-12-29-ch1-psych-lines-e/our-eased.wav",
+    "kat": "takes/2026-12-30-kat-scene-us/spiders-us-t04.wav (all three lines; treatment in casting/kat.json, voice_now)",
+    "box_new": {
+      "sleepwalking Kat": "takes/2026-12-30-ch1-b-B5W-a/B5W-t03.wav",
+      "She was frightened of nothing.": "takes/2026-12-30-ch1-b-B5Y-a/B5Y-t01.wav",
+      "butterfly blue": "takes/2026-12-30-ch1-b-B6J/B6J-t02.wav",
+      "Outside": "takes/2026-12-30-ch1-b-B7G/B7G-t04.wav"
+    }
+  },
+  "cast": {
+    "P1": {
+      "at": "0:26.9",
+      "voice": -24.0,
+      "ship": -37.7
+    },
+    "K1": {
+      "at": "0:45.7",
+      "voice": -22.5,
+      "ship": -31.5
+    },
+    "K3": {
+      "at": "0:48.8",
+      "voice": -24.2,
+      "ship": -31.7
+    },
+    "P2": {
+      "at": "3:03.1",
+      "voice": -24.0,
+      "ship": -40.9
+    },
+    "K2": {
+      "at": "3:09.8",
+      "voice": -32.5,
+      "ship": -34.3
+    },
+    "P3": {
+      "at": "3:16.9",
+      "voice": -35.6,
+      "ship": -39.5
+    }
+  },
+  "times": {
+    "P1": "3:36.4",
+    "K1": "3:55.2",
+    "K3": "3:58.3",
+    "P2": "6:12.6",
+    "K2": "6:19.3",
+    "P3": "6:26.4",
+    "rooms": "4:31.3",
+    "abyss": "5:47.0",
+    "ends": "6:27.5"
+  },
+  "join": "3:10.5",
+  "with_theme": {
+    "mix": "takes/2026-12-30-ch1-whole-p/Chapter One - Kat Zam.wav",
+    "sha256": "470d513572c1440881d60127ed99277bd08e4bd3a72736b66c5ec176fbc96487",
+    "build": "takes/2026-12-30-ch1-whole-p/build.py",
+    "length": "8:38.9",
+    "ending": "the theme alone, no spoken credits; it enters at 6:40.9"
+  },
+  "publish": {
+    "mp3": "takes/2026-12-30-ch1-publish/escape-from-samsara-chapter-one.mp3",
+    "sha256": "d23960dd38b09a30d519db0569ea8664b6b93721d2039c9c816ca153d2488d60",
+    "transcript": "takes/2026-12-30-ch1-publish/escape-from-samsara-chapter-one.srt",
+    "transistor_episode": 3865118,
+    "url": "https://share.transistor.fm/s/68febad7",
+    "status": "live 2026-12-30, checked against the MP3; the subtitles on Transistor are still the earlier ones until the director uploads the new file"
+  },
+  "text_changes": "in script/episodes/ch1-script-v5.md"
+}

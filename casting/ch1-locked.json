@@ -1,10 +1,10 @@
 {
   "what": "Chapter 1, whole. 'mix' is the chapter without its ending; 'with_theme' is the finished episode",
-  "locked": "2026-12-30",
-  "director": "yes i will keep all of that. ppm and send to transistor please",
-  "replaces": "the version locked and published on 2026-12-29 (casting/ch1-locked-2026-12-29.json), and casting/ch1-locked-2026-12-27.json before it",
-  "mix": "takes/2026-12-30-ch1-whole-o/Chapter One - Kat Zam.wav",
-  "sha256": "088484ec6b70b96b95323a0f786e85f796d68f5a36268ba8935c52d7e17624b0",
+  "locked": "2026-12-31",
+  "director": "yes, lock it, ppm and send to transistor",
+  "replaces": "the version locked and published on 2026-12-30 (casting/ch1-locked-2026-12-30.json); earlier ones in casting/ch1-locked-2026-12-29.json and -2026-12-27.json",
+  "mix": "takes/2026-12-31-ch1-whole-a/Chapter One - Kat Zam.wav",
+  "sha256": "6b6f3b6cefe676f604cad10b19ff6b808b43699d334b03deb3f6f0416fb5aeed",
   "length": "6:54.7",
   "true_peak_dbtp": -2.62,
   "section_a": {
@@ -24,12 +24,16 @@
     "units": "script/auditions/ch1-section-a.json (A2D, A3C, A4H, A5N)"
   },
   "section_b": {
-    "mix": "takes/2026-12-30-ch1-section-b-mix-j/Section B - Psych.wav",
-    "sha256": "6b6c8060a398c6b395fce6928c37c32f2619f5090d6573e5a7a1cc3a157a1185",
-    "build": "takes/2026-12-30-ch1-section-b-mix-j/build.py",
-    "units": "script/auditions/ch1-section-b.json (B5W, B5Y, B6J, B7G new), script/auditions/scene-spiders.json (Kat), script/auditions/psych-b-experiment.json",
+    "mix": "takes/2026-12-31-ch1-section-b-mix-a/Section B - Psych.wav",
+    "sha256": "f0eb0e81d083e1e29101ebf5eb26a6d2eafca5fb527e76dc4a3d63987eb5b814",
+    "build": "takes/2026-12-31-ch1-section-b-mix-a/build.py",
+    "units": "script/auditions/ch1-section-b.json, script/auditions/kat-library.json (Kat), script/auditions/psych-b-experiment.json",
     "psych": "takes/2026-12-29-ch1-psych-lines-e/our-eased.wav",
-    "kat": "takes/2026-12-30-kat-scene-us/spiders-us-t04.wav (all three lines; treatment in casting/kat.json, voice_now)",
+    "kat": {
+      "Spiders? What do you mean, spiders?": "takes/2026-12-31-kat-hailey-a/H1-t02.wav",
+      "Spiders.": "takes/2026-12-31-kat-hailey-spiders/H2-t04.wav",
+      "voice": "<fish-voice:kat-hailey>, 1.5 semitones lower; casting/kat.json, voice_now"
+    },
     "box_new": {
       "sleepwalking Kat": "takes/2026-12-30-ch1-b-B5W-a/B5W-t03.wav",
       "She was frightened of nothing.": "takes/2026-12-30-ch1-b-B5Y-a/B5Y-t01.wav",
@@ -45,7 +49,7 @@
     },
     "K1": {
       "at": "0:45.7",
-      "voice": -22.5,
+      "voice": -23.2,
       "ship": -31.5
     },
     "K3": {
@@ -82,19 +86,19 @@
   },
   "join": "3:10.5",
   "with_theme": {
-    "mix": "takes/2026-12-30-ch1-whole-p/Chapter One - Kat Zam.wav",
-    "sha256": "470d513572c1440881d60127ed99277bd08e4bd3a72736b66c5ec176fbc96487",
-    "build": "takes/2026-12-30-ch1-whole-p/build.py",
+    "mix": "takes/2026-12-31-ch1-whole-b/Chapter One - Kat Zam.wav",
+    "sha256": "16696f8ec65d9178e738a01bdb04d528092b9a1c63b68cb631a687e8d460c310",
+    "build": "takes/2026-12-31-ch1-whole-b/build.py",
     "length": "8:38.9",
     "ending": "the theme alone, no spoken credits; it enters at 6:40.9"
   },
   "publish": {
-    "mp3": "takes/2026-12-30-ch1-publish/escape-from-samsara-chapter-one.mp3",
-    "sha256": "d23960dd38b09a30d519db0569ea8664b6b93721d2039c9c816ca153d2488d60",
-    "transcript": "takes/2026-12-30-ch1-publish/escape-from-samsara-chapter-one.srt",
+    "mp3": "takes/2026-12-31-ch1-publish/escape-from-samsara-chapter-one.mp3",
+    "sha256": "f1e0c4cbc41f7747a5501f44def9a424a16ff55ce09c6b109fc69882317afce5",
+    "transcript": "takes/2026-12-31-ch1-publish/escape-from-samsara-chapter-one.srt",
     "transistor_episode": 3865118,
     "url": "https://share.transistor.fm/s/68febad7",
-    "status": "live 2026-12-30, checked against the MP3; the subtitles on Transistor are still the earlier ones until the director uploads the new file"
+    "status": "live 2026-12-31, checked against the MP3; subtitles: the words are the same as on 30 December and the timings within 0.2 s, so either day's file fits; the director uploads it by hand"
   },
   "text_changes": "in script/episodes/ch1-script-v5.md"
 }
