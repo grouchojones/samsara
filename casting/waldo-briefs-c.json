@@ -1,0 +1,17 @@
+{
+ "note": "Waldo, round c. On the director's words of 2026-12-31 about Waldo 2 in the mess hall: 'waldo too smooth, too full - he sounds as old as atomic'. Still a baritone. No real person is named or imitated.",
+ "line": "That's offensive. They're ambush predators. They lie in wait and eat your face. I read about it. Is there any bread? I'm eighteen, I need to eat.",
+ "n": 3,
+ "briefs": [
+  {
+   "name": "lanky",
+   "seed": 5501,
+   "instruction": "An American-accented English young man's voice, just eighteen, from Austin. A boy whose voice has only recently dropped: a thin, light baritone, a bit dry and uneven, not smooth, not rich, with small cracks at the edges. Mumbles a little. Disinterested, mild, very clever, his mind on something else. Ordinary everyday talk while looking for food. Not reading, not narrating."
+  },
+  {
+   "name": "nerd",
+   "seed": 5502,
+   "instruction": "A teenage American mathematician of eighteen. Low but slight voice, narrow chest, a little scratchy, unpolished, awkward rhythm, no warmth put on. He states facts mildly, without looking up. Clearly a boy and not a grown man. Real conversation with his older sister in a kitchen."
+  }
+ ]
+}

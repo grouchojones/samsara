@@ -1,0 +1,56 @@
+{
+  "role": "Atomic Benelli",
+  "status": "cast 2026-12-31: RP Atomic 2",
+  "character": "A Po from Polota, Kat's ex, an instructor at the War School on Fluxor. A man in his late twenties, English RP. \"a narcissist, on the face of it. cold. but more complex then just that\". Exceptionally intelligent (Groucho, 2026-12-31)",
+  "voice": "<fish-voice:atomic-rupert>",
+  "source": "Fish library, \"Rupert\" by Fish Official, designed from a written description; no real person",
+  "recipe": {
+    "design_clip": "takes/2026-12-31-atomic-design-c/glass-3.wav",
+    "brief": "casting/atomic-briefs-c.json, glass",
+    "tool": "pipeline/generate_ref.py with unit AR (takes/2026-12-31-siblings-lines/rp.json)",
+    "reference_performance": "takes/2026-12-31-atomic-rp-g3/AR-t03.wav",
+    "treatment": "none; 3 dB under Kat and a little further back (takes/2026-12-31-mess-listen-i/build.py)",
+    "check": "measure the r in 'are' on every take: F3 above about 2400 Hz is British"
+  },
+  "ruled_out": "two voices from casting/atomic-briefs-a.json (officer-1, blade-2)",
+  "director": [
+    {
+      "date": "2026-12-31",
+      "heard": "takes/2026-12-31-mess-listen-b",
+      "words": "3 is the best atomic. and those were too fast! much better, but unnatural"
+    },
+    {
+      "date": "2026-12-31",
+      "heard": "takes/2026-12-31-mess-listen-d",
+      "words": "that speed is quite good. we could slow waldo down a touch. kat's speed is perfect. and it was all too dramatic - overacted. there are three old friends, sparring. atomic in particular is vehement when he must be ironic. always ironic. he knows 'aboriginal' is offensive and waldo knows he knows. waldo is smarter than everyone. he typically sounds disinterested."
+    },
+    {
+      "date": "2026-12-31",
+      "heard": "takes/2026-12-31-mess-listen-f",
+      "words": "3 is best"
+    },
+    {
+      "date": "2026-12-31",
+      "heard": "takes/2026-12-31-mess-listen-g",
+      "words": "3 is best. but atomic is still too plummy, too dramatic. he is cold, distant, rude. like some spy"
+    },
+    {
+      "date": "2026-12-31",
+      "heard": "takes/2026-12-31-mess-listen-h",
+      "words": "3 is good but american. now we have 3 americans / rp but not plummy"
+    },
+    {
+      "date": "2026-12-31",
+      "heard": "takes/2026-12-31-mess-listen-i",
+      "words": "RP Atomic 2 is quite good. we can work with that. the acting in those takes is wooden but that's just direction."
+    }
+  ],
+  "play": "RP but not plummy; cold, distant, rude, like some spy; ironic, never vehement",
+  "recipe_until_2026-12-31": {
+    "tool": "pipeline/generate_scene.py with his scene partners; reference clip takes/2026-12-31-atomic-rupert/AT-t02.wav",
+    "direction": "English RP, cold, quick, arch, a wound underneath that he hides",
+    "treatment": "3 dB under Kat, -3 dB at 170 Hz, a little further back",
+    "reference_for_dialogue": "takes/2026-12-31-atomic-drier/AD-t04.wav"
+  },
+  "reference_performance": "takes/2026-12-31-ch3-open-atomic/AS-t01.wav"
+}

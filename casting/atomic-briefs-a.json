@@ -1,0 +1,17 @@
+{
+ "note": "Atomic Benelli. Engineer's briefs, on the director's words of 2026-12-31: 'make atomic english rp', 'a man in his late twenties. a narcissist, on the face of it. cold. but more complex then just that'. No real person is named or imitated.",
+ "line": "I know perfectly well what a spider is. Who's the girl? No, don't tell me, I'm sure it's terribly sad. Do what, exactly? With whom?",
+ "n": 3,
+ "briefs": [
+  {
+   "name": "blade",
+   "seed": 5301,
+   "instruction": "An English man's voice, twenty-eight years old, received pronunciation, expensively educated. A light, elegant baritone, cool and precise, quick, amused at his own cleverness. He never raises his voice. Underneath, something wounded that he will not admit to. Natural, fast conversation with people he once knew well. Not reading, not narrating."
+  },
+  {
+   "name": "officer",
+   "seed": 5302,
+   "instruction": "A young English officer and instructor of twenty-eight, received pronunciation. Cold, handsome voice, clipped and quick, dry irony, very sure of himself and secretly not. Smooth, clear, open tone, not nasal, not old-fashioned, not a stage villain. Real, rapid talk across a table."
+  }
+ ]
+}
