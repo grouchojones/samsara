@@ -1,0 +1,37 @@
+{
+  "what": "Chapter 3, the opening: the mess hall, to the end of the chapter credit and theme",
+  "locked": "2026-12-31",
+  "director": [
+    "this take is *great* - i really enjoy this craft",
+    "yes lock",
+    "the voices are very good now. three distinct personalities"
+  ],
+  "mix": "takes/2026-12-31-ch3-open-mix-e/Chapter Three - Spiders, opening.wav",
+  "sha256": "c2573a649503742f344c8ed548e6b4e110e8886b484cba77b05ba4dead1abcad",
+  "length": "2:34.5",
+  "build": "takes/2026-12-31-ch3-open-mix-e/build.py",
+  "script": "script/episodes/ch3-script-v1.md",
+  "units": "script/auditions/ch3-opening.json",
+  "takes": {
+    "BOX": {
+      "eyebrow": "takes/2026-12-31-ch3-open-box-e/BA5-t02.wav",
+      "Waldo, starfruit, the girl": "takes/2026-12-31-ch3-open-box-e/B5S-t03.wav",
+      "Atomic's past": "takes/2026-12-31-ch3-open-box-d/BC3-t02.wav",
+      "the most Waldo had said": "takes/2026-12-31-ch3-open-box-d/BD3-t01.wav",
+      "credit": "takes/2026-12-31-ch3-open-box-c/T3-t04.wav"
+    },
+    "ATOMIC": {
+      "first three lines": "takes/2026-12-31-ch3-open-atomic/AS-t01.wav",
+      "Who are?": "takes/2026-12-31-ch3-open-who-b/AX-t01.wav"
+    },
+    "KAT": "takes/2026-12-31-messdrier-rupert/rupert-t04.wav (Arachnids)",
+    "WALDO": "takes/2026-12-31-ch3-open-waldo-b/WS3-t01.wav"
+  },
+  "levels_lufs": {
+    "box": -20.9,
+    "kat": -23,
+    "atomic": "-26; Who are? -22",
+    "waldo": -28
+  },
+  "open": "nothing in this section; the next begins where the ship returns"
+}

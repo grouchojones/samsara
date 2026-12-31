@@ -1,7 +1,7 @@
 {
   "role": "Waldo Zam",
-  "status": "chosen 2026-12-31; still to be heard in a scene with Kat",
-  "character": "Kat's brother. Eighteen, autistic, a poet and a mathematician, \"a bit like a young me\", \"in no way robotic\", a baritone (Groucho, 2026-12-31). The episode map says sixteen",
+  "status": "cast 2026-12-31",
+  "character": "Kat's brother. Eighteen, autistic, a poet and a mathematician, \"a bit like a young me\", \"in no way robotic\", a baritone (Groucho, 2026-12-31). Eighteen is confirmed for the audio; the novel (Ch 3) and the episode map say sixteen. Exceptionally intelligent, quick",
   "design": {
     "briefs": "casting/waldo-briefs-b.json",
     "candidate": "bari-2",
@@ -13,10 +13,11 @@
     "tool": "pipeline/generate_ref.py (or generate_scene.py with a partner), the design clip as the reference",
     "reference_text": "If it's a test, we fail by doing nothing. If it's real, we fail worse. I worked it out... but too late. People died before I got brave.",
     "direction": "a young man of eighteen, a poet and a mathematician, exact with words, feeling far more than he shows, quiet, natural everyday American speech, talking to one person he has decided to trust, not performing, not a robot; and a thought to play for every line",
-    "treatment": "none",
-    "never": "flat, monotone or robotic"
+    "treatment": "1.5 semitones lighter (shape(v,-1.5)) and -3 dB at 170 Hz: takes/2026-12-31-mess-listen-g/build.py",
+    "never": "flat, monotone or robotic",
+    "reference_for_dialogue": "the design clip, with the direction of WY: just eighteen, a boy, thin light baritone, dry and uneven, mumbling a little, disinterested, unhurried"
   },
-  "reference_performance": "takes/2026-12-31-waldo-baritone-listen/Waldo 2.wav",
+  "reference_performance": "takes/2026-12-31-ch3-open-waldo-b/WS3-t01.wav",
   "ruled_out": [
     "Fish library Mason, Cody, Liam: \"none of those is quite right\"",
     "made from Hailey, lowered: \"they both sound highly processed\""
@@ -30,6 +31,32 @@
       "date": "2026-12-31",
       "heard": "takes/2026-12-31-waldo-baritone-listen",
       "words": "Waldo 2"
+    },
+    {
+      "date": "2026-12-31",
+      "words": "waldo is 18. \"the same age as ke2\" is how it will seem"
+    },
+    {
+      "date": "2026-12-31",
+      "heard": "takes/2026-12-31-mess-listen-d",
+      "words": "that speed is quite good. we could slow waldo down a touch. kat's speed is perfect. and it was all too dramatic - overacted. there are three old friends, sparring. atomic in particular is vehement when he must be ironic. always ironic. he knows 'aboriginal' is offensive and waldo knows he knows. waldo is smarter than everyone. he typically sounds disinterested."
+    },
+    {
+      "date": "2026-12-31",
+      "heard": "takes/2026-12-31-mess-listen-g",
+      "words": "3 is best"
+    },
+    {
+      "date": "2026-12-31",
+      "heard": "takes/2026-12-31-mess-listen-i",
+      "words": "waldo is good now but way too loud. waldo is softly spoken. not whispery. dreamy. the speed is good for all of them now."
+    },
+    {
+      "date": "2026-12-31",
+      "heard": "takes/2026-12-31-ch3-open-mix-b",
+      "words": "i want to return waldo to being 16. for symmetry"
     }
-  ]
+  ],
+  "play": "softly spoken, not whispery, dreamy; disinterested; smarter than everyone",
+  "age": "sixteen (2026-12-31, \"i want to return waldo to being 16 for symmetry\": Ke2 turns sixteen in the Prelude)"
 }

@@ -1,0 +1,17 @@
+{
+ "note": "Atomic Benelli, round d. The director, 2026-12-31: Cold Atomic 3 'is good but american'; 'rp but not plummy'. No real person is named or imitated.",
+ "line": "I know what a spider is. What do you want? No, I'm not asking. I can't stay long, and I don't much care. Ask her. I know exactly who you are.",
+ "n": 3,
+ "briefs": [
+  {
+   "name": "crisp",
+   "seed": 5701,
+   "instruction": "A British man of twenty-eight, English Received Pronunciation, non-rhotic. Crisp, clean, precise consonants, light and lean in tone, never plummy, never fruity, no boom. Cold, distant, rude, very intelligent. Quiet and natural, speaking to one person across a small room. Small range, nothing emphasised, no performance."
+  },
+  {
+   "name": "steel",
+   "seed": 5702,
+   "instruction": "A young English intelligence officer, late twenties, British RP accent, non-rhotic. A thin, hard, clear voice with an edge of steel, dry and unresonant, not posh, not theatrical. Withdrawn, contemptuous, economical. Low volume, even, quick to finish, real conversation."
+  }
+ ]
+}

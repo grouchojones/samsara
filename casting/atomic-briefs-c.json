@@ -1,0 +1,22 @@
+{
+ "note": "Atomic Benelli, round c. On the director's words of 2026-12-31 about Rupert: 'still too plummy, too dramatic. he is cold, distant, rude, like some spy'. No real person is named or imitated.",
+ "line": "I know what a spider is. Who's she? No. I don't need the history. Do what? Then say so. You're wasting my time, and yours is worth less.",
+ "n": 3,
+ "briefs": [
+  {
+   "name": "cold",
+   "seed": 5601,
+   "instruction": "An English intelligence officer, twenty-eight. Modern neutral southern English accent, not posh, not theatrical. Cold, distant, rude. A hard, lean, low voice with very little resonance and very little melody. He says the least he can, quietly, without warmth and without interest, and stops. Real speech in a small room. Not an actor, not a presenter, not a narrator."
+  },
+  {
+   "name": "spy",
+   "seed": 5602,
+   "instruction": "A young English spy, late twenties, plain educated English accent. Withdrawn and watchful, contempt he does not bother to hide. Quiet, dry, tight-jawed, even, close to a murmur. Short flat statements, nearly monotone, quick to finish. No charm, no richness in the tone, no performance."
+  },
+  {
+   "name": "glass",
+   "seed": 5603,
+   "instruction": "An Englishman of twenty-seven, ex-military instructor, contemporary English accent. Light, hard, thin voice like cold glass. Dismissive, bored, precise, distant, as if speaking from the far side of a closed door. Small range, low volume, no emphasis on anything. Ordinary unprojected talk."
+  }
+ ]
+}

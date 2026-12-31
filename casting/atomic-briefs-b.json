@@ -1,0 +1,17 @@
+{
+ "note": "Atomic Benelli, round b. On the director's words of 2026-12-31 about Rupert: 'a little too much rp. he sounds far too polished, too loud, too plummy, like a radio presenter. he needs to be drier'. No real person is named or imitated.",
+ "line": "Yes, I know what a spider is. So who's the girl? Right. Do what, exactly? No, go on, I'm listening. I'm always listening.",
+ "n": 3,
+ "briefs": [
+  {
+   "name": "dry",
+   "seed": 5401,
+   "instruction": "A young Englishman of twenty-eight, modern southern English accent, educated but ordinary, how clever people in London actually talk now. A thin, dry, light voice with little resonance, quiet, half swallowed, said out of the side of the mouth. Bored, ironic, very quick mind. Talking to old friends across a kitchen table. Unpolished, not a presenter, not an actor, not posh."
+  },
+  {
+   "name": "wry",
+   "seed": 5402,
+   "instruction": "An Englishman in his late twenties, contemporary neutral English accent. Dry as paper, low volume, close-mouthed, a slightly rough edge, small range, everything thrown away. Deadpan irony. He sounds tired of being the cleverest person he knows. Private, real conversation, unpolished and unrehearsed."
+  }
+ ]
+}

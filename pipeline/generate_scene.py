@@ -13,7 +13,7 @@ from voices import redact
 
 
 def main():
-    ap = argparse.ArgumentParser(); ap.add_argument("scenes", type=Path); ap.add_argument("scene"); ap.add_argument("--label", required=True); ap.add_argument("--takes", type=int, default=1); a = ap.parse_args()
+    ap = argparse.ArgumentParser(); ap.add_argument("scenes", type=Path); ap.add_argument("scene"); ap.add_argument("--label", required=True); ap.add_argument("--takes", type=int, default=1); ap.add_argument("--speed", type=float, default=1.0, help="Fish's own speed control; 1.3 for repartee"); a = ap.parse_args()
     def allowed(x):
         run = ROOT / "takes" / x.relative_to(ROOT / "takes").parts[0]; m = run / "manifest.json"
         if "box-eleven" in run.name: return True
@@ -27,7 +27,7 @@ def main():
         if not all(map(allowed, fs)): sys.exit("refused: designed voices only")
         refs.append([{"audio": f.read_bytes(), "text": c["text"]} for f, c in zip(fs, sc["speakers"][n])]); rec[n] = [{**c, "sha256": hashlib.sha256(f.read_bytes()).hexdigest()} for f, c in zip(fs, sc["speakers"][n])]
     text = "".join(f"<|speaker:{names.index(n)}|>{t}" for n, t in sc["turns"]); key = api_key(); out = ROOT / "takes" / f"{datetime.date.today():%Y-%m-%d}-{a.label}"; out.mkdir(exist_ok=False)
-    body = {"text": text, "temperature": 0.7, "top_p": 0.7, "repetition_penalty": 1.2, "max_new_tokens": 4096, "chunk_length": 300, "normalize": True, "latency": "normal", "format": "wav", "sample_rate": 44100}
+    body = {"text": text, "temperature": 0.7, "top_p": 0.7, "repetition_penalty": 1.2, "max_new_tokens": 4096, "chunk_length": 300, "normalize": True, "latency": "normal", "format": "wav", "sample_rate": 44100, "prosody": {"speed": a.speed, "volume": 0, "normalize_loudness": False}}
     man = {"run": out.name, "tool": "pipeline/generate_scene.py", "scene": a.scene, "speakers": rec, "model": MODEL, "request_body": body, "takes": []}
 
     def one(n):
