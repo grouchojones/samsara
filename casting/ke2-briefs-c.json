@@ -1,0 +1,17 @@
+{
+ "note": "Ke2, round c, after the director's note 'not just a bit otherwordly'. Fully otherworldly: a forest being who happens to speak English. Norwegian accent. Sixteen; wonder and strangeness, never coy or seductive. No real person is named or imitated.",
+ "line": "The wind was better this morning. I walked up to the ridge and back. No, I wasn't cold. I built it myself. Do you want to see?",
+ "n": 3,
+ "briefs": [
+  {
+   "name": "huldra",
+   "seed": 5821,
+   "instruction": "An utterly otherworldly teenage girl with a strong Norwegian accent, like a being from an ancient northern forest who learned human speech by listening to it. Pure, high, silvery, airy voice, with the rising and falling melody of Norwegian, almost sung. Strange rhythm: she lingers on odd words and stops where nobody else would. Fearless, innocent, very old inside. Wonder in everything. Hushed, close, sincere. Not spooky, not a cartoon fairy, not babyish."
+  },
+  {
+   "name": "glass-sky",
+   "seed": 5822,
+   "instruction": "A strange, luminous sixteen-year-old Norwegian girl who seems to come from another world. Strong Norwegian accent with a sing-song lilt. Clear, glassy, weightless voice, floating, with soft breath around each word and sudden plain directness. She speaks as if she hears music nobody else can hear and is translating it. Dreamlike, tender, uncanny calm, unpredictable melody. Real speech, unpolished, not theatrical, not childish."
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "note": "Ke2, round a. Sixteen, one of the first people of Fluxor, a forest aristocrat who builds walking machines. She keeps the Nordic accent. Few words, all of them weighted. Never coy or seductive. No real person is named or imitated.",
+ "line": "The wind was better this morning. I walked up to the ridge and back. No, I wasn't cold. I built it myself. Do you want to see?",
+ "n": 3,
+ "briefs": [
+  {
+   "name": "forest",
+   "seed": 5801,
+   "instruction": "A sixteen-year-old Scandinavian girl speaking fluent English with a clear, natural Nordic accent. Clear, cool, light voice like cold water, steady and level. Self-possessed, watchful, from an old proud family but plain in her manner. Says little and means it. Dry humour far below the surface. Everyday conversation, not reading, not breathy, not girlish, not cute."
+  },
+  {
+   "name": "maker",
+   "seed": 5802,
+   "instruction": "A teenage girl from the far north, a builder of machines, speaking English with a light Norwegian or Icelandic accent. A slightly husky, grounded, honest voice, a little lower than you expect. Still, brave, curious, a bit shy with people and never with things. Short plain sentences with weight on the last word. Real conversation, unpolished."
+  }
+ ]
+}

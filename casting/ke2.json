@@ -1,0 +1,63 @@
+{
+  "role": "Ke2",
+  "status": "working choice 2026-12-31, on trial in Chapter 3 section 2; not locked",
+  "character": "Sixteen, Pursang, of the first people of Fluxor. Nordic accent (Norwegian). Otherworldly, kooky, offbeat, dreamy; reserved and demure, so that her later powers stand out. A real girl in a strange place, never a doll. Never sexualized; she may be called beautiful.",
+  "voice": "<fish-voice:ke2-tuva>",
+  "source": "Fish library, \"Tuva\" by Fish Official (source: voice_design, a designed voice, no real person), mixed with one clip of <fish-voice:kat-hailey> on the way to the first reference",
+  "recipe": {
+    "tool": "pipeline/generate_ref.py",
+    "references": [
+      {
+        "file": "takes/2026-12-31-ke2-norse-31/KY-t01.wav",
+        "text": "By those spiders? I'm surprised you know. I don't even know what that is. My sister's a Po soldier. They're Earth technology. But I made them. They're mine. I'm no engineer. Help me?",
+        "sha256": "06bf7aebf8626602e62a407340333b46e1a8c2e7b40aaf8d810073b01b69dd5a"
+      },
+      {
+        "file": "takes/2026-12-31-ke2-tuva-norsk/NO-t01.wav",
+        "text": "Vinden var bedre i morges. Jeg gikk opp til åsen og tilbake igjen. Nei, jeg frøs ikke. Jeg har bygget den selv. Vil du se?",
+        "sha256": "6164da1ff64478320a46d5c2bd9a1cc0fbf3b16fc2530e12b4ebb0f742bcdb4d"
+      }
+    ],
+    "how_the_first_reference_was_made": "generate_ref.py with four clips: ke2-shy-a/KT-t04, ke2-real-tuva/KX-t03, ke2-tuva-norsk/NO-t01 and kat-hailey-a/H9-t01",
+    "direction": "a reserved, demure Norwegian teenager speaking English with a strong natural Norwegian accent; quiet, gentle, dreamy, inward; soft-spoken and even, no word stressed, small gentle changes of pitch, everything underplayed; a real person talking quietly to someone close by, human and relaxed, natural pace, not whispering",
+    "tagged_example": "[quiet, dreamy] By those spiders? [pause] [softly] I’m surprised you know. [the faintest breath of a laugh] I don’t even know what that is. [pause] [reserved] My sister’s a Po soldier. [pause] They’re Earth technology. [quietly, almost to herself] But I made them. They’re mine. [pause] [soft, plain] I’m no engineer. [pause] [shy, quiet] Help me?",
+    "treatment": "none: raising or shrinking her makes \"a doll\", slowing her makes \"some mad robot\"",
+    "in_the_mix": "6 dB under Kat, a little more of the room than the others"
+  },
+  "reference_performance": "takes/2026-12-31-ke2-demure/KZ-t01.wav",
+  "reference_sha256": "ff81f83cb7d85a2e2f92b4cac926f75ac7954bc634763299d0704e7f505267f8",
+  "director": [
+    {
+      "date": "2026-12-31",
+      "words": "i always wanted ke2 to sound nordic"
+    },
+    {
+      "date": "2026-12-31",
+      "words": "not just a bit otherwordly"
+    },
+    {
+      "date": "2026-12-31",
+      "words": "she is kooky, offbeat, distant"
+    },
+    {
+      "date": "2026-12-31",
+      "words": "sparky. not on sedatives. not slow. natural variation"
+    },
+    {
+      "date": "2026-12-31",
+      "words": "way too forward. this is a young girl, in a strange environment"
+    },
+    {
+      "date": "2026-12-31",
+      "words": "the keyword is dreamy"
+    },
+    {
+      "date": "2026-12-31",
+      "words": "just a bit quieter, not so emphatic. this is a reserved, demure girl. which is what makes her later powers stand out. not dynamic in her speech. dreamy"
+    },
+    {
+      "date": "2026-12-31",
+      "words": "23 is pretty close. lets run with that we can see how it sounds in action"
+    }
+  ]
+}

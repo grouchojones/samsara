@@ -1,0 +1,17 @@
+{
+ "note": "Ke2, round d, after the director's note: 'she is kooky, offbeat, distant. she should speak slowly. and none that nasal.' Norwegian, slow, open-throated. Sixteen; never coy or seductive. No real person is named or imitated.",
+ "line": "The wind was better this morning. I walked up to the ridge and back. No, I wasn't cold. I built it myself. Do you want to see?",
+ "n": 3,
+ "briefs": [
+  {
+   "name": "moonmoth",
+   "seed": 5831,
+   "instruction": "A kooky, offbeat, distant Norwegian girl of sixteen, speaking English very slowly with a strong Norwegian accent. Open throat, relaxed jaw, round, soft, airy, full tone resonating in the mouth and chest, completely free of nasality. Drifting, absent, amused by private thoughts, pausing in odd places, then blunt. Eccentric and sincere, a low-key oddball. Not cute, not sing-song cartoon, not reading."
+  },
+  {
+   "name": "lichen",
+   "seed": 5832,
+   "instruction": "A dreamy eccentric teenage girl from the Norwegian fjords, strong Norwegian accent. Warm, breathy, hollow, flute-like voice with an open, yawning quality and dark round vowels, never nasal, never pinched, never bright. Extremely slow, long silences, unexpected emphasis. Her attention is elsewhere, as if talking to a tree. Deadpan, strange, gentle, natural speech."
+  }
+ ]
+}
