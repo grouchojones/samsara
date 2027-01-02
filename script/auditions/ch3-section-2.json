@@ -1,0 +1,68 @@
+{
+ "S1": {
+  "text": "Kat was saying. The ship added glyphs showing the type and quantity of seeds in each section. There were hundreds of sections.",
+  "direction": "speaking directly to one person across a small table, low and grounded, full voice from the chest, certain, every word meant, laconic, relaxed, dry to a fault but expressive underneath, clear diction, every s clean, quietly, in no hurry at all, setting the scene, plain, a little taken with the size of it"
+ },
+ "S2": {
+  "text": "Waldo muttered, turning the dials on the drinks machine. Kat nodded. The Seed King plied the interstellar trade routes, collecting seedstock, selling what was in store, like a bee. From Zz the seeds would ripple into the region of space called the Splinter.",
+  "direction": "speaking directly to one person across a small table, low and grounded, full voice from the chest, certain, every word meant, laconic, relaxed, dry to a fault but expressive underneath, clear diction, every s clean, quietly, in no hurry at all, fond of the boy and not saying so, then a storyteller with a map in her head"
+ },
+ "S3": {
+  "text": "This from the girl. She was sitting up now, behind a cloud of white-blonde dreadlocks that hinted at bioengineering. A Pursang, from Atwusk'niges, the vertical forest — one of Fluxor’s indigenous people, fierce and strange. Kat had never seen dreads so healthy. She felt a pang of envy. With her red hair and disgruntled appearance no one would ever call Kat beautiful.",
+  "direction": "speaking directly to one person across a small table, low and grounded, full voice from the chest, certain, every word meant, laconic, relaxed, dry to a fault but expressive underneath, clear diction, every s clean, quietly, in no hurry at all, quiet admiration for the girl, fierce and strange is her own opinion because she knows these people, then dry sympathy for Kat"
+ },
+ "S4": {
+  "text": "Waldo’s eyes narrowed at that, then he went back to his drink. Kat saw, and shook her head. A cook, already out of her depth. She’d studied tactics. Patterns she couldn’t help seeing everywhere now — the ebb and flow of battlefield energy. She wished she could stop. Waldo was different. He always knew the answer straight away. A real war was coming, on Zz.",
+  "direction": "speaking directly to one person across a small table, low and grounded, full voice from the chest, certain, every word meant, laconic, relaxed, dry to a fault but expressive underneath, clear diction, every s clean, quietly, in no hurry at all, growing quieter and more serious, nothing leaned on, the last sentence plain and still, a fact she has known all along"
+ },
+ "SK": {
+  "text": "This spacecraft is arrayed along a dorsal spine. Along it are bins. The spine is blocked. By an ecosystem. I have to. It’s my job. Let’s wargame this.",
+  "direction": "brisk and forward but easy, smooth connected everyday speech, words running together, thinking as she talks, low, a young woman of twenty-three among old friends, an ordinary young American",
+  "tagged": "[explaining, relaxed, drawing in the air] This spacecraft is arrayed along a dorsal spine. [pause] [carrying on] Along it are bins. [long pause] [getting to the point, easy and flowing] The spine is blocked. [long pause] [correcting gently, wry] By an ecosystem. [long pause] [quick, closing the subject] I have to. It’s my job. [already moving] Let’s wargame this."
+ },
+ "SA": {
+  "text": "We have to... what? Clean it?",
+  "direction": "British, English Received Pronunciation, non-rhotic, never plummy, cold, quiet, dry, private, real conversation with people he knows too well, amused by his own rudeness and hiding it, says it and moves on",
+  "tagged": "[British RP, dry, pretending to look for the word] We have to... what? [British RP, faint distaste, deadpan] Clean it?"
+ },
+ "SW": {
+  "text": "A pollinator. The spiders, obviously. They lie in wait and eat your face.",
+  "direction": "American, sixteen, soft-spoken and dreamy but voiced, not whispered, thin light baritone, half somewhere else, kind, no wish to win, talking to family in a kitchen",
+  "tagged": "[softly, to himself, a plain fact, his mind on something else] A pollinator. [long pause] [softly] The spiders, obviously. [pause] They lie in wait and eat your face."
+ },
+ "SK2": {
+  "text": "This spacecraft is arrayed along a dorsal spine. Along it are bins. The spine is blocked. By an ecosystem. I have to. It’s my job. Let’s wargame this.",
+  "direction": "soft and dreamy, low, a little breathy, thinking aloud among old friends in a quiet kitchen, half lost in the picture she is drawing in the air, warm, wry, a young woman of twenty-three, natural everyday American speech, never presenting, never explaining",
+  "tagged": "[dreamy, softly, seeing it as she says it] This spacecraft is arrayed along a dorsal spine. [pause] [quiet wonder] Along it are bins. [long pause] [softer, a small worry] The spine is blocked. [long pause] [quietly, almost fond of it] By an ecosystem. [long pause] [soft, resigned, a half smile] I have to. It’s my job. [pause] [gently, to her brother] Let’s wargame this."
+ },
+ "SK3": {
+  "text": "This spacecraft is arrayed along a dorsal spine. Along it are bins. The spine is blocked. By an ecosystem. I have to. It’s my job. Let’s wargame this.",
+  "direction": "soft and low, breathy, inward, a daydreamer who has not slept well, talking to her brother and two people she trusts, a young woman of twenty-three, an ordinary young American, natural everyday American speech",
+  "tagged": "[soft, dreamy] This spacecraft is arrayed along a dorsal spine. [pause] Along it are bins. [long pause] [quietly] The spine is blocked. [long pause] [wondering] By an ecosystem. [long pause] [softly] I have to. It’s my job. [pause] Let’s wargame this."
+ },
+ "KE1": {
+  "text": "This spacecraft is arrayed along a dorsal spine. Along it are bins.",
+  "direction": "a young woman of twenty-three telling her friends about something that amazes and worries her, expressive, warm, lively eyes, soft voice, her pitch rising and falling with every thought, natural everyday American speech, not loud, not a lecture",
+  "tagged": "[softly excited, sketching it in the air for them, can they see it?] This spacecraft is arrayed along a dorsal spine. [pause] [delighted by the odd word, almost a laugh] Along it are bins."
+ },
+ "KE2": {
+  "text": "The spine is blocked. By an ecosystem.",
+  "direction": "a young woman of twenty-three telling her friends about something that amazes and worries her, expressive, warm, lively eyes, soft voice, her pitch rising and falling with every thought, natural everyday American speech, not loud, not a lecture",
+  "tagged": "[leaning in, here is the trouble] The spine is blocked. [long pause] [wide-eyed, she can hardly believe it herself] By an ecosystem."
+ },
+ "KE3": {
+  "text": "I have to. It’s my job. Let’s wargame this.",
+  "direction": "a young woman of twenty-three telling her friends about something that amazes and worries her, expressive, warm, lively eyes, soft voice, her pitch rising and falling with every thought, natural everyday American speech, not loud, not a lecture",
+  "tagged": "[a rueful little laugh, it is only her] I have to. [pause] [shrugging, half proud, half dismayed] It’s my job. [pause] [brightening, an idea, come on] Let’s wargame this."
+ },
+ "KN1": {
+  "text": "So the ship has a spine. It runs the whole way down. And all along it, there are these bins.",
+  "direction": "a young woman of twenty-three chatting with her friends in a kitchen, telling them about something that amazes and worries her, expressive, warm, lively eyes, soft voice, her pitch rising and falling with every thought, natural everyday American speech, not loud, not a lecture",
+  "tagged": "[softly, sketching it in the air, can they see it?] So the ship has a spine. It runs the whole way down. [warming to it, amused by the odd word] And all along it, there are these bins."
+ },
+ "KN2": {
+  "text": "But the spine’s blocked. By a whole ecosystem.",
+  "direction": "a young woman of twenty-three chatting with her friends in a kitchen, telling them about something that amazes and worries her, expressive, warm, lively eyes, soft voice, her pitch rising and falling with every thought, natural everyday American speech, not loud, not a lecture",
+  "tagged": "[a little grimace, here is the trouble] But the spine’s blocked. [long pause] [wide-eyed, can hardly believe it herself] By a whole [emphasis] ecosystem."
+ }
+}

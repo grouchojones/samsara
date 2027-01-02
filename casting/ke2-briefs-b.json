@@ -1,0 +1,17 @@
+{
+ "note": "Ke2, round b, after the director's note: 'i always wanted ke2 to sound nordic'. West Norwegian this time, lighter and airier, a little otherworldly. Sixteen, plain and self-possessed. Never coy or seductive. No real person is named or imitated.",
+ "line": "The wind was better this morning. I walked up to the ridge and back. No, I wasn't cold. I built it myself. Do you want to see?",
+ "n": 3,
+ "briefs": [
+  {
+   "name": "fjord",
+   "seed": 5811,
+   "instruction": "A sixteen-year-old girl from the west coast of Norway, speaking fluent English with a distinct Norwegian accent: the lilting, rising and falling melody of Norwegian, crisp consonants, pure vowels. A light, clear, airy voice with a little breath in it. Curious, earnest, slightly otherworldly, as if listening to something far off. Unhurried, sincere, wise for her age. Real conversation, not reading, not cute, not childish."
+  },
+  {
+   "name": "moss",
+   "seed": 5812,
+   "instruction": "A teenage Norwegian girl who grew up in a forest, speaking English with a strong, natural Norwegian accent and its sing-song melody. Soft, silvery, gentle voice, delicate but certain. Thoughtful pauses, odd and honest turns of thought, quiet wonder, hidden dry humour. Still and self-possessed. Intimate, natural conversation, unpolished, not theatrical, not babyish."
+  }
+ ]
+}
